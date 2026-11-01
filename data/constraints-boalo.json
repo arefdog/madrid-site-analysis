@@ -1,10 +1,12 @@
 {
-  "generated": "2026-10-01T10:48:37.725Z",
+  "generated": "2026-11-01T11:07:42.525Z",
   "parcel": "1683501VL2018S",
   "samples": 16,
   "sources": {
     "siu": {
-      "error": "SIU 500"
+      "classCount": {
+        "SUELO URBANO": 16
+      }
     },
     "enp": {
       "error": "no candidate answered"
