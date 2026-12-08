@@ -3,6 +3,26 @@ import { SOURCES } from '../config.js';
 import { CLASS_COLORS } from './landClass.js';
 import sitesData from '../../data/sites.json';
 import scores from '../../data/scores.json';
+import study from '../../data/study-plots.json';
+
+// Plots under study from the Spain plot sweep (data/study-plots.json): small
+// pins coloured by tier, each with a button that opens the Plot card.
+const TIER_COLOR = { 1: '#16a34a', 2: '#d97706' };
+
+function studyPopup(p) {
+  const eur = (n) => (n == null ? 'on request' : `€${Number(n).toLocaleString('en-GB')}`);
+  return `
+    <div style="font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:${TIER_COLOR[p.tier]};font-weight:600">
+      Study plot ${p.id} · ${p.tier === 1 ? 'Top 5' : 'Second tier'}</div>
+    <b>${p.name}</b><br>
+    <span style="color:#555">${p.municipality}</span><br>
+    ${eur(p.price)} · ${p.eurM2e ? `€${p.eurM2e}/m²e` : '—'} · margin ${p.margin}
+    <div style="margin-top:8px">
+      <button class="sr-open" onclick="__byldPlotCard && __byldPlotCard('${p.id}')">Plot card</button>
+      <a href="${p.url}" target="_blank" rel="noopener">listing ↗</a>
+    </div>
+    ${p.rc ? '' : '<div style="color:#888;font-size:11px;margin-top:4px">Approximate location</div>'}`;
+}
 
 // Identified sites — every plot in data/sites.json follows the same report
 // schema and renders through the same template below: compact popup on the
@@ -231,6 +251,7 @@ function compactPopup(site, parcelLine) {
     <div style="margin-top:8px">
       <button class="sr-open" onclick="__byldReport('${site.id}')">BYLD report</button>
       <button class="sr-open sr-open--alt" onclick="__byldReport('${site.id}','public')">Public record</button>
+      <button class="sr-open sr-open--alt" onclick="__byldPlotCardAt && __byldPlotCardAt(${(site.location?.marker||[0,0])[0]},${(site.location?.marker||[0,0])[1]},${site.cadastre?.refs?.[0]?.rc ? `'${site.cadastre.refs[0].rc}'` : 'null'},'${(site.municipality||'').replace(/'/g,'')}')">Plot card</button>
       ${site.detailsUrl
         ? ` <a href="${site.detailsUrl}" target="_blank" rel="noopener">details ↗</a>` : ''}
       ${site.market?.listingUrl
@@ -277,6 +298,19 @@ export default {
   enabled: false,
   create() {
     const group = L.layerGroup();
+    for (const p of study.plots) {
+      L.circleMarker(p.marker, {
+        radius: p.tier === 1 ? 9 : 7,
+        color: '#fff',
+        weight: 2,
+        fillColor: TIER_COLOR[p.tier],
+        fillOpacity: 0.95,
+        dashArray: p.rc ? null : '3 2',
+      })
+        .bindTooltip(`${p.id} · ${p.name}`, { direction: 'top' })
+        .bindPopup(studyPopup(p), { maxWidth: 280 })
+        .addTo(group);
+    }
     for (const site of SITES) {
       const approx = site.footprint
         ? L.polygon(site.footprint, STYLE_APPROX)

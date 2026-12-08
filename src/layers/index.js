@@ -30,9 +30,11 @@ import masterplan from './masterplan.js';
 import microparcels from './microparcels.js';
 import rusticoEngine from './rusticoEngine.js';
 import protectedZoning from './protectedZoning.js';
+import plotCard from './plotCard.js';
 
 export const layers = [
   base,
+  plotCard,
   sites,
   masterplan,
   microparcels,

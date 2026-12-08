@@ -1,0 +1,26 @@
+{
+  "_source": "BYLD Spain plot sweep, Dec 2026 (research_notes/Spain plot sweep for BYLD/madrid_belt.md). New-build asking €/m² from idealista / Brains / Housfy; 'est' = estimate. Indicative only — re-check with live listings before relying on it.",
+  "_thresholds": { "green": 4400, "amber": 3700, "zeroLand": 2950 },
+  "municipalities": {
+    "SAN SEBASTIAN DE LOS REYES": { "nb": 4904 },
+    "MAJADAHONDA": { "nb": 5111 },
+    "POZUELO DE ALARCON": { "nb": 5500, "est": true },
+    "LAS ROZAS DE MADRID": { "nb": 4652, "note": "Licence suspension in PGOU-revision areas" },
+    "TRES CANTOS": { "nb": 4364 },
+    "BOADILLA DEL MONTE": { "nb": 4454 },
+    "TORRELODONES": { "nb": 4047 },
+    "GETAFE": { "nb": 4037 },
+    "ALCOBENDAS": { "nb": 5000, "est": true, "note": "Excluding La Moraleja" },
+    "ALCALA DE HENARES": { "nb": 3866 },
+    "ALCORCON": { "nb": 3843 },
+    "RIVAS-VACIAMADRID": { "nb": 3825 },
+    "LEGANES": { "nb": 3812 },
+    "FUENLABRADA": { "nb": 3651 },
+    "VILLANUEVA DE LA CAÑADA": { "nb": 3300, "est": true },
+    "GALAPAGAR": { "nb": 3300, "est": true },
+    "COLLADO VILLALBA": { "nb": 3200, "est": true },
+    "VALDEMORO": { "nb": 3000, "est": true },
+    "ARGANDA DEL REY": { "nb": 3000, "est": true },
+    "MOSTOLES": { "nb": 2795 }
+  }
+}
