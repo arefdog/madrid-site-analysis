@@ -413,6 +413,14 @@ export default {
       onTap({ latlng: L.latLng(sp.marker[0], sp.marker[1]) }, sp);
     };
 
+    // Deep link: #study=S opens that study plot's card (shareable per plot).
+    const openFromHash = () => {
+      const m = /[#&]study=([A-Za-z0-9]+)/.exec(location.hash);
+      if (m && STUDY[m[1].toUpperCase()]) window.__byldPlotCard(m[1].toUpperCase());
+    };
+    window.addEventListener('hashchange', openFromHash);
+    setTimeout(openFromHash, 0);
+
     // Open the card for any point / cadastral ref (BYLD Sites popups).
     window.__byldPlotCardAt = (lat, lng, rc = null, name = null) => {
       map.closePopup();
