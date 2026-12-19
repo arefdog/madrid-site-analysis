@@ -31,11 +31,13 @@ import microparcels from './microparcels.js';
 import rusticoEngine from './rusticoEngine.js';
 import protectedZoning from './protectedZoning.js';
 import plotCard from './plotCard.js';
+import auctions from './auctions.js';
 
 export const layers = [
   base,
   plotCard,
   sites,
+  auctions,
   masterplan,
   microparcels,
   rusticoEngine,

@@ -13,7 +13,8 @@
     "data:hotels": "node scripts/build-hotels.mjs",
     "data:scores": "node scripts/build-scores.mjs",
     "data:terrain": "node scripts/bake-terrain.mjs",
-    "data:constraints": "node scripts/fetch-constraints.mjs"
+    "data:constraints": "node scripts/fetch-constraints.mjs",
+    "data:auctions": "node scripts/fetch-auctions.mjs"
   },
   "dependencies": {
     "leaflet": "^1.9.4",

@@ -78,6 +78,7 @@ authoritative sources:
 | Attractiveness score | **live** | Composite 0–100, weighted for luxury wellness villas (`npm run data:scores`) |
 | Topography | **live** | Esri hillshade + EU-DEM 25 m point elevation |
 | Land classification (urbano/urbanizable/rústico) | **live** | SIU *Clases de Suelo* (Min. Vivienda) — ArcGIS export tiles |
+| Land at auction | **live** | BOE Portal de Subastas — solares + fincas rústicas in province 28, open and announced, with cadastral ref, value, share and "verify first" flags (`npm run data:auctions`; refreshed daily by the `sweep-auctions` workflow) |
 | Transport access | rail tiles only | CRTM stations + walk/drive isochrones (OpenRouteService) |
 | Slope classes | not started | Derive classified slope bands from EU-DEM |
 | Constraint check (SIU class, PRCAM/ENP, Red Natura, vías pecuarias, DPH) | **live** | Live browser queries + `npm run data:constraints` (Node twin; `--apply` feeds verified protection polygons into the pixel engine) |

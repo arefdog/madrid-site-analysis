@@ -1,0 +1,38 @@
+name: Sweep Madrid land auctions (BOE)
+
+# Re-sweeps the BOE Portal de Subastas for urban plots and rural land at
+# auction in the Comunidad de Madrid and commits data/auctions.json, so the
+# "Land at auction" map layer stays current. Runs daily (auctions open and
+# close every day) or on demand.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 5 * * *' # 05:17 UTC daily
+
+permissions:
+  contents: write
+
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node scripts/fetch-auctions.mjs
+      - name: Commit sweep
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          # fetchedAt changes every run: only commit when the lots themselves changed.
+          if git diff --quiet -I '"fetchedAt"' -- data/auctions.json && git ls-files --error-unmatch data/auctions.json >/dev/null 2>&1; then
+            echo "No auction change"; exit 0
+          fi
+          git add data/auctions.json
+          N=$(node -e "console.log(JSON.parse(require('fs').readFileSync('data/auctions.json')).lots.length)")
+          git commit -m "Sweep Madrid land auctions (BOE): $N lot(s)"
+          git push

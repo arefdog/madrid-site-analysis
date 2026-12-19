@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "source": "BOE Portal de Subastas — https://subastas.boe.es",
+    "query": "Province 28 (Madrid) · Inmueble · Solar + Finca rústica + land filed as Otros · open + announced",
+    "fetchedAt": "2026-12-19T17:33:25.215Z",
+    "auctionsScanned": 7,
+    "lots": 4,
+    "note": "Values are the auction valuation, not market value. Flags mark what to verify before bidding."
+  },
+  "lots": [
+    {
+      "id": "SUB-JA-2026-267248/1",
+      "auctionId": "SUB-JA-2026-267248",
+      "lot": 1,
+      "kind": "rustica",
+      "poligonoParcela": {
+        "poligono": 2,
+        "parcela": 56
+      },
+      "status": "open",
+      "title": "FINCA Nº 8506, TOMO 2034, LIBRO 275 FOLIO 1 INSCRITA EN EL REGISTRO DE LA PROPIEDAD DE CHINCHÓN. TIERRA en término de Chinchón , al sitio denominado El serranillo parcela 56 del polígono 2 .",
+      "authority": "Sección Civil e Instrucción TI Valdemoro. Plz.n 4",
+      "type": "JUDICIAL EN VÍA DE APREMIO",
+      "starts": "2026-12-01T18:00:00+01:00",
+      "ends": "2026-12-21T18:00:00+01:00",
+      "value": 17490,
+      "appraisal": 0,
+      "minBid": null,
+      "deposit": 874.5,
+      "rc": null,
+      "rc14": null,
+      "idufir": null,
+      "address": "EL SERRANILLO PARCELA 56 DEL POLÍGONO 2",
+      "postcode": "28370",
+      "locality": "CHINCHÓN",
+      "municipality": {
+        "code": "28052",
+        "name": "Chinchón"
+      },
+      "approx": [
+        40.1583,
+        -3.50544
+      ],
+      "areaM2": null,
+      "eurPerM2": null,
+      "share": null,
+      "possession": "No consta",
+      "charges": null,
+      "description": "FINCA Nº 8506 . TOMO 2034 , LIBRO 275 FOLIO 1 INSCRITA EN EL REGISTRO DE LA PROPIEDAD DE CHINCHON . Tierra en término de Chinchón , al sitio denominado el Serranillo parcela 56 polígono 2.",
+      "flags": [
+        {
+          "code": "no-rc",
+          "text": "No cadastral reference — polígono 2, parcela 56: look it up in Catastro"
+        },
+        {
+          "code": "no-min-bid",
+          "text": "No minimum bid (judicial) — court may reject low bids"
+        }
+      ],
+      "url": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-267248&ver=3&idLote=1"
+    },
+    {
+      "id": "SUB-JA-2026-267248/2",
+      "auctionId": "SUB-JA-2026-267248",
+      "lot": 2,
+      "kind": "rustica",
+      "poligonoParcela": {
+        "poligono": 2,
+        "parcela": 52
+      },
+      "status": "open",
+      "title": "FINCA Nº 8506, TOMO 2034, LIBRO 275 FOLIO 1 INSCRITA EN EL REGISTRO DE LA PROPIEDAD DE CHINCHÓN. TIERRA en término de Chinchón , al sitio denominado El serranillo parcela 56 del polígono 2 .",
+      "authority": "Sección Civil e Instrucción TI Valdemoro. Plz.n 4",
+      "type": "JUDICIAL EN VÍA DE APREMIO",
+      "starts": "2026-12-01T18:00:00+01:00",
+      "ends": "2026-12-21T18:00:00+01:00",
+      "value": 240090,
+      "appraisal": 0,
+      "minBid": null,
+      "deposit": 12004.5,
+      "rc": null,
+      "rc14": null,
+      "idufir": null,
+      "address": "EL SERRANILLO PARCELA 52 POLÍGONO 2",
+      "postcode": "28370",
+      "locality": "CHINCHÓN",
+      "municipality": {
+        "code": "28052",
+        "name": "Chinchón"
+      },
+      "approx": [
+        40.1583,
+        -3.50544
+      ],
+      "areaM2": null,
+      "eurPerM2": null,
+      "share": null,
+      "possession": "No consta",
+      "charges": null,
+      "description": "FINCA Nº 8874 INSCRITA EN EL REGISTRO DE LA PROPIEDAD DE CHINCHON TOMO 2024, LIBRO 275, FOLIO 3 , TIERRA en el término de Chinchón , al sitio el Serranillo parcela 52 polígono 2.",
+      "flags": [
+        {
+          "code": "no-rc",
+          "text": "No cadastral reference — polígono 2, parcela 52: look it up in Catastro"
+        },
+        {
+          "code": "no-min-bid",
+          "text": "No minimum bid (judicial) — court may reject low bids"
+        }
+      ],
+      "url": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-267248&ver=3&idLote=2"
+    },
+    {
+      "id": "SUB-RC-2026-28010001S2616",
+      "auctionId": "SUB-RC-2026-28010001S2616",
+      "lot": null,
+      "kind": "rustica",
+      "poligonoParcela": null,
+      "status": "open",
+      "title": "TERRENO EN SERRANILLOS DEL VALLE (MADRID)",
+      "authority": "Subdirección General de Recaudación. Dirección General de Tributos (Comunidad Autónoma de Madrid)",
+      "type": "RECAUDACIÓN TRIBUTARIA",
+      "starts": "2026-12-01T18:00:00+01:00",
+      "ends": "2026-12-21T18:00:00+01:00",
+      "value": 14299.37,
+      "appraisal": 14299.37,
+      "minBid": 714.97,
+      "deposit": 7149.69,
+      "rc": "28140A005000290000AY",
+      "rc14": "28140A00500029",
+      "idufir": "28123000237941",
+      "address": "Polígono 5 Parcela 29 Pradera de la Sorda (MADRID).",
+      "postcode": "28979",
+      "locality": "Serranillos del Valle",
+      "municipality": {
+        "code": "28140",
+        "name": "Serranillos del Valle"
+      },
+      "approx": [
+        40.19772,
+        -3.9459
+      ],
+      "areaM2": 47928,
+      "eurPerM2": 1.35,
+      "share": 22.1,
+      "possession": "No consta",
+      "charges": "No constan.",
+      "description": "FINCA RÚSTICA DE USO AGRARIO.TÉRMINO DE SERRANILLOS DEL VALLE. PARCELA 29 (PRADERA DE LA SORDA) EXTENSIÓN DE TREINTA Y NUEVE MIL VEINTINUEVE METROS CUADRADOS(TRES HECTÁREAS NOVENTA ÁREAS VEINTINUEVE CENTIÁREAS)",
+      "flags": [
+        {
+          "code": "partial-share",
+          "text": "Only 22.1% of the property is sold"
+        }
+      ],
+      "url": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-RC-2026-28010001S2616&ver=3"
+    },
+    {
+      "id": "SUB-JA-2026-260968/1",
+      "auctionId": "SUB-JA-2026-260968",
+      "lot": 1,
+      "kind": "solar",
+      "poligonoParcela": null,
+      "status": "open",
+      "title": "Finca Registral nº 19.293 inscrita en el Registro de la Propiedad número 2 de ARGANDA DEL REY. Inscripción 4ª (HIPOTECA), Inscripción 5ª (AMPLIACION Y NOVACIÓN), Inscripción 6ª (AMPLIACIÓN y NOVACIÓN) Inscripción 7ª (AMPLIACIÓN y NOVACIÓN) Inscripción 8ª (CESIÓN A FAVOR DE SAREB).",
+      "authority": "Sección Civil TI Arganda del Rey. Plz.n 1",
+      "type": "JUDICIAL EN VÍA DE APREMIO",
+      "starts": "2026-12-18T18:00:00+01:00",
+      "ends": "2027-01-07T18:00:00+01:00",
+      "value": 180703.17,
+      "appraisal": 180703.17,
+      "minBid": null,
+      "deposit": 9035.15,
+      "rc": "2808946VK6620N0001MA",
+      "rc14": "2808946VK6620N",
+      "idufir": "28076000134119",
+      "address": "C/ EMILIA PARDO BAZAN, Nº 4",
+      "postcode": "28500",
+      "locality": "Arganda del Rey",
+      "municipality": {
+        "code": "28014",
+        "name": "Arganda del Rey"
+      },
+      "approx": [
+        40.298,
+        -3.45901
+      ],
+      "areaM2": null,
+      "eurPerM2": null,
+      "share": null,
+      "possession": "No consta",
+      "charges": null,
+      "description": "Finca Registral nº 19.293 inscrita en el Registro de la Propiedad número 2 de ARGANDA DEL REY. Inscripción 4ª (HIPOTECA), Inscripción 5ª (AMPLIACION Y NOVACIÓN), Inscripción 6ª (AMPLIACIÓN y NOVACIÓN) Inscripción 7ª (AMPLIACIÓN y NOVACIÓN) Inscripción 8ª (CESIÓN A FAVOR DE SAREB). URBANA. PARCELA DE TERRENO, hoy señalada con el número CUATRO de la CALLE EMILIA PARDO BAZAN, en casco urbano de ARGANDA DEL REY. Mide quinientos metros cuadrados. Linda: Norte, de Julián Morago Asenjo; Sur y Oeste, de Ángel Muñoz Mochales; y Este, de Emilia Milano García y de Francisco Sánchez Pacheco.",
+      "flags": [
+        {
+          "code": "no-min-bid",
+          "text": "No minimum bid (judicial) — court may reject low bids"
+        },
+        {
+          "code": "sareb",
+          "text": "Debt assigned to SAREB"
+        }
+      ],
+      "url": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-260968&ver=3&idLote=1"
+    }
+  ]
+}
