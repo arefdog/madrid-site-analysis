@@ -11,17 +11,21 @@ const TIER_COLOR = { 1: '#16a34a', 2: '#d97706' };
 
 function studyPopup(p) {
   const eur = (n) => (n == null ? 'on request' : `€${Number(n).toLocaleString('en-GB')}`);
+  const verdict = p.tier === 1 ? 'Worth a closer look' : 'Second look';
   return `
-    <div style="font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:${TIER_COLOR[p.tier]};font-weight:600">
-      Study plot ${p.id} · ${p.tier === 1 ? 'Top 5' : 'Second tier'}</div>
+    <div class="pop-verdict ${p.tier === 1 ? 'ok' : 'warn'}">${verdict}
+      <small>Study plot ${p.id} · ${p.municipality}</small></div>
     <b>${p.name}</b><br>
-    <span style="color:#555">${p.municipality}</span><br>
-    ${eur(p.price)} · ${p.eurM2e ? `€${p.eurM2e}/m²e` : '—'} · margin ${p.margin}
+    Asking <b>${eur(p.price)}</b> <span class="ev ev-claim">Listing claim</span><br>
+    ${p.plotM2 ? `${p.plotM2.toLocaleString('en-GB')} m² plot · ` : ''}buildable ${p.m2e}
+      <span class="ev ev-claim">Listing claim</span><br>
+    ${p.eurM2e ? `€${p.eurM2e}/m² buildable · margin ${p.margin} <span class="ev ev-estimate">BYLD estimate</span>` : ''}
+    ${p.caveat ? `<br><span style="color:#5f5f5f">${p.caveat}</span>` : ''}
     <div style="margin-top:8px">
-      <button class="sr-open" onclick="__byldPlotCard && __byldPlotCard('${p.id}')">Plot card</button>
+      <button class="sr-open" onclick="__byldPlotCard && __byldPlotCard('${p.id}')">Check this plot</button>
       <a href="${p.url}" target="_blank" rel="noopener">listing ↗</a>
     </div>
-    ${p.rc ? '' : '<div style="color:#888;font-size:11px;margin-top:4px">Approximate location</div>'}`;
+    ${p.rc ? '' : '<div style="color:#5f5f5f;font-size:11px;margin-top:4px">Approximate location <span class="ev ev-unknown">Not confirmed</span></div>'}`;
 }
 
 // Identified sites — every plot in data/sites.json follows the same report
@@ -243,10 +247,11 @@ function compactPopup(site, parcelLine) {
   const land = site.land || {};
   const v = scores.values?.[site.muniCode];
   return `
+    <div class="pop-verdict warn">${dash(site.status)}
+      <small>${dash(site.municipality)} · BYLD site under study</small></div>
     <b>${site.name}</b><br>
-    <span style="color:#555">${dash(site.status)}</span><br>
-    ${num(land.grossM2)} m² · ${dash(land.landClass)}<br>
-    Score ${v ? `<b>${v.score}/100</b>` : '—'} · ${land.elevationM ? `${land.elevationM} m` : '—'}
+    ${num(land.grossM2)} m² · ${dash(land.landClass)} <span class="ev ev-estimate">Estimate</span><br>
+    Area score ${v ? `<b>${v.score}/100</b>` : '—'} <span class="ev ev-estimate">BYLD estimate</span> · ${land.elevationM ? `${land.elevationM} m` : '—'}
     ${parcelLine ? `<hr style="margin:6px 0;border:0;border-top:1px solid #ccc">${parcelLine}` : ''}
     <div style="margin-top:8px">
       <button class="sr-open" onclick="__byldReport('${site.id}')">BYLD report</button>
@@ -295,7 +300,7 @@ export default {
   id: 'overlay-sites',
   label: 'Identified sites',
   group: 'overlay',
-  enabled: false,
+  enabled: true, // clean default: plots on, everything else off
   create() {
     const group = L.layerGroup();
     for (const p of study.plots) {

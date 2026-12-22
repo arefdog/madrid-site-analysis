@@ -254,12 +254,12 @@ function marketCheck(address) {
 // ---------- verdict + render ----------
 function verdict(rows) {
   const levels = rows.map((r) => r.level);
-  if (levels.includes(R)) return { level: R, text: 'Red — a deal-breaker found' };
+  if (levels.includes(R)) return { level: R, text: 'Not buildable as-is — a deal-breaker found' };
   const warns = levels.filter((l) => l === A).length;
   const unknowns = levels.filter((l) => l === U).length;
-  if (warns) return { level: A, text: `Amber — ${warns} point${warns > 1 ? 's' : ''} to check` };
-  if (unknowns) return { level: A, text: 'Amber — some checks could not run' };
-  return { level: G, text: 'Green — worth a planning certificate' };
+  if (warns) return { level: A, text: `Buildable with conditions — ${warns} point${warns > 1 ? 's' : ''} to check` };
+  if (unknowns) return { level: A, text: 'Not yet assessed — some checks could not run' };
+  return { level: G, text: 'Looks buildable — worth a planning certificate (cédula urbanística)' };
 }
 
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -270,11 +270,11 @@ function studyHtml(sp) {
     <div class="pc-study-h">Study plot ${esc(sp.id)} · ${sp.tier === 1 ? 'Top 5' : 'Second tier'}</div>
     <div>${esc(sp.name)}</div>
     <div class="pc-study-g">
-      <span>Asking</span><b>${sp.price ? eur(sp.price) : 'on request'}</b>
+      <span>Asking</span><b>${sp.price ? eur(sp.price) : 'on request'} <span class="ev ev-claim">Listing claim</span></b>
       <span>Plot</span><b>${sp.plotM2 ? `${sp.plotM2.toLocaleString('en-GB')} m²` : '—'}</b>
       <span>Buildable</span><b>${esc(sp.m2e)}</b>
       <span>€/m² buildable</span><b>${sp.eurM2e ? eur(sp.eurM2e) : '—'} vs max ${eur(sp.rlv)}</b>
-      <span>Margin on GDV</span><b>${esc(sp.margin)}</b>
+      <span>Margin on GDV</span><b>${esc(sp.margin)} <span class="ev ev-estimate">BYLD estimate</span></b>
     </div>
     <div class="pc-detail">${esc(sp.caveat)}</div>
     <a href="${sp.url}" target="_blank" rel="noopener">Open listing ↗</a>
@@ -287,7 +287,7 @@ function render(el, state) {
   const v = loading ? null : verdict(rows.map((r) => r.result));
   el.innerHTML = `
     <button class="pc-close" aria-label="Close">×</button>
-    <div class="pc-kicker">Plot card</div>
+    <div class="pc-kicker">Plot check · evidence-labelled</div>
     <div class="pc-title">${esc(cad.address || 'Parcel')}</div>
     <div class="pc-meta"><code>${esc(cad.rc)}</code>${area ? ` · ${Math.round(area).toLocaleString('en-GB')} m² plot` : ''}
       · <a href="${SOURCES.cadastreSheet.replace('{rc}', cad.rc)}" target="_blank" rel="noopener">Catastro ↗</a></div>
@@ -300,22 +300,22 @@ function render(el, state) {
           <div><div class="pc-row"><b>${esc(r.label)}</b> ${esc(res.text)}</div>
           ${res.detail ? `<div class="pc-detail">${esc(res.detail)}</div>` : ''}</div></li>`;
       }).join('')}
-      <li><span class="pc-dot pc-unknown">○</span><div><div class="pc-row"><b>Planning rules</b> not in any public dataset</div>
-        <div class="pc-detail">Edificabilidad, height, setbacks and units come from the cédula urbanística — request it from the ayuntamiento before any offer.</div></div></li>
+      <li><span class="pc-dot pc-unknown">○</span><div><div class="pc-row"><b>How much can be built</b> <span class="ev ev-unknown">Not published</span></div>
+        <div class="pc-detail">Buildable area, height, setbacks and units (edificabilidad) come from the planning certificate (cédula urbanística) — request it from the town hall (ayuntamiento) before any offer.</div></div></li>
     </ul>`;
   el.querySelector('.pc-close').onclick = () => state.onClose();
 }
 
 const CSS = `
 .plotcard{position:absolute;top:12px;right:12px;z-index:1000;width:330px;max-height:calc(100% - 24px);overflow:auto;
-  background:#fff;color:#1d1d1f;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.22);padding:14px 16px 10px;font:13px/1.4 system-ui,-apple-system,sans-serif}
+  background:#fff;color:#0a0a0a;border:1px solid #e3e1dc;border-radius:16px;box-shadow:0 12px 36px rgba(0,0,0,.18);padding:16px 18px 12px;font:13.5px/1.5 "Helvetica Neue",Helvetica,Arial,system-ui,sans-serif}
 .plotcard[hidden]{display:none}
 .pc-close{position:absolute;top:8px;right:10px;border:0;background:none;font-size:20px;line-height:1;cursor:pointer;color:#888}
 .pc-kicker{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:#888}
 .pc-title{font-weight:600;font-size:14px;margin:2px 22px 2px 0}
 .pc-meta{color:#666;font-size:12px}
 .pc-meta code{font-size:11px}
-.pc-verdict{margin:10px 0 6px;padding:8px 10px;border-radius:8px;font-weight:600}
+.pc-verdict{margin:10px 0 6px;padding:11px 13px;border-radius:12px;font-weight:650}
 .pc-verdict.pc-ok{background:#e7f6ec;color:#146c2e}.pc-verdict.pc-warn{background:#fff4dc;color:#8a5a00}
 .pc-verdict.pc-bad{background:#fde8e8;color:#a61b1b}.pc-verdict.pc-unknown{background:#f2f2f4;color:#555}
 .pc-list{list-style:none;margin:0;padding:0}
@@ -328,7 +328,7 @@ const CSS = `
 .pc-study-h{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#d97706;font-weight:600}
 .pc-study-g{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;margin:6px 0;font-size:12px}
 .pc-study-g span{color:#777}
-@media (max-width:600px){.plotcard{top:auto;bottom:0;right:0;left:0;width:auto;max-height:55%;border-radius:12px 12px 0 0}}`;
+@media (max-width:600px){.plotcard{top:auto;bottom:8px;right:8px;left:8px;width:auto;max-height:62dvh;border-radius:18px}}`;
 
 export default {
   id: 'overlay-plotcard',
@@ -361,7 +361,7 @@ export default {
       const id = ++reqId;
       const { lat, lng } = e.latlng;
       el.hidden = false;
-      el.innerHTML = '<div class="pc-kicker">Plot card</div><div class="pc-title">Looking up parcel…</div>';
+      el.innerHTML = '<div class="pc-kicker">Plot check · evidence-labelled</div><div class="pc-title">Looking up parcel…</div>';
       outline.clearLayers();
       let cad;
       if (sp?.rc) cad = { rc: sp.rc, address: sp.municipality };
@@ -371,7 +371,7 @@ export default {
       if (id !== reqId) return;
       if (cad && sp && !cad.address) cad.address = sp.municipality;
       if (!cad) {
-        el.innerHTML = `<button class="pc-close" aria-label="Close">×</button><div class="pc-kicker">Plot card</div>
+        el.innerHTML = `<button class="pc-close" aria-label="Close">×</button><div class="pc-kicker">Plot check · evidence-labelled</div>
           <div class="pc-title">${cad === null ? 'No cadastral parcel here' : 'Catastro lookup failed'}</div>
           ${studyHtml(sp)}
           <div class="pc-detail">${sp ? 'The pin sits on a street or open area, so no parcel checks ran. Zoom in and click the plot itself.' : 'Click inside a plot (streets have no parcel). Best at street zoom.'}</div>`;

@@ -12,11 +12,10 @@ const PROJECTS = [
   {
     name: 'ICON',
     latlng: [46.80217, 9.83179],
-    popup: `<b>ICON — BYLD project, Davos</b><br>`
-      + `Symondsstrasse 7, 7270 Davos Platz<br>`
+    popup: `<div class="pop-verdict ok">Built proof — third edition Jan 2027<small>ICON · Symondsstrasse 7, Davos</small></div>`
       + `Demountable timber pavilion, 180 m² over two levels. `
       + `Swiss timber on removable screw piles.<br>`
-      + `Architizer A+Awards 2026, Popular Choice Winner `
+      + `<span class="ev ev-confirmed">Confirmed</span> Architizer A+Awards 2026, Popular Choice Winner `
       + `(Pop-Ups &amp; Temporary).<br>`
       + `Hub Culture Davos Leadership Campus venue, 18–24 Jan 2027.<br>`
       + `<button type="button" class="icon-demo-open" data-icon-demo>Watch the process</button>`,
@@ -24,11 +23,11 @@ const PROJECTS = [
   {
     name: 'AGENT',
     latlng: [46.80156, 9.83324],
-    popup: `<b>AGENT — BYLD project, Davos</b><br>`
-      + `Promenade 107, 7270 Davos Platz<br>`
+    popup: `<div class="pop-verdict warn">Being built now — opens 18 Jan 2027<small>AGENT · Promenade 107, Davos</small></div>`
       + `BYLD's second Davos structure for Jan 2027, `
       + `Hub Culture Davos Leadership Campus.<br>`
-      + `<span style="color:#888">Details to follow.</span>`,
+      + `Live process tracker: site to demount, updated as it is built.<br>`
+      + `<button type="button" class="icon-demo-open" data-agent-demo>Watch it being built</button>`,
   },
 ];
 

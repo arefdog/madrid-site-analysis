@@ -1,9 +1,11 @@
 import L from 'leaflet';
 import './styles.css';
-import { MAP, ICON_DEMO_PUBLIC } from './config.js';
+import { MAP, ICON_DEMO_PUBLIC, AGENT_DEMO_PUBLIC } from './config.js';
 import { layers } from './layers/index.js';
 import { buildPanel, setLegendVisible } from './ui/panel.js';
 import { requireAccess } from './gate.js';
+import sitesData from '../data/sites.json';
+import studyData from '../data/study-plots.json';
 import 'leaflet-rotate';
 
 // Fix Leaflet's default marker icon paths under bundlers.
@@ -17,18 +19,23 @@ L.Icon.Default.mergeOptions({ iconUrl: markerIcon, iconRetinaUrl: markerIcon2x, 
 // panel, no plot/supplier detail; exiting goes to the full map, which
 // prompts the gate as usual. Flip the flag to gate /icon too.
 const isIconRoute = /(^|\/)icon\/?$/.test(window.location.pathname);
-if (isIconRoute && ICON_DEMO_PUBLIC) {
-  initApp({ startDemo: true });
+const isAgentRoute = /(^|\/)agent\/?$/.test(window.location.pathname);
+const demoRoute = isIconRoute ? 'icon' : isAgentRoute ? 'agent' : null;
+const demoPublic = demoRoute === 'icon' ? ICON_DEMO_PUBLIC
+  : demoRoute === 'agent' ? AGENT_DEMO_PUBLIC : false;
+if (demoRoute && demoPublic) {
+  initApp({ startDemo: demoRoute });
 } else {
   // Gate the app behind the collaborator password before building the map.
-  requireAccess().then(() => initApp({ startDemo: isIconRoute }));
+  requireAccess().then(() => initApp({ startDemo: demoRoute }));
 }
 
-function initApp({ startDemo = false } = {}) {
+function initApp({ startDemo = null } = {}) {
 const isTouchDevice = () => (('ontouchstart' in window) || (navigator.maxTouchPoints > 0) || (navigator.msMaxTouchPoints > 0));
 const touch = isTouchDevice();
 const map = L.map('map', {
   preferCanvas: true,
+  zoomControl: false, // re-added top-right, clear of the panel
   // Demo opens already at Davos (ICON/AGENT both in frame).
   center: startDemo ? [46.8019, 9.8325] : MAP.center,
   zoom: startDemo ? 16 : MAP.zoom,
@@ -43,6 +50,7 @@ const map = L.map('map', {
   shiftKeyRotate: true,
   rotateControl: touch ? false : { closeOnZeroBearing: false, position: 'bottomright' },
 });
+L.control.zoom({ position: 'topright' }).addTo(map);
 window.__map = map; // debug/automation handle
 
 // Touch devices: a simple on/off compass bottom-right. Tap to enable two-finger
@@ -90,8 +98,43 @@ function toggle(layer, on) {
   setLegendVisible(panelEl, layer.id, on);
 }
 
+// Search covers pinned plots/sites + Davos proof only (honest scope;
+// any-address / any-plot assessment is Phase 2, not faked here).
+const searchItems = [
+  ...studyData.plots.map((p) => ({
+    label: p.name, sub: `Study plot ${p.id} · ${p.municipality}`,
+    lat: p.marker[0], lng: p.marker[1], zoom: 14, kind: 'plot',
+  })),
+  ...sitesData.sites.map((s) => ({
+    label: s.name, sub: `BYLD site · ${s.municipality}`,
+    lat: s.location.marker[0], lng: s.location.marker[1], zoom: 14, kind: 'plot',
+  })),
+  { label: 'ICON — Davos', sub: 'BYLD project · Symondsstrasse 7', lat: 46.80217, lng: 9.83179, zoom: 16, kind: 'proof' },
+  { label: 'AGENT — Davos', sub: 'BYLD project · Promenade 107', lat: 46.80156, lng: 9.83324, zoom: 16, kind: 'proof' },
+];
+
+function onSearchSelect(item) {
+  const layerId = item.kind === 'proof' ? 'overlay-byld-projects' : 'overlay-sites';
+  const layer = layers.find((l) => l.id === layerId);
+  // BYLD-projects layer flies to Davos itself on add; only fly manually
+  // when it was already on (or for plots).
+  const wasActive = layer && activeIds.has(layer.id);
+  if (layer && !wasActive) toggle(layer, true);
+  if (item.kind !== 'proof' || wasActive) map.flyTo([item.lat, item.lng], item.zoom);
+  render();
+}
+
+function onClear() {
+  layers.filter((l) => l.group !== 'base' && l.id !== 'overlay-plotcard'
+    && activeIds.has(l.id)).forEach((l) => toggle(l, false));
+  render();
+}
+
 function render() {
-  buildPanel(panelEl, layers, { lang, activeIds, onToggle: toggle, onLang: setLang });
+  buildPanel(panelEl, layers, {
+    lang, activeIds, onToggle: toggle, onLang: setLang,
+    searchItems, onSearchSelect, onClear,
+  });
 }
 
 function setLang(next) {
@@ -102,12 +145,15 @@ function setLang(next) {
 
 const panelEl = document.getElementById('panel');
 
-// ICON process demo (lazy chunk — not in the initial bundle).
+// Process demos (lazy chunks — not in the initial bundle).
 let demo = null;
-async function openDemo(onExit, onSeePlots) {
+async function openDemo(kind, onExit, onSeePlots) {
   if (demo) return;
-  const { openIconDemo } = await import('./demo/iconDemo.js');
-  demo = openIconDemo(map, {
+  const mod = kind === 'agent'
+    ? await import('./demo/agentDemo.js')
+    : await import('./demo/iconDemo.js');
+  const open = kind === 'agent' ? mod.openAgentDemo : mod.openIconDemo;
+  demo = open(map, {
     lang,
     onExit: () => { demo = null; onExit(); },
     onSeePlots,
@@ -122,7 +168,7 @@ if (startDemo) {
     if (layer) instanceOf(layer).addTo(map);
   });
   // Exiting (or the Madrid CTA) goes to the full map, which gates as usual.
-  openDemo(() => { window.location.href = '../'; },
+  openDemo(startDemo, () => { window.location.href = '../'; },
            () => { window.location.href = '../'; });
 } else {
   // Activate default layers first so the panel reflects their state, then render
@@ -130,14 +176,17 @@ if (startDemo) {
   layers.filter((l) => l.enabled).forEach((l) => toggle(l, true));
   render();
 
-  // Entry from the ICON pin popup ("Watch the process").
+  // Entry from the Davos pin popups ("Watch the process" / "Watch it
+  // being built").
   document.addEventListener('click', (e) => {
-    if (!e.target.closest('[data-icon-demo]')) return;
+    const kind = e.target.closest('[data-agent-demo]') ? 'agent'
+      : e.target.closest('[data-icon-demo]') ? 'icon' : null;
+    if (!kind) return;
     map.closePopup();
     const projects = layers.find((l) => l.id === 'overlay-byld-projects');
     if (projects && !activeIds.has(projects.id)) toggle(projects, true);
     panelEl.hidden = true;
-    openDemo(
+    openDemo(kind,
       () => { panelEl.hidden = false; render(); },
       () => { panelEl.hidden = false; render(); map.flyTo(MAP.center, MAP.zoom); },
     );

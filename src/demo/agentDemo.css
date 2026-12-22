@@ -1,0 +1,173 @@
+/* AGENT live-process demo — hybrid of the Tortosa8 homeowner prototype
+   (light paper card, verdict, evidence labels, who-chips, tracker
+   timeline) with the ICON demo's map camera + step controls. */
+
+.agent-demo {
+  --ink: #0a0a0a; --paper: #fff; --muted: #6b6b6b; --line: #e3e1dc;
+  --soft: #f6f5f2; --ok: #1f7a3d; --ok-bg: #e8f4ec;
+  --warn: #8a5a00; --warn-bg: #fff4dc;
+  --off: #1f5f3a; --est: #9a6400; --unk: #7a7a7a;
+  position: absolute; top: 12px; right: 12px; z-index: 1100;
+  width: min(410px, calc(100vw - 24px));
+  max-height: calc(100% - 24px); overflow-y: auto;
+  background: var(--paper); color: var(--ink);
+  border: 1px solid var(--line); border-radius: 16px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, .28);
+  font: 14px/1.5 "Helvetica Now", "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.agent-demo-head {
+  display: flex; align-items: flex-start; justify-content: space-between;
+  gap: 10px; padding: 16px 18px 4px;
+}
+.agent-demo-kick {
+  font-size: 10px; font-weight: 700; letter-spacing: .16em;
+  text-transform: uppercase; color: var(--muted);
+}
+.agent-demo-head h2 { font-size: 20px; margin: 3px 0 2px; line-height: 1.25; }
+.agent-demo-headbtns { flex: none; display: flex; gap: 6px; }
+.agent-demo-headbtns button {
+  cursor: pointer; font-size: 11px; font-weight: 600; color: var(--ink);
+  background: transparent; border: 1px solid var(--line);
+  border-radius: 999px; padding: 4px 10px;
+}
+.agent-demo-headbtns button:hover { border-color: var(--ink); }
+
+.agent-demo-body { padding: 8px 18px 4px; }
+.agent-demo-body h3 { font-size: 16px; margin: 4px 0 6px; }
+.agent-demo-body p { margin: 0 0 10px; }
+.agent-demo-muted { color: var(--muted); font-size: 12.5px; }
+
+/* Tortosa8 verdict card */
+.agent-demo-verdict {
+  border-radius: 12px; padding: 12px 14px; margin: 10px 0;
+  background: var(--ok-bg); color: var(--ink);
+}
+.agent-demo-verdict b { color: var(--ok); }
+.agent-demo-verdict small { display: block; color: #444; margin-top: 2px; }
+.agent-demo-verdict--warn { background: var(--warn-bg); }
+.agent-demo-verdict--warn b { color: var(--warn); }
+
+/* Tortosa8 kv rows + cards */
+.agent-demo-card {
+  border: 1px solid var(--line); border-radius: 12px;
+  padding: 10px 14px; margin: 10px 0; background: #fff;
+}
+.agent-demo-kv {
+  display: flex; justify-content: space-between; gap: 14px;
+  padding: 6px 0; border-top: 1px solid var(--soft);
+}
+.agent-demo-kv:first-child { border-top: 0; }
+.agent-demo-kv .k { color: var(--muted); }
+.agent-demo-kv .v { font-weight: 600; text-align: right; }
+.agent-demo-kv.total { border-top: 1px solid var(--line); font-size: 15px; }
+
+/* Tortosa8 evidence labels */
+.agent-demo-lab {
+  display: inline-block; font-size: 10px; font-weight: 700;
+  letter-spacing: .04em; border-radius: 999px; padding: 1px 7px;
+  vertical-align: 1px; white-space: nowrap;
+}
+.agent-demo-lab.off { color: var(--off); background: var(--ok-bg); }
+.agent-demo-lab.est { color: var(--est); background: var(--warn-bg); }
+.agent-demo-lab.unk { color: var(--unk); background: var(--soft); }
+
+/* Status pill + who chip (Tortosa8 tracker) */
+.agent-demo-status {
+  display: inline-block; font-size: 11px; font-weight: 700;
+  border-radius: 999px; padding: 2px 9px;
+}
+.agent-demo-status.done { color: var(--ok); background: var(--ok-bg); }
+.agent-demo-status.now { color: #fff; background: var(--ink); }
+.agent-demo-status.next { color: var(--muted); background: var(--soft); }
+.agent-demo-who {
+  display: inline-block; font-size: 11px; color: var(--muted);
+  border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px;
+}
+
+/* Tortosa8 tracker timeline */
+.agent-demo-tl { margin: 8px 0 4px 6px; border-left: 2px solid var(--line); padding-left: 18px; }
+.agent-demo-tl .st { position: relative; padding: 5px 0; }
+.agent-demo-tl .st::before {
+  content: ""; position: absolute; left: -25px; top: 10px;
+  width: 10px; height: 10px; border-radius: 50%;
+  background: #fff; border: 2px solid var(--line);
+}
+.agent-demo-tl .st.done::before { background: var(--ok); border-color: var(--ok); }
+.agent-demo-tl .st.now::before {
+  background: #fff; border-color: var(--ink);
+  box-shadow: 0 0 0 4px rgba(0, 0, 0, .08);
+}
+.agent-demo-tl .st .d { display: block; color: var(--muted); font-size: 12.5px; }
+.agent-demo-tl .st button {
+  cursor: pointer; background: none; border: 0; padding: 0;
+  font: inherit; font-weight: 600; text-align: left; color: var(--ink);
+}
+.agent-demo-tl .st button:hover { text-decoration: underline; }
+
+/* Stage progress strip (Tortosa8 .steps) */
+.agent-demo-stages { display: flex; gap: 4px; padding: 10px 18px 0; }
+.agent-demo-stages span {
+  flex: 1; text-align: center; font-size: 9.5px; font-weight: 600;
+  letter-spacing: .02em; color: var(--muted);
+  border-top: 3px solid var(--line); padding-top: 5px;
+}
+.agent-demo-stages span.done { border-top-color: var(--ok); color: var(--ok); }
+.agent-demo-stages span.now { border-top-color: var(--ink); color: var(--ink); }
+
+/* Homeowner translation line */
+.agent-demo-home {
+  border-left: 3px solid var(--ink); background: var(--soft);
+  border-radius: 0 8px 8px 0; padding: 8px 12px; margin: 10px 0;
+}
+.agent-demo-home b { display: block; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
+
+/* Decide / BYLD handles split */
+.agent-demo-split { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 10px 0; }
+.agent-demo-split > div { background: var(--soft); border-radius: 12px; padding: 10px 12px; }
+.agent-demo-split b { display: block; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 4px; }
+.agent-demo-split ul { margin: 0; padding-left: 16px; }
+.agent-demo-split li { margin: 2px 0; }
+
+.agent-demo-proof img {
+  display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover;
+  border-radius: 12px; margin: 8px 0;
+}
+.agent-demo-ctas { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0; }
+.agent-demo-cta {
+  cursor: pointer; font-size: 13px; font-weight: 600; text-decoration: none;
+  color: var(--ink); background: #fff; border: 1px solid var(--line);
+  border-radius: 999px; padding: 9px 16px;
+}
+.agent-demo-cta:hover { border-color: var(--ink); }
+.agent-demo-cta--primary { background: var(--ink); border-color: var(--ink); color: #fff; }
+.agent-demo-cta--primary:hover { color: #fff; filter: brightness(1.25); }
+
+.agent-demo-controls {
+  display: flex; align-items: center; gap: 6px; padding: 10px 18px 14px;
+}
+.agent-demo-btn {
+  cursor: pointer; flex: none; width: 34px; height: 34px; font-size: 15px;
+  color: var(--ink); background: #fff; border: 1px solid var(--line);
+  border-radius: 50%;
+}
+.agent-demo-btn:hover { border-color: var(--ink); }
+.agent-demo-dots { display: flex; gap: 5px; margin-left: auto; }
+.agent-demo-dot {
+  cursor: pointer; width: 9px; height: 9px; padding: 0; border-radius: 50%;
+  background: var(--line); border: none;
+}
+.agent-demo-dot.active { background: var(--ink); }
+.agent-demo-progress { height: 3px; background: var(--soft); border-radius: 0 0 16px 16px; overflow: hidden; }
+.agent-demo-progress-fill { height: 100%; width: 0; background: var(--ink); }
+.agent-demo button:focus-visible, .agent-demo a:focus-visible {
+  outline: 2px solid var(--ink); outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+  .agent-demo {
+    top: auto; right: 0; left: 0; bottom: 0; width: auto;
+    max-height: 68vh; border-radius: 18px 18px 0 0;
+    border-left: none; border-right: none; border-bottom: none;
+  }
+}

@@ -38,6 +38,7 @@ const STR = {
       + 'ICON has run the full cycle in Davos in 2025 and 2026 and returns in '
       + 'January 2027. The same process, applied to land, is how BYLD builds housing.',
     ctaPlots: 'See plots in Madrid',
+    ctaAgent: 'Watch AGENT being built — live',
     ctaTalk: 'Talk to BYLD',
     stages: ['Brief', 'Design', 'Approved', 'Manufactured', 'Assembled', 'In use', 'Reused', 'Repeat'],
     steps: [
@@ -115,6 +116,7 @@ const STR = {
       + 'El ICON ha completado el ciclo en Davos en 2025 y 2026 y vuelve en enero '
       + 'de 2027. El mismo proceso, aplicado al suelo, es como BYLD construye vivienda.',
     ctaPlots: 'Ver parcelas en Madrid',
+    ctaAgent: 'Ver AGENT en construcción — en directo',
     ctaTalk: 'Hablar con BYLD',
     stages: ['Encargo', 'Diseño', 'Aprobado', 'Fabricado', 'Montado', 'En uso', 'Reutilizado', 'Repetir'],
     steps: [
@@ -241,7 +243,8 @@ export function openIconDemo(map, { lang = 'en', onExit, onSeePlots } = {}) {
         ${closing
           ? `<p>${t.closingBody}</p>
              <div class="icon-demo-ctas">
-               <button type="button" class="icon-demo-cta icon-demo-cta--primary">${t.ctaPlots}</button>
+               <a class="icon-demo-cta icon-demo-cta--primary" href="../agent/">${t.ctaAgent}</a>
+               <button type="button" class="icon-demo-cta">${t.ctaPlots}</button>
                <a class="icon-demo-cta" href="https://gobyld.com/" target="_blank" rel="noopener">${t.ctaTalk}</a>
              </div>`
           : `<div class="icon-demo-stepno">${t.stepOf(idx + 1, t.steps.length)}</div>
@@ -272,7 +275,7 @@ export function openIconDemo(map, { lang = 'en', onExit, onSeePlots } = {}) {
     el.querySelector('.icon-demo-play').addEventListener('click', togglePlay);
     el.querySelectorAll('.icon-demo-dot').forEach((d) =>
       d.addEventListener('click', () => go(Number(d.dataset.i))));
-    const cta = el.querySelector('.icon-demo-cta--primary');
+    const cta = el.querySelector('.icon-demo-ctas button');
     if (cta) cta.addEventListener('click', () => { close(); if (onSeePlots) onSeePlots(); });
 
     const [center, zoom] = CAMERAS[idx];

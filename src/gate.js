@@ -21,8 +21,8 @@ function overlay() {
   el.innerHTML = `
     <form class="gate-box" autocomplete="off" novalidate>
       <div class="gate-brand">BYLD</div>
-      <h1>Madrid Site Analysis</h1>
-      <p>This tool is for BYLD collaborators. Enter the access password to continue.</p>
+      <h1>Madrid plots</h1>
+      <p>What can be built, what it sells for, who can build it. For BYLD collaborators — enter the access password.</p>
       <input type="password" name="password" placeholder="Access password" required autocomplete="off" autofocus>
       <button type="submit">Unlock</button>
       <p class="gate-error" hidden>That password isn’t right.</p>

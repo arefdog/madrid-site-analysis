@@ -7,6 +7,12 @@
 // Flip to false to put /icon behind the password too. One line, by design.
 export const ICON_DEMO_PUBLIC = true;
 
+// AGENT live-process demo (/agent): same pattern as /icon — when true it
+// opens without the collaborator password, in demo mode only (no layer
+// panel, no plot or supplier detail; exiting prompts the gate). Flip to
+// false to put /agent behind the password too. One line, by design.
+export const AGENT_DEMO_PUBLIC = true;
+
 export const MAP = {
   center: [40.45, -3.7], // Comunidad de Madrid, roughly centred
   zoom: 9,

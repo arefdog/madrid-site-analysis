@@ -39,8 +39,8 @@ function popup(p) {
   if (p.email && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(p.email)) {
     links.push(`<a href="mailto:${esc(p.email)}">${esc(p.email)}</a>`);
   }
-  return `<b>${esc(p.name)}</b><br>`
-    + `<span style="color:${fam.color}">●</span> ${esc(p.category)}<br>`
+  return `<div class="pop-verdict ok">${esc(p.name)}<small>Prefab builder serving Spain · verify scope before relying</small></div>`
+    + `<span style="color:${fam.color}">●</span> ${esc(p.category)} <span class="ev ev-estimate">Dataset record</span><br>`
     + (p.material_system ? `System: ${esc(p.material_system)}<br>` : '')
     + (p.hq_factory ? `HQ/factory: ${esc(p.hq_factory)}<br>` : '')
     + (p.scope ? `Scope: ${esc(p.scope)}<br>` : '')
@@ -93,8 +93,8 @@ export default {
       const ctl = L.control({ position: 'bottomright' });
       ctl.onAdd = () => {
         const div = L.DomUtil.create('div', 'leaflet-bar');
-        div.style.cssText = 'background:#fff;padding:8px 10px;font:12px/1.5 sans-serif;color:#222;max-width:230px';
-        div.innerHTML = `<b>Suppliers</b> <span data-supplier-count style="color:#666"></span><br>`
+        div.style.cssText = 'background:#fff;padding:12px 14px;font:12.5px/1.6 "Helvetica Neue",Helvetica,Arial,sans-serif;color:#0a0a0a;max-width:240px;border-radius:14px';
+        div.innerHTML = `<b>Who can build it?</b> <span data-supplier-count style="color:#5f5f5f"></span><br>`
           + `<label>System <select data-f="family"><option value="all">All</option>`
           + FAMILIES.map((f) => `<option value="${f.id}">${f.label}</option>`).join('')
           + `</select></label><br>`

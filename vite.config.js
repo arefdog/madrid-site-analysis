@@ -8,8 +8,8 @@ export default defineConfig({
   server: { port: 4601, host: '127.0.0.1' },
   build: {
     outDir: 'dist', sourcemap: false,
-    // /icon is a real directory entry (icon/index.html) so the demo route
+    // /icon and /agent are real directory entries so the demo routes
     // works on GitHub Pages static hosting with no rewrite rules.
-    rollupOptions: { input: { main: 'index.html', icon: 'icon/index.html' } },
+    rollupOptions: { input: { main: 'index.html', icon: 'icon/index.html', agent: 'agent/index.html' } },
   },
 });
