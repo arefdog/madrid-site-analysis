@@ -16,6 +16,7 @@
 
 import base from './base.js';
 import purchasingPower from './purchasingPower.js';
+import marketLiquidity from './marketLiquidity.js';
 import transport from './transport.js';
 import topography from './topography.js';
 import cadastre from './cadastre.js';
@@ -24,6 +25,8 @@ import landcover from './landcover.js';
 import water from './water.js';
 import airbnb from './airbnb.js';
 import hotels from './hotels.js';
+import suppliers from './suppliers.js';
+import byldProjects from './byldProjects.js';
 import scores from './scores.js';
 import sites from './sites.js';
 import masterplan from './masterplan.js';
@@ -36,14 +39,17 @@ export const layers = [
   base,
   plotCard,
   sites,
+  byldProjects,
   masterplan,
   microparcels,
   rusticoEngine,
   protectedZoning,
   scores,
   purchasingPower,
+  marketLiquidity,
   airbnb,
   hotels,
+  suppliers,
   transport,
   topography,
   cadastre,

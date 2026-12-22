@@ -1,5 +1,5 @@
 import L from 'leaflet';
-import zoning from '../../data/cm-protected-zonification.json';
+import zoningUrl from '../../data/cm-protected-zonification.json?url';
 
 // Protected-area zoning of the Comunidad de Madrid — the internal PORN/PRUG
 // zonification of the region's protected areas, not just their outlines.
@@ -45,6 +45,9 @@ export default {
   create() {
     const group = L.layerGroup();
 
+    // Zoning geometry is ~1.6 MB: fetched as a static asset on first
+    // activation instead of inlined into the JS bundle.
+    fetch(zoningUrl).then((r) => r.json()).then((zoning) => {
     group.addLayer(L.geoJSON(zoning, {
       style: (f) => styleFor(f.properties.tier),
       onEachFeature: (f, lyr) => {
@@ -57,6 +60,7 @@ export default {
           { maxWidth: 260 });
       },
     }));
+    }).catch((e) => console.warn('[cm-zoning]', e.message));
 
     // On-map legend (top-right; the left is the panel, bottom-right the constraints card).
     const control = L.control({ position: 'topright' });

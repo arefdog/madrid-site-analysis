@@ -1,0 +1,5019 @@
+{
+ "type": "FeatureCollection",
+ "name": "BYLD suppliers Spain",
+ "metadata": {
+  "compiled": "2026-12-21",
+  "total": 245,
+  "geocoded": 222,
+  "precision": "town-level HQ/factory unless flagged country/unknown; jitter overlapping town pins in map UI"
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.6136374,
+     43.3811376
+    ]
+   },
+   "properties": {
+    "name": "Egoin Wood Group (now Finsa)",
+    "category": "CLT / mass timber / glulam — Spanish producers and fabricators",
+    "material_system": "CLT, glulam, light frame",
+    "hq_factory": "Natxitua Bizkaia; plants Legutio Alava",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Kit+supply+erection, envelope",
+    "email": "info@egoin.com",
+    "url": "https://egoin.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.1471228,
+     43.2461745
+    ]
+   },
+   "properties": {
+    "name": "Xilonor (Finsa/Maderas Goiriz)",
+    "category": "CLT / mass timber / glulam — Spanish producers and fabricators",
+    "material_system": "CLT CNC",
+    "hq_factory": "Coirós, A Coruña",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Panel kit supply",
+    "email": "clt@xilonor.es",
+    "url": "https://xilonor.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.8775308,
+     41.9735499
+    ]
+   },
+   "properties": {
+    "name": "Grup Boix",
+    "category": "CLT / mass timber / glulam — Spanish producers and fabricators",
+    "material_system": "CLT, glulam",
+    "hq_factory": "Puig-reig, Barcelona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Panel kit, construction div.",
+    "email": "comercial@grupboix.com",
+    "url": "https://grupboix.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.1354914,
+     42.4430046
+    ]
+   },
+   "properties": {
+    "name": "Fustes Sebastià (SolidCLT)",
+    "category": "CLT / mass timber / glulam — Spanish producers and fabricators",
+    "material_system": "CLT, glulam, KVH",
+    "hq_factory": "Rialp, Lleida",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Kit+engineering+erection",
+    "email": "comercial@sebastia.eu",
+    "url": "https://sebastia.eu"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.4442782,
+     40.9753365
+    ]
+   },
+   "properties": {
+    "name": "Treehood",
+    "category": "CLT / mass timber / glulam — Spanish producers and fabricators",
+    "material_system": "CLT, glulam, KVH",
+    "hq_factory": "Andorra, Teruel; office Barcelona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Kit+transport+erection",
+    "email": "comercial@treehood.es",
+    "url": "https://treehood.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.3520513,
+     42.6691469
+    ]
+   },
+   "properties": {
+    "name": "Grupo Gámiz",
+    "category": "CLT / mass timber / glulam — Spanish producers and fabricators",
+    "material_system": "Hardwood glulam",
+    "hq_factory": "Kanpezu, Álava",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Beam kit supply",
+    "email": "sales@grupogamiz.com",
+    "url": "https://grupogamiz.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.8755997,
+     41.8631839
+    ]
+   },
+   "properties": {
+    "name": "Tallfusta",
+    "category": "CLT / mass timber / glulam — Spanish producers and fabricators",
+    "material_system": "Kerto-Ripa LVL, light frame, CLT erection",
+    "hq_factory": "Balsareny, Barcelona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Panel kit+erection",
+    "email": "info@tallfusta.com",
+    "url": "https://tallfusta.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.9017443,
+     39.72563
+    ]
+   },
+   "properties": {
+    "name": "Nemetona CLT",
+    "category": "CLT / mass timber / glulam — Spanish producers and fabricators",
+    "material_system": "Black pine glulam, CLT planned",
+    "hq_factory": "Almodóvar del Pinar, Cuenca",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Emerging",
+    "email": "",
+    "url": "https://nemetona.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.6396906,
+     42.8338
+    ]
+   },
+   "properties": {
+    "name": "Madergia",
+    "category": "CLT / mass timber / glulam — Spanish producers and fabricators",
+    "material_system": "CLT, glulam, light frame hybrids",
+    "hq_factory": "Ansoáin, Navarra; Madrid delegation",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Fabrication+supply+erection envelope",
+    "email": "info@madergia.com",
+    "url": "https://madergia.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.703507,
+     40.416782
+    ]
+   },
+   "properties": {
+    "name": "Lignum Tech",
+    "category": "CLT / mass timber / glulam — Spanish producers and fabricators",
+    "material_system": "Timber frame facade/envelope panels, pods",
+    "hq_factory": "Madrid HQ, Cuenca factory",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Envelope kit+install",
+    "email": "info@lignumtech.es",
+    "url": "https://lignumtech.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.0117111,
+     41.6254383
+    ]
+   },
+   "properties": {
+    "name": "Velima System",
+    "category": "CLT / mass timber / glulam — Spanish producers and fabricators",
+    "material_system": "CLT systems",
+    "hq_factory": "Bellpuig, Lleida",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Supply+erection structure",
+    "email": "info@velimasystem.com",
+    "url": "https://velimasystem.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.5995337,
+     37.1734995
+    ]
+   },
+   "properties": {
+    "name": "Iberolam",
+    "category": "CLT / mass timber / glulam — Spanish producers and fabricators",
+    "material_system": "CLT, glulam, light frame",
+    "hq_factory": "Granada",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Engineering, CNC, supply+erection",
+    "email": "info@iberolam.com",
+    "url": "https://iberolam.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.177073,
+     41.3825802
+    ]
+   },
+   "properties": {
+    "name": "GB Legname",
+    "category": "CLT / mass timber / glulam — Spanish producers and fabricators",
+    "material_system": "CLT, glulam representation",
+    "hq_factory": "Barcelona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Trading+technical office",
+    "email": "info@gb-legname.com",
+    "url": "https://gb-legname.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "name": "EcoHabita",
+    "category": "CLT / mass timber / glulam — Spanish producers and fabricators",
+    "material_system": "CLT system building",
+    "hq_factory": "Spain",
+    "geocode_precision": "unknown",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Builds with CLT",
+    "email": "info@ecohabita.es",
+    "url": "https://ecohabita.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "name": "Yardina Home",
+    "category": "CLT / mass timber / glulam — Spanish producers and fabricators",
+    "material_system": "Modular CLT homes via partners",
+    "hq_factory": "Spain",
+    "geocode_precision": "unknown",
+    "b2b_b2c": "B2C",
+    "scope": "Turnkey via partners",
+    "email": "info@yardina.com",
+    "url": "https://yardina-home.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.7760138,
+     37.8845813
+    ]
+   },
+   "properties": {
+    "name": "Onesta",
+    "category": "CLT / mass timber / glulam — Spanish producers and fabricators",
+    "material_system": "CLT, LVL, glulam catalogue",
+    "hq_factory": "Córdoba + distribution centres",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Import/distribution",
+    "email": "info@onesta.es",
+    "url": "https://onesta.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.3488606,
+     39.528475
+    ]
+   },
+   "properties": {
+    "name": "Yubero & Belmonte",
+    "category": "CLT / mass timber / glulam — Spanish producers and fabricators",
+    "material_system": "Glulam, CLT, KVH agency",
+    "hq_factory": "Meliana, Valencia",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Direct supply agency",
+    "email": "maderas@yubel.com",
+    "url": "https://yubel.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.3763353,
+     39.4697065
+    ]
+   },
+   "properties": {
+    "name": "Mikasha Ibérica",
+    "category": "CLT / mass timber / glulam — Spanish producers and fabricators",
+    "material_system": "KLH CLT supply/erection",
+    "hq_factory": "Valencia",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Supply+logistics+erection",
+    "email": "mikashaiberica@gmail.com",
+    "url": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.3763353,
+     39.4697065
+    ]
+   },
+   "properties": {
+    "name": "Woodea",
+    "category": "CLT / mass timber / glulam — Spanish producers and fabricators",
+    "material_system": "Mass timber platform",
+    "hq_factory": "Valencia/Madrid/Barcelona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B developers",
+    "scope": "Design-build contractor",
+    "email": "hola@woodea.es",
+    "url": "https://woodea.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.9017313,
+     41.5162832
+    ]
+   },
+   "properties": {
+    "name": "Arquima",
+    "category": "Light timber frame",
+    "material_system": "Light frame, CLT hybrid, Passivhaus",
+    "hq_factory": "Abrera, Barcelona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Envelope manufacture+erection",
+    "email": "info@arquima.net",
+    "url": "https://arquima.net"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.7331808,
+     40.3070639
+    ]
+   },
+   "properties": {
+    "name": "EntramaDHOs Metis",
+    "category": "Light timber frame",
+    "material_system": "Light frame Passivhaus panels",
+    "hq_factory": "Getafe, Madrid",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Envelope/houses",
+    "email": "",
+    "url": "https://entramadhosmetis.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.703507,
+     40.416782
+    ]
+   },
+   "properties": {
+    "name": "GreenFrame",
+    "category": "Light timber frame",
+    "material_system": "Light frame built on site",
+    "hq_factory": "Madrid",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Turnkey claimed",
+    "email": "gestion@greenframe.es",
+    "url": "https://greenframe.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.7007794,
+     40.7822384
+    ]
+   },
+   "properties": {
+    "name": "BioPasiva / 100x100 Madera",
+    "category": "Light timber frame",
+    "material_system": "Panelised light frame CNC",
+    "hq_factory": "Guadalix de la Sierra, Madrid",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Envelope, turnkey, third-party fabrication",
+    "email": "comercial@biopasiva.com",
+    "url": "https://biopasiva.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.9667964,
+     37.7846607
+    ]
+   },
+   "properties": {
+    "name": "Milcasas Prefabricadas",
+    "category": "Light timber frame",
+    "material_system": "Automated light frame panels",
+    "hq_factory": "Torre-Pacheco, Murcia",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B-first+B2C",
+    "scope": "Open/closed panels, kits, white-label",
+    "email": "milcasas.es@gmail.com",
+    "url": "https://fabricamilcasas.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.9942274,
+     42.747826
+    ]
+   },
+   "properties": {
+    "name": "American LH",
+    "category": "Light timber frame",
+    "material_system": "Light frame+glulam+CLT Passivhaus",
+    "hq_factory": "Lantarón, Álava",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Structure/kit+assembly",
+    "email": "comercial@americanlh.com",
+    "url": "https://americanlh.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.0100492,
+     41.5629623
+    ]
+   },
+   "properties": {
+    "name": "Conar Systems",
+    "category": "Light timber frame",
+    "material_system": "EcoPanel KNR light frame",
+    "hq_factory": "Terrassa, Barcelona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B only",
+    "scope": "Structure/envelope+assembly 3-5d",
+    "email": "info@conarsystems.com",
+    "url": "https://conarsystems.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.7987525,
+     38.0925078
+    ]
+   },
+   "properties": {
+    "name": "Eco Estructuras M3",
+    "category": "Light timber frame",
+    "material_system": "Light frame structure",
+    "hq_factory": "Cehegín, Murcia",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B only",
+    "scope": "Structure+transport+assembly",
+    "email": "info@ecoestructurasm3.com",
+    "url": "https://ecoestructurasm3.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.6017128,
+     42.3385404
+    ]
+   },
+   "properties": {
+    "name": "Medgón",
+    "category": "Light timber frame",
+    "material_system": "Light frame, Kerto-Ripa, Passivhaus",
+    "hq_factory": "Carrión de los Condes, Palencia",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Structure/envelope to turnkey",
+    "email": "informacion@medgon.com",
+    "url": "https://medgon.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.8019783,
+     43.2084398
+    ]
+   },
+   "properties": {
+    "name": "Precom",
+    "category": "Light timber frame",
+    "material_system": "Light frame+CLT+glulam passive",
+    "hq_factory": "Bedia, Bizkaia",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Engineering+fabrication+install",
+    "email": "precom@precom.es",
+    "url": "https://precom.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.6042132,
+     39.2681742
+    ]
+   },
+   "properties": {
+    "name": "Grupo INEX",
+    "category": "Light timber frame",
+    "material_system": "Light frame panels, CLT claims",
+    "hq_factory": "Villarrobledo, Albacete",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Engineering+fabrication+assembly",
+    "email": "info@grupoinex.es",
+    "url": "https://grupoinex.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.177073,
+     41.3825802
+    ]
+   },
+   "properties": {
+    "name": "Mimverd / SIP Modular",
+    "category": "Light timber frame",
+    "material_system": "Light frame+SIP+CLT",
+    "hq_factory": "Barcelona office, Catalonia factory claimed",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Design+fabrication+turnkey",
+    "email": "Administracion@mimverd.com",
+    "url": "https://mimverd.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.66145,
+     42.8505845
+    ]
+   },
+   "properties": {
+    "name": "AK Modular",
+    "category": "Light timber frame",
+    "material_system": "Light timber frame (not steel)",
+    "hq_factory": "Vitoria-Gasteiz + Coria",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Modular houses",
+    "email": "",
+    "url": "https://akmodular.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.66145,
+     42.8505845
+    ]
+   },
+   "properties": {
+    "name": "Ekoetxea",
+    "category": "Light timber frame",
+    "material_system": "Light frame, CLT, Ytong",
+    "hq_factory": "Vitoria-Gasteiz",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Turnkey north Spain",
+    "email": "comercial@ekoetxea.com",
+    "url": "https://ekoetxea.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.9017313,
+     41.5162832
+    ]
+   },
+   "properties": {
+    "name": "House Habitat",
+    "category": "Light timber frame",
+    "material_system": "Light frame, CLT Passivhaus",
+    "hq_factory": "Abrera, Barcelona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Turnkey or envelope",
+    "email": "info@househabitat.es",
+    "url": "https://househabitat.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.2614527,
+     41.669334
+    ]
+   },
+   "properties": {
+    "name": "AM Prefabricadas",
+    "category": "Light timber frame",
+    "material_system": "Light frame + Ytong",
+    "hq_factory": "L'Ametlla del Vallès, Barcelona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Turnkey Catalonia",
+    "email": "info@amprefabricadas.com",
+    "url": "https://amprefabricadas.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.177073,
+     41.3825802
+    ]
+   },
+   "properties": {
+    "name": "Grupo A&M",
+    "category": "Light timber frame",
+    "material_system": "Light frame panels",
+    "hq_factory": "Barcelona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Turnkey custom",
+    "email": "info@grupoaym.es",
+    "url": "https://grupoaym.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.177073,
+     41.3825802
+    ]
+   },
+   "properties": {
+    "name": "Bosq Habitat",
+    "category": "Light timber frame",
+    "material_system": "Light frame+SIP",
+    "hq_factory": "Barcelona/Sant Boi",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Kit to turnkey",
+    "email": "proyectos@bosqhabitat.es",
+    "url": "https://bosqhabitat.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.177073,
+     41.3825802
+    ]
+   },
+   "properties": {
+    "name": "EKUO Bioconstrucción",
+    "category": "Light timber frame",
+    "material_system": "Light frame, CLT, straw",
+    "hq_factory": "Barcelona/Córdoba",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Catalogue+custom",
+    "email": "info@ekuo.es",
+    "url": "https://ekuobio.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.177073,
+     41.3825802
+    ]
+   },
+   "properties": {
+    "name": "La Llave del Hogar",
+    "category": "Light timber frame",
+    "material_system": "Light frame panels, log",
+    "hq_factory": "Barcelona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Turnkey",
+    "email": "info@lallavedelhogar.es",
+    "url": "https://lallavedelhogar.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.2499294,
+     37.9083153
+    ]
+   },
+   "properties": {
+    "name": "Madercás",
+    "category": "Light timber frame",
+    "material_system": "Light frame",
+    "hq_factory": "Sangonera la Seca, Murcia",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C regional",
+    "scope": "Turnkey",
+    "email": "info@madercas.es",
+    "url": "https://madercas.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.9002334,
+     40.3573787
+    ]
+   },
+   "properties": {
+    "name": "Rubik Home",
+    "category": "Light timber frame",
+    "material_system": "Timber frame Passivhaus",
+    "hq_factory": "Villaviciosa de Odón, Madrid",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Turnkey catalogue/custom",
+    "email": "info@rubikhome.es",
+    "url": "https://rubikhome.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.6823116,
+     43.3776292
+    ]
+   },
+   "properties": {
+    "name": "Tu Casa Natural",
+    "category": "Light timber frame",
+    "material_system": "Light frame laminated pine",
+    "hq_factory": "Entrambasaguas, Cantabria",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Turnkey",
+    "email": "info@tucasanatural.com",
+    "url": "https://tucasanatural.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "name": "Ideas Exteriores",
+    "category": "Light timber frame",
+    "material_system": "Timber home kits, log, SIP",
+    "hq_factory": "Spain, HQ not published",
+    "geocode_precision": "unknown",
+    "b2b_b2c": "B2C+B2B kits",
+    "scope": "Kit basic/standard/passive",
+    "email": "info@ideas-exteriores.com",
+    "url": "https://ideas-exteriores.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.0570346,
+     41.3667951
+    ]
+   },
+   "properties": {
+    "name": "TMD Ecofusion Homes",
+    "category": "Light timber frame",
+    "material_system": "Light frame, Jetta-Talo distributor",
+    "hq_factory": "Sant Joan Despí, Barcelona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Kit to turnkey",
+    "email": "info@tmdhomes.es",
+    "url": "https://tmdhomes.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.32942,
+     37.368131
+    ]
+   },
+   "properties": {
+    "name": "HOGE",
+    "category": "Light timber frame",
+    "material_system": "Light frame+CLT BIM/CNC",
+    "hq_factory": "Carrión de los Céspedes, Sevilla",
+    "geocode_precision": "town",
+    "b2b_b2c": "Unclear",
+    "scope": "Design-manufacture-erection claimed",
+    "email": "",
+    "url": "https://hoge.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.7290459,
+     38.3791541
+    ]
+   },
+   "properties": {
+    "name": "WES Panel",
+    "category": "Light timber frame",
+    "material_system": "Large timber panels/modular",
+    "hq_factory": "Monforte del Cid, Alicante",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Panel kit to turnkey",
+    "email": "comercial2@wespanel.com",
+    "url": "https://wespanel.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.0848815,
+     41.4707933
+    ]
+   },
+   "properties": {
+    "name": "Noem",
+    "category": "Light timber frame",
+    "material_system": "Light frame/CLT bespoke",
+    "hq_factory": "Sant Cugat del Vallès",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Turnkey",
+    "email": "contact@noem.com",
+    "url": "https://noem.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6668237,
+     43.2086195
+    ]
+   },
+   "properties": {
+    "name": "Casas Cube",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "Volumetric steel modules, concrete slab",
+    "hq_factory": "Carballo, A Coruña; Madrid office",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Turnkey incl project/licence pack",
+    "email": "info@casascube.com",
+    "url": "https://casasprefabricadascube.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.703507,
+     40.416782
+    ]
+   },
+   "properties": {
+    "name": "Atlántida Homes",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "3D modular steel+concrete",
+    "hq_factory": "Madrid (Grupo Riofrío)",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Turnkey",
+    "email": "",
+    "url": "https://atlantidahomes.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.8492688,
+     40.1248436
+    ]
+   },
+   "properties": {
+    "name": "MasArea Modular",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "3D/2D steel modules, concrete floors",
+    "hq_factory": "Illescas, Toledo",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "T0 structure to turnkey ladder",
+    "email": "info@masarea.com",
+    "url": "https://masarea.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.8559154,
+     38.9950921
+    ]
+   },
+   "properties": {
+    "name": "OH Casas",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "Volumetric steel+concrete",
+    "hq_factory": "Albacete",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Turnkey",
+    "email": "info@ohcasas.es",
+    "url": "https://ohcasas.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.5532185,
+     39.5907339
+    ]
+   },
+   "properties": {
+    "name": "ABC Arquitectura Modular",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "Steel volumetric modules",
+    "hq_factory": "La Pobla de Vallbona, Valencia",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Module supply to turnkey",
+    "email": "info@abcmodular.com",
+    "url": "https://abcmodular.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.3548724,
+     37.8855696
+    ]
+   },
+   "properties": {
+    "name": "Arquitectura Modular",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "Metal skeleton+sandwich panel",
+    "hq_factory": "Librilla, Murcia",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Turnkey",
+    "email": "arquitectura-modular@arquitectura-modular.com",
+    "url": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.7817506,
+     37.1824646
+    ]
+   },
+   "properties": {
+    "name": "CIMPRA",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "Steel modular EN1090",
+    "hq_factory": "Utrera, Sevilla",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Turnkey custom",
+    "email": "cimpra@cimpra.es",
+    "url": "https://cimpra.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.0214851,
+     39.1585549
+    ]
+   },
+   "properties": {
+    "name": "Anrobox (Grupo ANRO)",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "Bolted demountable steel modules",
+    "hq_factory": "Tomelloso, Ciudad Real",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Turnkey buildings",
+    "email": "info@anrobox.com",
+    "url": "https://anrobox.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.7111612,
+     42.8076014
+    ]
+   },
+   "properties": {
+    "name": "3DModular",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "3D steel modules",
+    "hq_factory": "Arazuri-Orkoien, Navarra",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Turnkey modules",
+    "email": "info.3dm@3dmodular.com",
+    "url": "https://3dmodular.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.6812477,
+     42.3448498
+    ]
+   },
+   "properties": {
+    "name": "Grupo Eurocasa / Eurocasas",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "Modules on steel chassis, sandwich panel",
+    "hq_factory": "Burgos",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C+professional",
+    "scope": "Finished modules",
+    "email": "contacto@eurocasas.com",
+    "url": "https://eurocasas.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.7948637,
+     38.2498611
+    ]
+   },
+   "properties": {
+    "name": "KEU",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "Compact steel transportable units 23-77m2",
+    "hq_factory": "Elche/Crevillente, Alicante",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C+hospitality",
+    "scope": "Plug-play turnkey",
+    "email": "keu@keu.es",
+    "url": "https://keu.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.703507,
+     40.416782
+    ]
+   },
+   "properties": {
+    "name": "A-cero Tech",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "Volumetric steel-concrete modules",
+    "hq_factory": "Madrid studio",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C+B2B",
+    "scope": "Turnkey catalogue/bespoke",
+    "email": "a-cero@a-cero.com",
+    "url": "https://a-cero-tech.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.9222186,
+     43.5555299
+    ]
+   },
+   "properties": {
+    "name": "Room2030",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "Smart modular 2D/3D steel heritage",
+    "hq_factory": "Avilés, Asturias",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Turnkey",
+    "email": "info@room2030.com",
+    "url": "https://room2030.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.177073,
+     41.3825802
+    ]
+   },
+   "properties": {
+    "name": "Barcelona Housing Systems",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "Light steel panelised plurifamiliar",
+    "hq_factory": "Barcelona, historic Toro plant",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Turnkey EPC claimed",
+    "email": "info@barcelonahousingsystems.com",
+    "url": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.4881708,
+     38.3436365
+    ]
+   },
+   "properties": {
+    "name": "Casa Domino",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "3x3x6 steel modules",
+    "hq_factory": "Alicante studio",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B promoters",
+    "scope": "Finished modules",
+    "email": "estudio@albertoburgos.es",
+    "url": "https://casadomino.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.9484945,
+     37.2575874
+    ]
+   },
+   "properties": {
+    "name": "Biokubik",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "Steel frame villas, pods",
+    "hq_factory": "Huelva",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C+B2B",
+    "scope": "Turnkey",
+    "email": "",
+    "url": "https://biokubik.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.4736796,
+     42.3560509
+    ]
+   },
+   "properties": {
+    "name": "Cofitor",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "Steel structure modular, SATE",
+    "hq_factory": "Albelda de Iregua, La Rioja",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Turnkey",
+    "email": "casasprefabricadas@cofitor.com",
+    "url": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.177073,
+     41.3825802
+    ]
+   },
+   "properties": {
+    "name": "ModulNode 3D",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "3D steel modules BIM/DfMA",
+    "hq_factory": "Barcelona area",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Modules+assembly",
+    "email": "admin@modulnode3d.com",
+    "url": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.0806453,
+     41.5331789
+    ]
+   },
+   "properties": {
+    "name": "STEELFRAMING.ES",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "Cold-formed LSF panelisation",
+    "hq_factory": "Sant Quirze del Vallès, Barcelona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Structure design/fab/assembly",
+    "email": "info@steelframing.es",
+    "url": "https://steelframing.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.9388829,
+     41.5935919
+    ]
+   },
+   "properties": {
+    "name": "Steel Tec Europa",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "LSF CNC BIM EN1090",
+    "hq_factory": "Cuarte de Huerva, Zaragoza",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Structure fab+assembly",
+    "email": "info@steel-tec.es",
+    "url": "https://steel-tec.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.2329,
+     39.8236
+    ]
+   },
+   "properties": {
+    "name": "Stalart",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "LSF design/fab/install",
+    "hq_factory": "La Vall d'Uixó, Castellón + Poland",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Structure-only package",
+    "email": "info@stalart.es",
+    "url": "https://stalart.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.46098,
+     39.4572928
+    ]
+   },
+   "properties": {
+    "name": "TecniSteel",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "LSF structures/panels",
+    "hq_factory": "Alaquàs, Valencia",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Structure/panel+construction",
+    "email": "info@tecnisainternacional.es",
+    "url": "https://tecnisteel.net"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.1142313,
+     40.1549585
+    ]
+   },
+   "properties": {
+    "name": "Steel Home Spain",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "LSF profiles+housing",
+    "hq_factory": "Las Ventas de Retamosa, Toledo",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Profiles, structure, houses",
+    "email": "comercial@steelhomespain.com",
+    "url": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.0343336,
+     38.7938437
+    ]
+   },
+   "properties": {
+    "name": "Acerma / Minihousing",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "LSF profiles/panels, modules",
+    "hq_factory": "Pedreguer, Alicante",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Profiles to turnkey modular",
+    "email": "info@acerma.es",
+    "url": "https://acerma.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.7760138,
+     37.8845813
+    ]
+   },
+   "properties": {
+    "name": "Seco Steel",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "LSF structure+envelope",
+    "hq_factory": "Córdoba",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Structure or structure+envelope",
+    "email": "info@secosteel.com",
+    "url": "https://secosteel.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.9017313,
+     41.5162832
+    ]
+   },
+   "properties": {
+    "name": "Light Steel Framing",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "LSF engineering/fab/assembly",
+    "hq_factory": "Abrera, Barcelona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Structure to turnkey",
+    "email": "info@lightsteelframing.es",
+    "url": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.6303608,
+     41.672172
+    ]
+   },
+   "properties": {
+    "name": "StarModul",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "Bolted tubular steel+sandwich kit",
+    "hq_factory": "Torre-serona Lleida + Reus",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Kit / kit+assembly / local turnkey",
+    "email": "info@starmodul.com",
+    "url": "https://casa-industrializada.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.8758396,
+     40.4933095
+    ]
+   },
+   "properties": {
+    "name": "Modularium / MODIKO partners",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "Galvanised steel element system",
+    "hq_factory": "Las Rozas, Madrid; Mérida",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C via partners",
+    "scope": "Turnkey via local builder",
+    "email": "modiko@modiko.es",
+    "url": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6972901,
+     42.2534847
+    ]
+   },
+   "properties": {
+    "name": "Puzzle Vivienda Modular",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "LSF bespoke, collective w/ Remagin",
+    "hq_factory": "Vigo/Tui, Pontevedra",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Turnkey / structure coordination",
+    "email": "administracion@puzzlemodular.com",
+    "url": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.8901772,
+     39.9522413
+    ]
+   },
+   "properties": {
+    "name": "Vilaes",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "LSF Passivhaus",
+    "hq_factory": "Talavera de la Reina, Toledo",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Turnkey",
+    "email": "contacto@vilaes.com",
+    "url": "https://vilaes.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.4422005,
+     36.7647913
+    ]
+   },
+   "properties": {
+    "name": "Steelo",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "LSF catalogue",
+    "hq_factory": "Málaga/Madrid",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Obra gris nationwide, turnkey local",
+    "email": "info@steelo.es",
+    "url": "https://steelo.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "name": "Steel Spain",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "LSF supply",
+    "hq_factory": "Unverified",
+    "geocode_precision": "unknown",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "System supply",
+    "email": "info@steelspain.com",
+    "url": "https://steelspain.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "name": "MODUL'OPEN",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "Modular coordination",
+    "hq_factory": "Spain/Europe partners",
+    "geocode_precision": "unknown",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Design/coordinate",
+    "email": "",
+    "url": "https://modulopen.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.1634168,
+     38.7893804
+    ]
+   },
+   "properties": {
+    "name": "Molmex Group",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "LSF assembly via Stalart",
+    "hq_factory": "Jávea, Alicante",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Turnkey",
+    "email": "",
+    "url": "https://molmexgroup.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.9819765,
+     40.6483467
+    ]
+   },
+   "properties": {
+    "name": "Arcitur",
+    "category": "Steel modular / volumetric / light steel framing",
+    "material_system": "Steel modular claimed",
+    "hq_factory": "Claimed Collado Villalba, Madrid",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C+B2B claimed",
+    "scope": "Turnkey claimed",
+    "email": "",
+    "url": "https://arciturhomes.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.8758396,
+     40.4933095
+    ]
+   },
+   "properties": {
+    "name": "Modular Home",
+    "category": "Concrete panel / precast / volumetric concrete",
+    "material_system": "Architectural concrete panels",
+    "hq_factory": "Las Rozas HQ, factory Cáceres",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C+B2B",
+    "scope": "Shell to turnkey",
+    "email": "info@modularhome.es",
+    "url": "https://modularhome.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.177073,
+     41.3825802
+    ]
+   },
+   "properties": {
+    "name": "Hormipresa / Living",
+    "category": "Concrete panel / precast / volumetric concrete",
+    "material_system": "Precast concrete Hybrid/Arctic Wall",
+    "hq_factory": "Barcelona HQ, Tarragona+Puertollano factories",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Envelope to turnkey",
+    "email": "living@hormipresa.com",
+    "url": "https://hormipresa.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.4138577,
+     39.2924334
+    ]
+   },
+   "properties": {
+    "name": "Casas inHAUS",
+    "category": "Concrete panel / precast / volumetric concrete",
+    "material_system": "3D modular concrete+steel",
+    "hq_factory": "Almussafes, Valencia",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C premium",
+    "scope": "Turnkey 95% factory",
+    "email": "info@casasinhaus.com",
+    "url": "https://casasinhaus.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.8133,
+     40.4359
+    ]
+   },
+   "properties": {
+    "name": "Ávita / Wallex (Grupo Avintia+Cemex)",
+    "category": "Concrete panel / precast / volumetric concrete",
+    "material_system": "2D concrete multilayer panels",
+    "hq_factory": "Pozuelo HQ, Aranda de Duero factory",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Envelope/structure, Avintia delivery",
+    "email": "info@avintia.es",
+    "url": "https://avitasystem.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.68133,
+     41.9142758
+    ]
+   },
+   "properties": {
+    "name": "CompactHabit",
+    "category": "Concrete panel / precast / volumetric concrete",
+    "material_system": "eMii volumetric concrete/hybrid",
+    "hq_factory": "Cardona, Barcelona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Turnkey modules/buildings",
+    "email": "info@compacthabit.com",
+    "url": "https://compacthabit.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.0167,
+     41.5833
+    ]
+   },
+   "properties": {
+    "name": "Grup PMP / Prêt-à-porter (Pujol)",
+    "category": "Concrete panel / precast / volumetric concrete",
+    "material_system": "Industrialised concrete Khanvian",
+    "hq_factory": "Lleida, factory Les Borges Blanques",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C+B2B",
+    "scope": "Turnkey / system to professionals",
+    "email": "miproyecto@pmp-pretaporter.com",
+    "url": "https://pretaportercasas.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.8886,
+     41.6297
+    ]
+   },
+   "properties": {
+    "name": "Prefabricats Pujol",
+    "category": "Concrete panel / precast / volumetric concrete",
+    "material_system": "General precast concrete",
+    "hq_factory": "Mollerussa, Lleida + plants",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Components/structure/envelope",
+    "email": "atencionalcliente@prefabricatspujol.com",
+    "url": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.928603,
+     40.5762809
+    ]
+   },
+   "properties": {
+    "name": "The Concrete Home",
+    "category": "Concrete panel / precast / volumetric concrete",
+    "material_system": "Prefab RC walls only",
+    "hq_factory": "Torrelodones, Madrid",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Turnkey, walls prefab rest on site",
+    "email": "info@theconcretehome.com",
+    "url": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.8758396,
+     40.4933095
+    ]
+   },
+   "properties": {
+    "name": "Hormitech",
+    "category": "Concrete panel / precast / volumetric concrete",
+    "material_system": "Precast load-bearing walls+slabs",
+    "hq_factory": "Las Rozas, Madrid",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C+developers",
+    "scope": "Turnkey closed price",
+    "email": "info@hormitech.es",
+    "url": "https://hormitech.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.2437968,
+     41.9286247
+    ]
+   },
+   "properties": {
+    "name": "Roansa",
+    "category": "Concrete panel / precast / volumetric concrete",
+    "material_system": "Industrialised concrete panels",
+    "hq_factory": "Olost+Vic, Barcelona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Structure/envelope kit+assembly",
+    "email": "roansa@roansa.cat",
+    "url": "https://roansa.cat"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.4746076,
+     40.4703992
+    ]
+   },
+   "properties": {
+    "name": "Hermo",
+    "category": "Concrete panel / precast / volumetric concrete",
+    "material_system": "Precast panels/slabs/stairs",
+    "hq_factory": "Vinaròs, Castellón",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Components/envelope+assembly",
+    "email": "hola@hermo.net",
+    "url": "https://hermo.net"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.6842101,
+     39.4939368
+    ]
+   },
+   "properties": {
+    "name": "3S Diseño Estructural",
+    "category": "Concrete panel / precast / volumetric concrete",
+    "material_system": "Large concrete panels",
+    "hq_factory": "Cheste, Valencia",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Envelope/structure package",
+    "email": "info@3s.com.es",
+    "url": "https://3s.com.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.8764663,
+     40.4053485
+    ]
+   },
+   "properties": {
+    "name": "CVH Precast / La Casa de Hormigón",
+    "category": "Concrete panel / precast / volumetric concrete",
+    "material_system": "Prefab RC walls+floors",
+    "hq_factory": "Boadilla del Monte, Madrid",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Structure/envelope to turnkey",
+    "email": "comercial@lacasadehormigon.es",
+    "url": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.66275,
+     43.5449422
+    ]
+   },
+   "properties": {
+    "name": "CMI Casas Modulares (Arciresa)",
+    "category": "Concrete panel / precast / volumetric concrete",
+    "material_system": "Lightweight insulating concrete panels",
+    "hq_factory": "Gijón, Asturias",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C+professionals",
+    "scope": "Envelope to turnkey",
+    "email": "info@cmicasasmodulares.com",
+    "url": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "name": "PREHORQUISA",
+    "category": "Concrete panel / precast / volumetric concrete",
+    "material_system": "Precast concrete solutions",
+    "hq_factory": "Spain",
+    "geocode_precision": "unknown",
+    "b2b_b2c": "B2B",
+    "scope": "Components/systems",
+    "email": "",
+    "url": "https://prehorquisa.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "name": "Prefabricats Planas",
+    "category": "Concrete panel / precast / volumetric concrete",
+    "material_system": "Precast concrete",
+    "hq_factory": "Catalonia",
+    "geocode_precision": "unknown",
+    "b2b_b2c": "B2B",
+    "scope": "Components/buildings",
+    "email": "",
+    "url": "https://prefabricatsplanas.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "name": "Modulnor",
+    "category": "Concrete panel / precast / volumetric concrete",
+    "material_system": "Precast/modular",
+    "hq_factory": "Spain",
+    "geocode_precision": "unknown",
+    "b2b_b2c": "B2B",
+    "scope": "Systems",
+    "email": "",
+    "url": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.9350039,
+     43.2630018
+    ]
+   },
+   "properties": {
+    "name": "Adhorna",
+    "category": "Concrete panel / precast / volumetric concrete",
+    "material_system": "Precast buildings/casetas",
+    "hq_factory": "Bilbao (Elecnor)",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Components/envelope",
+    "email": "comercial@adhorna.es",
+    "url": "https://adhorna.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.8749418,
+     41.7532735
+    ]
+   },
+   "properties": {
+    "name": "Evowall",
+    "category": "Other / hybrid / tiny / glamping / catalogue",
+    "material_system": "Steel+lightweight mortar+insulation panels ETA",
+    "hq_factory": "Sant Fruitós de Bages, Barcelona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Envelope kit",
+    "email": "evowall@evowall.com",
+    "url": "https://evowall.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.5699662,
+     39.5463524
+    ]
+   },
+   "properties": {
+    "name": "Terraneum",
+    "category": "Other / hybrid / tiny / glamping / catalogue",
+    "material_system": "3D steel+CLT Living, 3D Scale",
+    "hq_factory": "Riba-roja de Túria, Valencia",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Turnkey integral",
+    "email": "info@terraneum.es",
+    "url": "https://terraneum.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.9124003,
+     40.9996481
+    ]
+   },
+   "properties": {
+    "name": "Moodul",
+    "category": "Other / hybrid / tiny / glamping / catalogue",
+    "material_system": "Steel+concrete modules",
+    "hq_factory": "L'Hospitalet de l'Infant, Tarragona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Turnkey",
+    "email": "",
+    "url": "https://moodul.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.3763353,
+     39.4697065
+    ]
+   },
+   "properties": {
+    "name": "Neobricks",
+    "category": "Other / hybrid / tiny / glamping / catalogue",
+    "material_system": "RC+CLT hybrid own developments",
+    "hq_factory": "Valencia",
+    "geocode_precision": "town",
+    "b2b_b2c": "Developer own-use",
+    "scope": "Own turnkey developments",
+    "email": "clientes@neobricks.es",
+    "url": "https://neobricks.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.8795096,
+     43.3533452
+    ]
+   },
+   "properties": {
+    "name": "Houseoner",
+    "category": "Other / hybrid / tiny / glamping / catalogue",
+    "material_system": "Insulated concrete + light frame",
+    "hq_factory": "Oviedo, Asturias",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C+developments",
+    "scope": "Turnkey design/management",
+    "email": "info@houseoner.com",
+    "url": "https://houseoner.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.9101268,
+     41.6915847
+    ]
+   },
+   "properties": {
+    "name": "Cronotopos",
+    "category": "Other / hybrid / tiny / glamping / catalogue",
+    "material_system": "Modular architecture/construction",
+    "hq_factory": "Zaragoza + Alicante",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Projects",
+    "email": "",
+    "url": "https://cronotopos.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.3763353,
+     39.4697065
+    ]
+   },
+   "properties": {
+    "name": "NIU Houses",
+    "category": "Other / hybrid / tiny / glamping / catalogue",
+    "material_system": "Industrialised housing",
+    "hq_factory": "Valencia",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Turnkey closed cost/time",
+    "email": "",
+    "url": "https://niuhouses.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.703507,
+     40.416782
+    ]
+   },
+   "properties": {
+    "name": "Maestro Casas",
+    "category": "Other / hybrid / tiny / glamping / catalogue",
+    "material_system": "Industrialised housing",
+    "hq_factory": "Madrid",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Catalogue houses",
+    "email": "",
+    "url": "https://maestrocasas.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "name": "House-Matic",
+    "category": "Other / hybrid / tiny / glamping / catalogue",
+    "material_system": "Modular housing",
+    "hq_factory": "Spain",
+    "geocode_precision": "unknown",
+    "b2b_b2c": "B2C",
+    "scope": "Houses",
+    "email": "",
+    "url": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.177073,
+     41.3825802
+    ]
+   },
+   "properties": {
+    "name": "011h",
+    "category": "Other / hybrid / tiny / glamping / catalogue",
+    "material_system": "Industrialised timber housing platform",
+    "hq_factory": "Barcelona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B developers",
+    "scope": "Design-build",
+    "email": "",
+    "url": "https://011h.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.703507,
+     40.416782
+    ]
+   },
+   "properties": {
+    "name": "Lignum Tech (see timber)",
+    "category": "Other / hybrid / tiny / glamping / catalogue",
+    "material_system": "Envelope panels",
+    "hq_factory": "Madrid/Cuenca",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Envelope",
+    "email": "info@lignumtech.es",
+    "url": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "name": "BK Modular",
+    "category": "Other / hybrid / tiny / glamping / catalogue",
+    "material_system": "Glamping modular",
+    "hq_factory": "Spain",
+    "geocode_precision": "unknown",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Glamping units",
+    "email": "",
+    "url": "https://bk-modular.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "name": "Cyestilo",
+    "category": "Other / hybrid / tiny / glamping / catalogue",
+    "material_system": "Glamping prefab",
+    "hq_factory": "Spain",
+    "geocode_precision": "unknown",
+    "b2b_b2c": "B2C",
+    "scope": "Glamping",
+    "email": "",
+    "url": "https://cyestilo.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "name": "Eco Tiny House",
+    "category": "Other / hybrid / tiny / glamping / catalogue",
+    "material_system": "Tiny/glamping",
+    "hq_factory": "Spain",
+    "geocode_precision": "unknown",
+    "b2b_b2c": "B2C",
+    "scope": "Tiny houses",
+    "email": "",
+    "url": "https://ecotiny.house"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.4881708,
+     38.3436365
+    ]
+   },
+   "properties": {
+    "name": "Tucasa Modular",
+    "category": "Other / hybrid / tiny / glamping / catalogue",
+    "material_system": "Modular homes",
+    "hq_factory": "Alicante",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Modular houses",
+    "email": "",
+    "url": "https://tucasamodular.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.0615052,
+     40.2518568
+    ]
+   },
+   "properties": {
+    "name": "Vitale Loft",
+    "category": "Other / hybrid / tiny / glamping / catalogue",
+    "material_system": "Industrial modular",
+    "hq_factory": "Castellón",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Modular buildings",
+    "email": "",
+    "url": "https://vitaleloft.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.8559154,
+     38.9950921
+    ]
+   },
+   "properties": {
+    "name": "Jumica",
+    "category": "Other / hybrid / tiny / glamping / catalogue",
+    "material_system": "Prefab",
+    "hq_factory": "Albacete",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Prefab units",
+    "email": "",
+    "url": "https://jumica.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "name": "Europa Prefabri",
+    "category": "Other / hybrid / tiny / glamping / catalogue",
+    "material_system": "Portable cabins/modules",
+    "hq_factory": "Spain",
+    "geocode_precision": "unknown",
+    "b2b_b2c": "B2B",
+    "scope": "Cabins/modules/canopies",
+    "email": "",
+    "url": "https://europa-prefabri.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "name": "Serena House",
+    "category": "Other / hybrid / tiny / glamping / catalogue",
+    "material_system": "Timber houses from EUR35k",
+    "hq_factory": "Spain",
+    "geocode_precision": "unknown",
+    "b2b_b2c": "B2C",
+    "scope": "Catalogue",
+    "email": "",
+    "url": "https://serena.house"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "name": "Qilak",
+    "category": "Other / hybrid / tiny / glamping / catalogue",
+    "material_system": "Prefab houses",
+    "hq_factory": "Spain",
+    "geocode_precision": "unknown",
+    "b2b_b2c": "B2C",
+    "scope": "Catalogue",
+    "email": "",
+    "url": "https://qilak.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "name": "Tiho Spaces",
+    "category": "Other / hybrid / tiny / glamping / catalogue",
+    "material_system": "Prefab spaces",
+    "hq_factory": "Spain",
+    "geocode_precision": "unknown",
+    "b2b_b2c": "B2C",
+    "scope": "Units",
+    "email": "",
+    "url": "https://tihospaces.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.2546057,
+     41.1172364
+    ]
+   },
+   "properties": {
+    "name": "Arboretum Haus",
+    "category": "Other / hybrid / tiny / glamping / catalogue",
+    "material_system": "GLT/KVH timber",
+    "hq_factory": "Tarragona, Spain",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Houses",
+    "email": "",
+    "url": "https://arboretum.haus"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "name": "Tiny Home",
+    "category": "Other / hybrid / tiny / glamping / catalogue",
+    "material_system": "Steel/cork/timber tiny",
+    "hq_factory": "Spain",
+    "geocode_precision": "unknown",
+    "b2b_b2c": "B2C",
+    "scope": "Tiny houses",
+    "email": "",
+    "url": "https://tinyhome.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "name": "Lotus Tiny House",
+    "category": "Other / hybrid / tiny / glamping / catalogue",
+    "material_system": "Glamping/tiny",
+    "hq_factory": "Spain",
+    "geocode_precision": "unknown",
+    "b2b_b2c": "B2C",
+    "scope": "Tiny",
+    "email": "",
+    "url": "https://lotustinyhouse.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "name": "Nomacompact",
+    "category": "Other / hybrid / tiny / glamping / catalogue",
+    "material_system": "Compact prefab",
+    "hq_factory": "Spain",
+    "geocode_precision": "unknown",
+    "b2b_b2c": "B2C",
+    "scope": "Catalogue",
+    "email": "",
+    "url": "https://nomacompact.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "name": "Alucasa",
+    "category": "Other / hybrid / tiny / glamping / catalogue",
+    "material_system": "Mobile homes manufacturer",
+    "hq_factory": "Spain",
+    "geocode_precision": "unknown",
+    "b2b_b2c": "B2C+professional",
+    "scope": "Mobile/modular homes",
+    "email": "",
+    "url": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.66145,
+     42.8505845
+    ]
+   },
+   "properties": {
+    "name": "Hobycasa",
+    "category": "Other / hybrid / tiny / glamping / catalogue",
+    "material_system": "Nordic log/lama kits",
+    "hq_factory": "Vitoria-Gasteiz, stock DE/NL",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C e-commerce",
+    "scope": "Kit shipped, assembly referrals",
+    "email": "contacto@hobycasa.com",
+    "url": "https://hobycasa.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.083922,
+     38.11602
+    ]
+   },
+   "properties": {
+    "name": "Balticasa",
+    "category": "Other / hybrid / tiny / glamping / catalogue",
+    "material_system": "Baltic wood kits",
+    "hq_factory": "Villacarrillo, Jaén",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Kit+optional assembly",
+    "email": "info@balticasa.com",
+    "url": "https://balticasa.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.692616,
+     42.7887152
+    ]
+   },
+   "properties": {
+    "name": "Woodville",
+    "category": "Other / hybrid / tiny / glamping / catalogue",
+    "material_system": "SIP composite panel modules",
+    "hq_factory": "Zizur Mayor, Navarra",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Modular",
+    "email": "comunicacion@bewoodville.com",
+    "url": "https://bewoodville.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.990173,
+     40.2566885
+    ]
+   },
+   "properties": {
+    "name": "Senmar",
+    "category": "Foreign suppliers actively serving Spain",
+    "material_system": "Light timber frame kits + MOD modular",
+    "hq_factory": "Coja, Portugal",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B-first",
+    "scope": "Structural kit to modular, delivery+assembly",
+    "email": "info@senmar.pt",
+    "url": "https://senmar.pt"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.7290459,
+     38.3791541
+    ]
+   },
+   "properties": {
+    "name": "Norges Hus España",
+    "category": "Foreign suppliers actively serving Spain",
+    "material_system": "Solid wood/timber panel package",
+    "hq_factory": "Monforte del Cid, Alicante factory",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C+B2B",
+    "scope": "Factory package/shell",
+    "email": "comercial@norgeshus.es",
+    "url": "https://norgeshus.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.6632965,
+     41.3875574
+    ]
+   },
+   "properties": {
+    "name": "SchwörerHaus",
+    "category": "Foreign suppliers actively serving Spain",
+    "material_system": "Timber frame prefab",
+    "hq_factory": "Germany, adviser Vilobí del Penedès",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Turnkey/owner-finish",
+    "email": "informacion@schwoerer-venta.es",
+    "url": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.8167,
+     50.4333
+    ]
+   },
+   "properties": {
+    "name": "HUF HAUS",
+    "category": "Foreign suppliers actively serving Spain",
+    "material_system": "Glulam post-beam+glass",
+    "hq_factory": "Hartenfels, Germany, Spain team",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C premium",
+    "scope": "Turnkey",
+    "email": "spain@huf-haus.com",
+    "url": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.4216606,
+     46.3021436
+    ]
+   },
+   "properties": {
+    "name": "Jelovica hiše",
+    "category": "Foreign suppliers actively serving Spain",
+    "material_system": "Timber frame advanced shell",
+    "hq_factory": "Preddvor, Slovenia; Spain SLU Tenerife",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Shell kit+transport+assembly",
+    "email": "info.hise@jelovica.si",
+    "url": "https://jelovica.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.3738,
+     48.2082
+    ]
+   },
+   "properties": {
+    "name": "Stora Enso",
+    "category": "Foreign suppliers actively serving Spain",
+    "material_system": "CLT, glulam, LVL",
+    "hq_factory": "Austria/Finland plants, Spain sales",
+    "geocode_precision": "country",
+    "b2b_b2c": "B2B",
+    "scope": "Panel kit via partners",
+    "email": "buildingsolutions@storaenso.com",
+    "url": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.3763353,
+     39.4697065
+    ]
+   },
+   "properties": {
+    "name": "KLH Massivholz",
+    "category": "Foreign suppliers actively serving Spain",
+    "material_system": "CLT",
+    "hq_factory": "Austria, partner Mikasha Valencia",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Panel kit via partner",
+    "email": "office@klh.at",
+    "url": "https://klh.at"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.3738,
+     48.2082
+    ]
+   },
+   "properties": {
+    "name": "Binderholz",
+    "category": "Foreign suppliers actively serving Spain",
+    "material_system": "CLT BBS, glulam, KVH",
+    "hq_factory": "Austria/Germany",
+    "geocode_precision": "country",
+    "b2b_b2c": "B2B",
+    "scope": "Panel/beam kit",
+    "email": "bbs@binderholz.com",
+    "url": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.1309953,
+     48.4591478
+    ]
+   },
+   "properties": {
+    "name": "Züblin Timber",
+    "category": "Foreign suppliers actively serving Spain",
+    "material_system": "CLT/LVL MOLENO",
+    "hq_factory": "Aichach, Germany",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Elements to modular/turnkey",
+    "email": "timber@zueblin.de",
+    "url": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.1416355,
+     47.8395072
+    ]
+   },
+   "properties": {
+    "name": "Lignotrend",
+    "category": "Foreign suppliers actively serving Spain",
+    "material_system": "LIGNO CLT elements",
+    "hq_factory": "Weilheim, Germany",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Element kit via builders",
+    "email": "info@lignotrend.com",
+    "url": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.1936241,
+     49.7213663
+    ]
+   },
+   "properties": {
+    "name": "Hess Timber",
+    "category": "Foreign suppliers actively serving Spain",
+    "material_system": "CLT/glulam",
+    "hq_factory": "Kleinheubach, Germany",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Timber construction",
+    "email": "info@hess-timber.com",
+    "url": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.3738,
+     48.2082
+    ]
+   },
+   "properties": {
+    "name": "Hasslacher Group",
+    "category": "Foreign suppliers actively serving Spain",
+    "material_system": "CLT, glulam",
+    "hq_factory": "Austria",
+    "geocode_precision": "country",
+    "b2b_b2c": "B2B",
+    "scope": "Panel/beam kit",
+    "email": "",
+    "url": "https://hasslacher.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.3738,
+     48.2082
+    ]
+   },
+   "properties": {
+    "name": "Mayr-Melnhof Holz",
+    "category": "Foreign suppliers actively serving Spain",
+    "material_system": "CLT",
+    "hq_factory": "Austria/Germany",
+    "geocode_precision": "country",
+    "b2b_b2c": "B2B",
+    "scope": "Panel kit",
+    "email": "",
+    "url": "https://mm-holz.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.177073,
+     41.3825802
+    ]
+   },
+   "properties": {
+    "name": "Metsä Wood",
+    "category": "Foreign suppliers actively serving Spain",
+    "material_system": "Kerto LVL/Ripa",
+    "hq_factory": "Finland, distributor Tallfusta",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "LVL via distributor",
+    "email": "via info@tallfusta.com",
+    "url": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.438008,
+     46.4216579
+    ]
+   },
+   "properties": {
+    "name": "ERGIO",
+    "category": "Foreign suppliers actively serving Spain",
+    "material_system": "Timber frame kits B2B",
+    "hq_factory": "Comănești, Romania",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B only",
+    "scope": "Structural kit/envelope, ES projects",
+    "email": "ergio@ergio.ro",
+    "url": "https://ergio.ro"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.2797,
+     54.6872
+    ]
+   },
+   "properties": {
+    "name": "Sodocasa / SODO",
+    "category": "Foreign suppliers actively serving Spain",
+    "material_system": "Wood frame/log/CLT catalogue",
+    "hq_factory": "Madrid office, factory Vilnius Lithuania",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C+companies",
+    "scope": "Kit to turnkey claimed",
+    "email": "office@sodocasa.es",
+    "url": "https://sodocasa.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.703507,
+     40.416782
+    ]
+   },
+   "properties": {
+    "name": "Honka",
+    "category": "Foreign suppliers actively serving Spain",
+    "material_system": "Laminated log houses",
+    "hq_factory": "Finland, distributor HABITAR Madrid",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C+B2B",
+    "scope": "Turnkey via distributor",
+    "email": "info@habitarsostenible.com",
+    "url": "https://honka.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.9984899,
+     65.360401
+    ]
+   },
+   "properties": {
+    "name": "Kontio",
+    "category": "Foreign suppliers actively serving Spain",
+    "material_system": "Laminated log kits",
+    "hq_factory": "Pudasjärvi, Finland",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C via resellers",
+    "scope": "Kit+drawings",
+    "email": "kontioglobal@kontio.fi",
+    "url": "https://kontio.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7536,
+     59.437
+    ]
+   },
+   "properties": {
+    "name": "Palmatin",
+    "category": "Foreign suppliers actively serving Spain",
+    "material_system": "Log/timber houses CNC",
+    "hq_factory": "Estonia",
+    "geocode_precision": "country",
+    "b2b_b2c": "B2C+projects",
+    "scope": "Design-manufacture-assembly",
+    "email": "info@palmatin.com",
+    "url": "https://palmatin.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.703507,
+     40.416782
+    ]
+   },
+   "properties": {
+    "name": "Pineca",
+    "category": "Foreign suppliers actively serving Spain",
+    "material_system": "Solid wood kit houses/cabins",
+    "hq_factory": "Madrid company, factory Lithuania",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C+B2B resellers",
+    "scope": "Kit",
+    "email": "clientes@pineca.es",
+    "url": "https://pineca.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.9784,
+     41.0082
+    ]
+   },
+   "properties": {
+    "name": "Karmod",
+    "category": "Foreign suppliers actively serving Spain",
+    "material_system": "Light steel+cement board modules",
+    "hq_factory": "Istanbul, Türkiye, Spanish web",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Export kit/modules",
+    "email": "info@karmod.com",
+    "url": "https://karmod.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.1365919,
+     38.7077507
+    ]
+   },
+   "properties": {
+    "name": "Carmo Wood",
+    "category": "Foreign suppliers actively serving Spain",
+    "material_system": "Mass timber/modular",
+    "hq_factory": "Lisbon, Portugal",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Modular construction",
+    "email": "",
+    "url": "https://carmowood.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.3763353,
+     39.4697065
+    ]
+   },
+   "properties": {
+    "name": "ACDF Ibérica (Groupe Delaunay)",
+    "category": "Foreign suppliers actively serving Spain",
+    "material_system": "Light frame, CLT, glulam, modular",
+    "hq_factory": "Valencia office, production France",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Engineering+production+erection",
+    "email": "contact@acdfiberica.com",
+    "url": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "name": "MODIKO",
+    "category": "Foreign suppliers actively serving Spain",
+    "material_system": "Galvanised steel elements",
+    "hq_factory": "Portugal system, Spanish partners",
+    "geocode_precision": "unknown",
+    "b2b_b2c": "B2C via partners",
+    "scope": "Turnkey via authorised builder",
+    "email": "modiko@modiko.es",
+    "url": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.8396316,
+     38.4387815
+    ]
+   },
+   "properties": {
+    "name": "EcoViva Homes",
+    "category": "SIP panels",
+    "material_system": "SIP OSB+EPS + timber",
+    "hq_factory": "Monóvar, Alicante",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Kit/envelope/turnkey",
+    "email": "info@ecovivahomes.com",
+    "url": "https://ecovivahomes.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.5552882,
+     40.423802
+    ]
+   },
+   "properties": {
+    "name": "EcoSip House",
+    "category": "SIP panels",
+    "material_system": "ECOSIP SIP panels",
+    "hq_factory": "Coslada, Madrid",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Kit/envelope/turnkey",
+    "email": "info@ecosiphouse.com",
+    "url": "https://www.ecosiphouse.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.2427572,
+     40.3657118
+    ]
+   },
+   "properties": {
+    "name": "TC PANSIP",
+    "category": "SIP panels",
+    "material_system": "SIP modular kits",
+    "hq_factory": "Nuevo Baztán, Madrid",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Kit/turnkey",
+    "email": "info@tcpansip.es",
+    "url": "https://tcpansip.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.4381627,
+     40.3007913
+    ]
+   },
+   "properties": {
+    "name": "PanelSIP / SuperSIP",
+    "category": "SIP panels",
+    "material_system": "SIP PU+OSB",
+    "hq_factory": "Arganda del Rey, Madrid",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Kit/turnkey",
+    "email": "contacto@panelsip.es",
+    "url": "https://panelsip.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.4828158,
+     41.5739524
+    ]
+   },
+   "properties": {
+    "name": "SIP Panel Factory",
+    "category": "SIP panels",
+    "material_system": "SIP + laminated timber passive",
+    "hq_factory": "Sant Andreu de Llavaneres, Barcelona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Panel supply/house",
+    "email": "comercial@sippanelfactory.es",
+    "url": "https://www.sippanelfactory.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.4881708,
+     38.3436365
+    ]
+   },
+   "properties": {
+    "name": "Neirohom",
+    "category": "SIP panels",
+    "material_system": "SIP Canadian/Eurhome kits",
+    "hq_factory": "Alicante",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Kit/turnkey",
+    "email": "info@neirohom.es",
+    "url": "https://neirohom.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.0298027,
+     42.1360615
+    ]
+   },
+   "properties": {
+    "name": "NaturBuilt",
+    "category": "SIP panels",
+    "material_system": "Timber+SIP kits",
+    "hq_factory": "Huesca",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Kit+assembly/turnkey",
+    "email": "info@naturbuilt.com",
+    "url": "https://www.naturbuilt.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.4229813,
+     40.4180244
+    ]
+   },
+   "properties": {
+    "name": "Casas ADH",
+    "category": "SIP panels",
+    "material_system": "Wood/modular/SIP",
+    "hq_factory": "Benicarló, Castellón",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Turnkey",
+    "email": "info@casasadh.com",
+    "url": "https://casasadh.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.703507,
+     40.416782
+    ]
+   },
+   "properties": {
+    "name": "SIP Europe España",
+    "category": "SIP panels",
+    "material_system": "SE-SIP OSB+EPS/PIR",
+    "hq_factory": "Madrid (sales); Slovakia factory",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Panel system supply",
+    "email": "info@sipeurope.eu",
+    "url": "https://www.sipeurope.eu"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.1083214,
+     41.5460801
+    ]
+   },
+   "properties": {
+    "name": "ECOPAN via Golden Home",
+    "category": "SIP panels",
+    "material_system": "SIP OSB+EPS ETA",
+    "hq_factory": "Sabadell, Barcelona; Romania factory",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Panels/kits",
+    "email": "hola@goldenhome.es",
+    "url": "https://ecopaneu.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.4622695,
+     39.5917307
+    ]
+   },
+   "properties": {
+    "name": "Okambuva alfaWALL",
+    "category": "Straw prefab",
+    "material_system": "Timber-frame + pressed straw panels",
+    "hq_factory": "Bétera, Valencia",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Panel supply/assembly",
+    "email": "info@okambuva.coop",
+    "url": "https://okambuva.com/alfawall/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.66145,
+     42.8505845
+    ]
+   },
+   "properties": {
+    "name": "EcoPaja",
+    "category": "Straw prefab",
+    "material_system": "Timber + compacted straw modules",
+    "hq_factory": "Vitoria-Gasteiz, Álava",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Envelope modules/house",
+    "email": "info@ecopaja.com",
+    "url": "https://ecopaja.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.177073,
+     41.3825802
+    ]
+   },
+   "properties": {
+    "name": "EcoCocon España",
+    "category": "Straw prefab",
+    "material_system": "Timber+straw wall panels",
+    "hq_factory": "Barcelona (sales); Slovakia HQ",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Wall panel system supply",
+    "email": "gabriel@ecococon.es",
+    "url": "https://ecococon.eu/es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.0392135,
+     43.303062
+    ]
+   },
+   "properties": {
+    "name": "BION",
+    "category": "Straw prefab",
+    "material_system": "EcoCocon straw walls",
+    "hq_factory": "Trapagaran, Bizkaia",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Installation",
+    "email": "",
+    "url": "https://bion-construccion.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.0377354,
+     39.9860347
+    ]
+   },
+   "properties": {
+    "name": "Hempcrete Spain",
+    "category": "Hemp",
+    "material_system": "Hempcrete/HEMPRO blocks, panels",
+    "hq_factory": "Castellón de la Plana",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Envelope blocks/panels",
+    "email": "info@hempcrete.es",
+    "url": "https://www.hempcrete.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.068928,
+     37.3724432
+    ]
+   },
+   "properties": {
+    "name": "Cannabric",
+    "category": "Hemp",
+    "material_system": "Hemp-earth-lime blocks, insulation",
+    "hq_factory": "Guadix, Granada",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Blocks/materials/consulting",
+    "email": "info@cannabric.com",
+    "url": "http://www.cannabric.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.4422005,
+     36.7647913
+    ]
+   },
+   "properties": {
+    "name": "Cânhamor ECObloques",
+    "category": "Hemp",
+    "material_system": "Hemp-lime-clay blocks",
+    "hq_factory": "Portugal factory; ES sales Málaga",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Envelope block system",
+    "email": "espana@canhamorhemp.com",
+    "url": "https://www.canhamorhemp.com/es/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.5995337,
+     37.1734995
+    ]
+   },
+   "properties": {
+    "name": "HempCasa",
+    "category": "Hemp",
+    "material_system": "Hemp-lime walls, domes",
+    "hq_factory": "Granada / Costa Tropical",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "House construction",
+    "email": "info@hempcasa.es",
+    "url": "https://hempcasa.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.5579985,
+     40.9995263
+    ]
+   },
+   "properties": {
+    "name": "Amorim Cork Insulation",
+    "category": "Cork",
+    "material_system": "Expanded cork board/cladding",
+    "hq_factory": "Mozelos, Portugal; serves Spain",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Envelope insulation panels",
+    "email": "info.aci@amorim.com",
+    "url": "https://www.amorimcorkinsulation.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.8659745,
+     38.6360967
+    ]
+   },
+   "properties": {
+    "name": "Abriga Nature",
+    "category": "Cork",
+    "material_system": "Cork boards, cork SATE",
+    "hq_factory": "Villena, Alicante",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Envelope system supply",
+    "email": "info@abriganature.com",
+    "url": "https://www.abriganature.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.9638434,
+     42.2666314
+    ]
+   },
+   "properties": {
+    "name": "La Sureda Cork",
+    "category": "Cork",
+    "material_system": "Agglomerated cork plates",
+    "hq_factory": "Figueres, Girona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Envelope insulation plates",
+    "email": "lasureda@lasureda-cork.com",
+    "url": "https://lasureda-cork.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.7713767,
+     42.5538286
+    ]
+   },
+   "properties": {
+    "name": "Caliplac",
+    "category": "Cork",
+    "material_system": "Timber sandwich panels cork core",
+    "hq_factory": "Toral de los Vados, León",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Envelope sandwich panels",
+    "email": "info@caliplac.com",
+    "url": "https://caliplac.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.7389985,
+     41.6156316
+    ]
+   },
+   "properties": {
+    "name": "Fetdeterra",
+    "category": "Earth / rammed earth",
+    "material_system": "Tapialblock prefab earth blocks",
+    "hq_factory": "Els Alamús / Puigverd de Lleida",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Wall/envelope kit",
+    "email": "info@fetdeterra.com",
+    "url": "https://www.fetdeterra.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.1550092,
+     39.8532265
+    ]
+   },
+   "properties": {
+    "name": "Terraversa",
+    "category": "Earth / BTC",
+    "material_system": "TERRA-Bloc BTC lime-stabilised",
+    "hq_factory": "Nules, Castellón",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Block supply/consultancy",
+    "email": "info@terraversa.es",
+    "url": "https://terraversa.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.5249768,
+     36.7140494
+    ]
+   },
+   "properties": {
+    "name": "Comercial Ceyfor",
+    "category": "Earth / BTC",
+    "material_system": "BTCeyfor compressed earth blocks",
+    "hq_factory": "Campanillas, Málaga",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Block supply",
+    "email": "comercial@ceyfor.es",
+    "url": "https://www.ceyfor.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.1002079,
+     37.9948098
+    ]
+   },
+   "properties": {
+    "name": "Elementales",
+    "category": "Earth / BTC",
+    "material_system": "Interlocking BTC",
+    "hq_factory": "Puente Tocinos, Murcia",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Block supply + construction",
+    "email": "",
+    "url": "https://elementales.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.5384283,
+     42.0565983
+    ]
+   },
+   "properties": {
+    "name": "Promocions Bioterre",
+    "category": "Earth / BTC",
+    "material_system": "BTC Bioterre blocks",
+    "hq_factory": "Les Planes d'Hostoles, Girona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Pallet supply/bioconstruction",
+    "email": "info@bioterre.es",
+    "url": "https://bioterre.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -16.3159422,
+     28.4857715
+    ]
+   },
+   "properties": {
+    "name": "AldeasLab EcoBloque",
+    "category": "Earth / BTC",
+    "material_system": "BTC blocks volcanic ash",
+    "hq_factory": "La Laguna, Tenerife",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Block supply",
+    "email": "info@aldeaslab.org",
+    "url": "https://tienda.aldeaslab.org"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.9736244,
+     42.0205464
+    ]
+   },
+   "properties": {
+    "name": "PuraTerra",
+    "category": "Earth / BTC",
+    "material_system": "BTC, adobe, earth mortars",
+    "hq_factory": "La Pera, Girona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Block supply/application",
+    "email": "info@puraterra.cat",
+    "url": "https://www.puraterra.cat"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.703507,
+     40.416782
+    ]
+   },
+   "properties": {
+    "name": "A3D Building",
+    "category": "3D printed concrete",
+    "material_system": "3D printed micro-concrete, TALOS printers",
+    "hq_factory": "Madrid / Alcobendas",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Printed houses/elements, machines",
+    "email": "alvaro@a3dbuilding.com",
+    "url": "https://a3dbuilding.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.3763353,
+     39.4697065
+    ]
+   },
+   "properties": {
+    "name": "Be More 3D",
+    "category": "3D printed concrete",
+    "material_system": "3D concrete printing systems",
+    "hq_factory": "Valencia / Náquera",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Printer sale/rental, consulting",
+    "email": "info@bemore3d.com",
+    "url": "https://bemore3d.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.2208575,
+     39.6631732
+    ]
+   },
+   "properties": {
+    "name": "Cosmos 3D",
+    "category": "3D printed concrete",
+    "material_system": "Printers, mixes, precast modules",
+    "hq_factory": "Puerto de Sagunto; factory Quartell",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Printer + precast factory",
+    "email": "info@cosmos3d.tech",
+    "url": "https://cosmos3d.tech"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.0099482,
+     41.3934193
+    ]
+   },
+   "properties": {
+    "name": "Aridditive",
+    "category": "3D printed concrete",
+    "material_system": "ISCEX extrusion, Volta printer",
+    "hq_factory": "Sant Vicenç dels Horts, Barcelona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Printed precast pieces, printer",
+    "email": "info@aridditive.com",
+    "url": "https://aridditive.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.1004465,
+     39.9372616
+    ]
+   },
+   "properties": {
+    "name": "Grúas Tomás by Cosmos 3D",
+    "category": "3D printed concrete",
+    "material_system": "3D concrete modules",
+    "hq_factory": "Vila-real, Castellón",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Housing system pilot",
+    "email": "cosmos3D@gruastomas.es",
+    "url": "https://gruastomas.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.8260915,
+     44.447386
+    ]
+   },
+   "properties": {
+    "name": "WASP",
+    "category": "3D printed earth",
+    "material_system": "Crane WASP earth/lime printing",
+    "hq_factory": "Massa Lombarda, Italy; IAAC Barcelona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Machine/kit, partner projects",
+    "email": "info@3dwasp.com",
+    "url": "https://www.3dwasp.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.7692703,
+     41.5340164
+    ]
+   },
+   "properties": {
+    "name": "Flexbrick",
+    "category": "Ceramic / terracotta",
+    "material_system": "Ceramic textile modules steel mesh",
+    "hq_factory": "Els Hostalets de Pierola, Barcelona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Envelope kit",
+    "email": "info@flexbrick.es",
+    "url": "https://flexbrick.net"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.8354787,
+     40.0454287
+    ]
+   },
+   "properties": {
+    "name": "La Paloma Termoklinker",
+    "category": "Ceramic / terracotta",
+    "material_system": "XPS panel + klinker slips",
+    "hq_factory": "Pantoja, Toledo",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Envelope ETICS kit",
+    "email": "infotermoklinker@ceramica-lapaloma.es",
+    "url": "https://ceramica-lapaloma.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.8702361,
+     39.5823444
+    ]
+   },
+   "properties": {
+    "name": "Gresmanc Favemanc",
+    "category": "Ceramic / terracotta",
+    "material_system": "Extruded ceramic facade panels",
+    "hq_factory": "Los Yébenes, Toledo",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Envelope system supply",
+    "email": "info@gresmanc.com",
+    "url": "https://www.gresmanc.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.1225274,
+     38.6513893
+    ]
+   },
+   "properties": {
+    "name": "Cerámica Mayor Tempio",
+    "category": "Ceramic / terracotta",
+    "material_system": "Ceramic ventilated facade",
+    "hq_factory": "Callosa d'en Sarrià, Alicante",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Envelope system supply",
+    "email": "info@ceramicamayor.com",
+    "url": "https://tempio.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.2913654,
+     42.4451704
+    ]
+   },
+   "properties": {
+    "name": "Insupanel",
+    "category": "Ceramic / terracotta",
+    "material_system": "Lightweight concrete panel brick-slip",
+    "hq_factory": "Agoncillo, La Rioja",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Envelope panel kit",
+    "email": "insupanel@insupanel.eu",
+    "url": "https://www.insupanel.eu"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.703507,
+     40.416782
+    ]
+   },
+   "properties": {
+    "name": "Xella España Ytong",
+    "category": "Aerated concrete",
+    "material_system": "Ytong/Hebel AAC, Multipor",
+    "hq_factory": "Madrid",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Material/system supply",
+    "email": "ytong-es@xella.com",
+    "url": "https://www.xella.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.1835236,
+     41.5344597
+    ]
+   },
+   "properties": {
+    "name": "Hormicel / Técnicas Sostenibles",
+    "category": "Aerated concrete",
+    "material_system": "Ytong/Hebel distribution",
+    "hq_factory": "Santa Perpètua de Mogoda, Barcelona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Supply + installer support",
+    "email": "info@hormicel.es",
+    "url": "https://hormicel.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.177073,
+     41.3825802
+    ]
+   },
+   "properties": {
+    "name": "YaEnCasa",
+    "category": "Aerated concrete",
+    "material_system": "Ytong AAC houses",
+    "hq_factory": "Barcelona / Sant Pere de Ribes",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Turnkey houses",
+    "email": "info@yaencasa.com",
+    "url": "https://yaencasa.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.177073,
+     41.3825802
+    ]
+   },
+   "properties": {
+    "name": "Interstroy",
+    "category": "Aerated concrete",
+    "material_system": "Ytong AAC houses",
+    "hq_factory": "Barcelona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Shell/structure",
+    "email": "interstroy.bcn@gmail.com",
+    "url": "https://www.interstroy.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.0100492,
+     41.5629623
+    ]
+   },
+   "properties": {
+    "name": "ConstruimosTuCasa",
+    "category": "Aerated concrete",
+    "material_system": "Ytong AAC houses",
+    "hq_factory": "Terrassa, Barcelona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "House construction",
+    "email": "info@construimostucasa.com",
+    "url": "https://www.construimostucasa.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.0100492,
+     41.5629623
+    ]
+   },
+   "properties": {
+    "name": "EstructuraDeCasa",
+    "category": "Aerated concrete",
+    "material_system": "AAC structure + hollow-core slab",
+    "hq_factory": "Terrassa, Barcelona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Shell to roof",
+    "email": "consultas@estructurade.casa",
+    "url": "https://estructurade.casa"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.5201838,
+     39.1164369
+    ]
+   },
+   "properties": {
+    "name": "The Corten Company",
+    "category": "Shipping container",
+    "material_system": "Container modular corten",
+    "hq_factory": "Alberic, Valencia",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C+B2B",
+    "scope": "Turnkey catalogue/bespoke",
+    "email": "casas@thecortenco.com",
+    "url": "https://thecortenco.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.4733018,
+     39.5259423
+    ]
+   },
+   "properties": {
+    "name": "Dos Días Container",
+    "category": "Shipping container",
+    "material_system": "Converted containers",
+    "hq_factory": "Paterna, Valencia",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Turnkey models",
+    "email": "ventas@dosdiascontainer.com",
+    "url": "https://dosdiascontainer.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.588849,
+     39.5942907
+    ]
+   },
+   "properties": {
+    "name": "de40pies",
+    "category": "Shipping container",
+    "material_system": "Container houses",
+    "hq_factory": "Benaguacil, Valencia",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Turnkey",
+    "email": "info@de40pies.com",
+    "url": "https://de40pies.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.0037374,
+     40.5773999
+    ]
+   },
+   "properties": {
+    "name": "EcoHome Container",
+    "category": "Shipping container",
+    "material_system": "Container houses 15-45m2",
+    "hq_factory": "Galapagar, Madrid",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Turnkey-ish",
+    "email": "info@ecohomecontainer.com",
+    "url": "https://ecohomecontainer.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.7721357,
+     41.2619218
+    ]
+   },
+   "properties": {
+    "name": "Konthome",
+    "category": "Shipping container",
+    "material_system": "Container houses 30-120m2",
+    "hq_factory": "Sant Pere de Ribes / Barcelona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Turnkey",
+    "email": "info@konthome.com",
+    "url": "https://konthome.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.1634168,
+     38.7893804
+    ]
+   },
+   "properties": {
+    "name": "HomeContainer",
+    "category": "Shipping container",
+    "material_system": "Container houses",
+    "hq_factory": "Jávea/Xàbia, Alicante",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Turnkey/franchise",
+    "email": "info@homecontainer.es",
+    "url": "https://homecontainer.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.3763353,
+     39.4697065
+    ]
+   },
+   "properties": {
+    "name": "Continy",
+    "category": "Shipping container",
+    "material_system": "20/40ft container houses",
+    "hq_factory": "Valencia",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Turnkey",
+    "email": "info@continy.es",
+    "url": "https://continy.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.8022296,
+     41.8954981
+    ]
+   },
+   "properties": {
+    "name": "H-Kub",
+    "category": "Shipping container",
+    "material_system": "Modular + container line",
+    "hq_factory": "Riudellots de la Selva, Girona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Turnkey modules",
+    "email": "info@h-kub.com",
+    "url": "https://www.h-kub.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.8467521,
+     42.2797612
+    ]
+   },
+   "properties": {
+    "name": "KuBOX Modular",
+    "category": "Shipping container",
+    "material_system": "Container/modular housing",
+    "hq_factory": "San Cibrao das Viñas, Ourense",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Turnkey bespoke",
+    "email": "info@kuboxmodular.com",
+    "url": "https://kuboxmodular.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "name": "Kubox Módulo",
+    "category": "Shipping container",
+    "material_system": "High-cube container SATE",
+    "hq_factory": "Extremadura, town not disclosed",
+    "geocode_precision": "unknown",
+    "b2b_b2c": "B2C",
+    "scope": "Turnkey incl licence claim",
+    "email": "",
+    "url": "https://kuboxmodulo.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.3763353,
+     39.4697065
+    ]
+   },
+   "properties": {
+    "name": "Casa Contenedor Marítimo",
+    "category": "Shipping container",
+    "material_system": "20/40ft container houses",
+    "hq_factory": "Valencia / Cullera",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Design+supply/install",
+    "email": "daniel@casacontenedormaritimo.com",
+    "url": "https://www.casacontenedormaritimo.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6041447,
+     42.428065
+    ]
+   },
+   "properties": {
+    "name": "Walluminium",
+    "category": "Aluminium",
+    "material_system": "Extruded aluminium cassette panel",
+    "hq_factory": "Pontevedra",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Envelope/kit, turnkey via Proyectopía",
+    "email": "info@walluminium.com",
+    "url": "https://walluminium.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.6851172,
+     41.6715067
+    ]
+   },
+   "properties": {
+    "name": "Modulars Caixa",
+    "category": "Aluminium",
+    "material_system": "Aluminium modular expandable/folding",
+    "hq_factory": "Aranda de Duero, Burgos",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Turnkey delivery/install",
+    "email": "info@caixa.es",
+    "url": "https://caixa.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.4603629,
+     23.0501661
+    ]
+   },
+   "properties": {
+    "name": "Alumodular",
+    "category": "Aluminium",
+    "material_system": "Steel frame + aluminium cladding modules",
+    "hq_factory": "Zhaoqing, China; installed Castellón",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Turnkey modules",
+    "email": "",
+    "url": "https://www.alumodular.com/es/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.9819765,
+     40.6483467
+    ]
+   },
+   "properties": {
+    "name": "QosqoCabin",
+    "category": "Aluminium",
+    "material_system": "Steel cabin aluminium cladding",
+    "hq_factory": "Collado Villalba showroom; China manufacture",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Turnkey capsule",
+    "email": "info@qosqocabin.com",
+    "url": "https://qosqocabin.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.7785644,
+     45.7754498
+    ]
+   },
+   "properties": {
+    "name": "Compositea Homes",
+    "category": "Composite / GRP",
+    "material_system": "GRP structural houses",
+    "hq_factory": "Écully, Lyon, France",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Kit/system supply",
+    "email": "contact@compositea.com",
+    "url": "https://compositea.com/es/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.5771806,
+     40.2110462
+    ]
+   },
+   "properties": {
+    "name": "Prefabricados Preinco",
+    "category": "Composite / GRC",
+    "material_system": "GRC facade panels",
+    "hq_factory": "San Martín de la Vega, Madrid",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Envelope design/make/install",
+    "email": "comercial@preinco.com",
+    "url": "https://www.preinco.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -16.6915591,
+     28.3330922
+    ]
+   },
+   "properties": {
+    "name": "GlassyDur",
+    "category": "Composite / GRC",
+    "material_system": "GRC micro-concrete panels",
+    "hq_factory": "Icod de los Vinos, Tenerife",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Envelope/cladding",
+    "email": "info@glassydur.com",
+    "url": "https://www.glassydur.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.5572276,
+     36.7879415
+    ]
+   },
+   "properties": {
+    "name": "Hermesa Stone",
+    "category": "Composite / GRC",
+    "material_system": "GRC Herplac boards facade",
+    "hq_factory": "Prado del Rey, Cádiz",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Envelope supply+install",
+    "email": "",
+    "url": "https://hermesa.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.6907803,
+     42.1684263
+    ]
+   },
+   "properties": {
+    "name": "HomeCell",
+    "category": "Recycled plastic",
+    "material_system": "Recycled polymer composite blocks",
+    "hq_factory": "Castejón, Navarra",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Kit/system + turnkey",
+    "email": "info@homecell.es",
+    "url": "https://www.homecell.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.5202051,
+     39.2251696
+    ]
+   },
+   "properties": {
+    "name": "Recypur Recypren",
+    "category": "Recycled plastic",
+    "material_system": "90% recycled PUR foam panels",
+    "hq_factory": "Carlet / L'Alcúdia, Valencia",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Insulation envelope component",
+    "email": "info@recypur.es",
+    "url": "https://recypren.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.4119964,
+     39.3819923
+    ]
+   },
+   "properties": {
+    "name": "Bambusa Estudio",
+    "category": "Bamboo",
+    "material_system": "Guadua bamboo structures/cladding",
+    "hq_factory": "Beniparrell, Valencia",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Material + design-build",
+    "email": "info@bambusa.es",
+    "url": "https://bambusa.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.177073,
+     41.3825802
+    ]
+   },
+   "properties": {
+    "name": "BambooHUB",
+    "category": "Bamboo",
+    "material_system": "Bamboo architecture advisory",
+    "hq_factory": "Barcelona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Design/consultancy",
+    "email": "info@bamboohub.org",
+    "url": "http://bamboohub.org"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.177073,
+     41.3825802
+    ]
+   },
+   "properties": {
+    "name": "CanyaViva",
+    "category": "Bamboo",
+    "material_system": "Cane+bamboo organic structures",
+    "hq_factory": "Barcelona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Bespoke design-build",
+    "email": "Infocanyaviva@gmail.com",
+    "url": "https://canyaviva.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.177073,
+     41.3825802
+    ]
+   },
+   "properties": {
+    "name": "MOSO Europe",
+    "category": "Bamboo",
+    "material_system": "Engineered bamboo panels/beams",
+    "hq_factory": "Barcelona sales office",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Material/component supply",
+    "email": "contact@moso.eu",
+    "url": "https://www.moso-bamboo.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.4592158,
+     42.1450901
+    ]
+   },
+   "properties": {
+    "name": "Bellapart",
+    "category": "Glass systems",
+    "material_system": "Steel+structural glass structures",
+    "hq_factory": "Les Preses, Girona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Envelope/turnkey glass structure",
+    "email": "bellapart@bellapart.com",
+    "url": "https://www.bellapart.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.5769599,
+     42.6540761
+    ]
+   },
+   "properties": {
+    "name": "Tvitec System Glass",
+    "category": "Glass systems",
+    "material_system": "Structural/insulating glass modular facade",
+    "hq_factory": "Cubillos del Sil, León",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Envelope glazing component",
+    "email": "info@tvitec.com",
+    "url": "https://tvitecglass.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.7508841,
+     41.631587
+    ]
+   },
+   "properties": {
+    "name": "Ariño Duglass",
+    "category": "Glass systems",
+    "material_system": "Architectural transformed glass",
+    "hq_factory": "La Puebla de Alfindén, Zaragoza",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Envelope component",
+    "email": "duglass@duglass.com",
+    "url": "https://www.duglass.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -16.3982985,
+     28.3769822
+    ]
+   },
+   "properties": {
+    "name": "ModuGlass AluSystem",
+    "category": "Glass systems",
+    "material_system": "Aluminium+glass modular houses",
+    "hq_factory": "Candelaria/Arafo, Tenerife",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Turnkey glazed modular/ADU",
+    "email": "casadevidriomodular@gmail.com",
+    "url": "https://www.moduglassalusystem.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.9119379,
+     42.4147682
+    ]
+   },
+   "properties": {
+    "name": "Thermochip",
+    "category": "Envelope-only prefab",
+    "material_system": "Sandwich panels SATE/wall/roof",
+    "hq_factory": "Sobradelo de Valdeorras, Ourense",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Envelope panels/kit",
+    "email": "info@thermochip.com",
+    "url": "https://www.thermochip.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.5596649,
+     37.0183652
+    ]
+   },
+   "properties": {
+    "name": "Baupanel System",
+    "category": "Envelope-only prefab",
+    "material_system": "EPS+steel mesh micro-concrete panels",
+    "hq_factory": "Antequera factory; Torremolinos office",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Envelope/structural panel kit",
+    "email": "info@baupanel.com",
+    "url": "https://baupanel.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.3548724,
+     37.8855696
+    ]
+   },
+   "properties": {
+    "name": "Quickplack",
+    "category": "Envelope-only prefab",
+    "material_system": "EPS sandwich QuickSATE panel",
+    "hq_factory": "Librilla, Murcia",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Envelope panel/kit",
+    "email": "quickplack@quickplack.com",
+    "url": "https://www.quickplack.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.9484945,
+     37.2575874
+    ]
+   },
+   "properties": {
+    "name": "ECOMOD",
+    "category": "Envelope-only prefab",
+    "material_system": "Industrialised facade cassettes",
+    "hq_factory": "Huelva",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Envelope supply+install",
+    "email": "info@ecomod.es",
+    "url": "https://www.ecomod.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.7727849,
+     39.683223
+    ]
+   },
+   "properties": {
+    "name": "Cerámica Millas SATECER",
+    "category": "Envelope-only prefab",
+    "material_system": "Ceramic facade enclosure SATE",
+    "hq_factory": "Mora, Toledo",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Envelope system/kit",
+    "email": "comercial@ceramicamillas.com",
+    "url": "https://ceramicamillas.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.1004465,
+     39.9372616
+    ]
+   },
+   "properties": {
+    "name": "Butech Porcelanosa Offsite",
+    "category": "Bathroom/kitchen pods",
+    "material_system": "Monobath/Monokitchen pods, Modfaçades",
+    "hq_factory": "Vila-real, Castellón",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Pod+envelope supply/install",
+    "email": "butech@butech.es",
+    "url": "https://www.butech.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.6988391,
+     38.2653307
+    ]
+   },
+   "properties": {
+    "name": "Bath on Board",
+    "category": "Bathroom/kitchen pods",
+    "material_system": "Industrialised bathroom modules",
+    "hq_factory": "Elche, Alicante",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Pod manufacture+install",
+    "email": "comercial@bath-on-board.com",
+    "url": "https://bath-on-board.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.5462804,
+     41.87652
+    ]
+   },
+   "properties": {
+    "name": "Modulacción",
+    "category": "Bathroom/kitchen pods",
+    "material_system": "Bathroom pods, kitchens, partitions",
+    "hq_factory": "Dueñas, Palencia",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Pod design/make/install",
+    "email": "info@modulaccion.com",
+    "url": "https://modulaccion.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.66145,
+     42.8505845
+    ]
+   },
+   "properties": {
+    "name": "Indushouse",
+    "category": "Bathroom/kitchen pods",
+    "material_system": "Bipod wet-room components",
+    "hq_factory": "Vitoria-Gasteiz, Álava",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Pod/component turnkey",
+    "email": "info@indushouse.es",
+    "url": "https://indushouse.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.5175751,
+     37.2611686
+    ]
+   },
+   "properties": {
+    "name": "modussPods by Modulya",
+    "category": "Bathroom/kitchen pods",
+    "material_system": "Industrialised bathrooms/facades",
+    "hq_factory": "Almonte HQ; Toledo plant planned",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B",
+    "scope": "Pod+envelope",
+    "email": "",
+    "url": "https://www.modulya.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.8961829,
+     42.4701381
+    ]
+   },
+   "properties": {
+    "name": "Caslua Import",
+    "category": "ADU / capsule other",
+    "material_system": "Steel capsule aluminium/titanium glazing",
+    "hq_factory": "O Grove, Pontevedra",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Turnkey capsule/ADU",
+    "email": "info@casluaimport.es",
+    "url": "https://caslua.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.537124,
+     42.1939629
+    ]
+   },
+   "properties": {
+    "name": "Casas da Costa",
+    "category": "ADU / capsule other",
+    "material_system": "Steel capsule aluminium cladding",
+    "hq_factory": "Ourense / Xinzo, Galicia",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Turnkey capsule/ADU",
+    "email": "info@casasdacosta.com",
+    "url": "https://casasdacosta.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "name": "Capsul Europe",
+    "category": "ADU / capsule other",
+    "material_system": "Steel shell Space Capsule glazing",
+    "hq_factory": "No Spain HQ; ships EU",
+    "geocode_precision": "unknown",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Turnkey module supply",
+    "email": "team@capsulgroup.com",
+    "url": "https://www.capsuleurope.com/es/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.6828446,
+     37.9775416
+    ]
+   },
+   "properties": {
+    "name": "Capsulux",
+    "category": "ADU / capsule other",
+    "material_system": "Prefab capsule modules",
+    "hq_factory": "Torrevieja, Alicante",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Turnkey capsule/ADU",
+    "email": "office_es@capsulux.com",
+    "url": "https://capsulux.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.7565615,
+     36.6600506
+    ]
+   },
+   "properties": {
+    "name": "BalticHaus Stellar",
+    "category": "ADU / capsule other",
+    "material_system": "Stellar capsules curved glass",
+    "hq_factory": "Estonia HQ; Málaga production",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Turnkey capsule/ADU",
+    "email": "sales@baltichaus.ee",
+    "url": "https://baltichaus.eu/es/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.177073,
+     41.3825802
+    ]
+   },
+   "properties": {
+    "name": "Cabins Unlimited Spain",
+    "category": "ADU / capsule other",
+    "material_system": "Timber garden rooms/glassrooms kits",
+    "hq_factory": "Barcelona",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2C",
+    "scope": "Kit ADU/garden room",
+    "email": "info@cabinsunlimited.es",
+    "url": "https://www.cabinsunlimited.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6299982,
+     41.2373456
+    ]
+   },
+   "properties": {
+    "name": "Green Village Mobile Homes",
+    "category": "ADU / capsule other",
+    "material_system": "Mobile/modular/container/tiny",
+    "hq_factory": "Maia, Porto, Portugal; delivers Spain",
+    "geocode_precision": "town",
+    "b2b_b2c": "B2B+B2C",
+    "scope": "Turnkey mobile/ADU",
+    "email": "info@greenvillagemobilehomes.com",
+    "url": "https://www.greenvillagemobilehomes.com"
+   }
+  }
+ ]
+}

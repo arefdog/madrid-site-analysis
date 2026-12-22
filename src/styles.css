@@ -97,6 +97,26 @@ label.row .status { margin-left: auto; font-size: 10px; color: var(--muted); }
 .leaflet-popup-content { font-size: 12px; line-height: 1.5; }
 .leaflet-popup-content b { color: #1c1f26; }
 
+/* BYLD project proof pins (Davos ICON/AGENT): dark diamond + white core,
+   deliberately unlike plot circles and supplier pins. */
+.byld-project-icon { background: none; border: none; }
+.byld-project-icon span {
+  display: block; width: 14px; height: 14px; margin: 2px;
+  background: #1c1f26; border: 2px solid #fff;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, .55);
+  transform: rotate(45deg);
+}
+.byld-project-icon span::after {
+  content: ''; position: absolute; inset: 4px;
+  background: #4da3ff; border-radius: 50%;
+}
+.leaflet-tooltip.byld-project-label {
+  background: #1c1f26; color: #fff; border: none; border-radius: 4px;
+  font-size: 11px; font-weight: 700; letter-spacing: .08em;
+  padding: 2px 7px; box-shadow: 0 1px 5px rgba(0, 0, 0, .45);
+}
+.leaflet-tooltip.byld-project-label::before { display: none; }
+
 /* Standardized site report (identified sites layer) */
 .sr-overlay {
   position: fixed; inset: 0; z-index: 1500;

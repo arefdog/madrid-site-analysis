@@ -2,7 +2,7 @@ import L from 'leaflet';
 import { SOURCES } from '../config.js';
 import { parseGmlRings } from './sites.js';
 import { onMapTap } from './util/mapTap.js';
-import zoning from '../../data/cm-protected-zonification.json';
+import zoningUrl from '../../data/cm-protected-zonification.json?url';
 import market from '../../data/market-prices.json';
 import study from '../../data/study-plots.json';
 
@@ -166,7 +166,14 @@ async function floodCheck(lat, lng) {
   return { level: G, text: 'No flood zone mapped', detail: 'No SNCZI study here (usually away from rivers and coast). Check the Water Bodies layer for nearby streams.' };
 }
 
-function protectedCheck(pts) {
+let zoningCache = null;
+async function loadZoning() {
+  if (!zoningCache) zoningCache = await (await fetch(zoningUrl)).json();
+  return zoningCache;
+}
+
+async function protectedCheck(pts) {
+  const zoning = await loadZoning();
   let nearest = Infinity;
   let nearestZone = null;
   for (const f of zoning.features) {

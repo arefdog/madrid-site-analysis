@@ -19,6 +19,7 @@ function initApp() {
 const isTouchDevice = () => (('ontouchstart' in window) || (navigator.maxTouchPoints > 0) || (navigator.msMaxTouchPoints > 0));
 const touch = isTouchDevice();
 const map = L.map('map', {
+  preferCanvas: true,
   center: MAP.center,
   zoom: MAP.zoom,
   minZoom: MAP.minZoom,
