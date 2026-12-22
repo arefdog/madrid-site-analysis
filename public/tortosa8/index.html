@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>C/ Cabo Tortosa 8 · BYLD (prototype)</title>
+<meta name="robots" content="noindex,nofollow">
+<style>
+:root{
+  --ink:#0a0a0a; --paper:#fff; --muted:#6b6b6b; --line:#e3e1dc; --soft:#f6f5f2;
+  --ok:#1f7a3d; --ok-bg:#e8f4ec; --warn:#8a5a00; --warn-bg:#fff4dc; --bad:#a61b1b; --bad-bg:#fde8e8;
+  --off:#1f5f3a; --mk:#2d5b9a; --est:#9a6400; --unk:#7a7a7a;
+  --font:"Helvetica Now","Helvetica Neue",Helvetica,Arial,system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#ebe9e4;color:var(--ink);font:15px/1.45 var(--font);-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:inherit}
+.stage{display:flex;justify-content:center;align-items:flex-start;gap:24px;padding:24px;min-height:100%}
+.phone{width:390px;height:800px;background:var(--paper);border-radius:36px;box-shadow:0 20px 60px rgba(0,0,0,.18);overflow:hidden;position:relative;display:flex;flex-direction:column;border:10px solid #111}
+.notes{width:340px;max-height:800px;overflow:auto;background:var(--paper);border-radius:14px;padding:18px 20px;box-shadow:0 6px 24px rgba(0,0,0,.08);font-size:13px}
+.notes h3{margin:0 0 4px;font-size:12px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+.notes h2{margin:0 0 12px;font-size:17px}
+.notes ul{padding-left:18px;margin:6px 0 14px}
+.notes li{margin:4px 0}
+.notes .tag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:4px;margin-right:4px}
+.tag.ex{background:var(--ok-bg);color:var(--ok)} .tag.nw{background:var(--warn-bg);color:var(--warn)}
+@media (max-width:820px){
+  .stage{padding:0;display:block}
+  .phone{width:100%;height:100dvh;border-radius:0;border:0;box-shadow:none}
+  .notes{display:none}
+}
+/* top bar */
+.top{display:flex;align-items:center;gap:8px;padding:14px 16px 10px;border-bottom:1px solid var(--line);flex:none}
+.top .back{border:0;background:none;font-size:22px;line-height:1;padding:0 6px 0 0}
+.top .ttl{font-weight:600;font-size:15px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand{font-weight:800;letter-spacing:.12em;font-size:14px}
+.help{border:1px solid var(--line);background:none;border-radius:20px;padding:4px 10px;font-size:12px}
+.screen{flex:1;overflow:auto;position:relative}
+.pad{padding:16px}
+/* progress strip */
+.prog{flex:none;border-top:1px solid var(--line);padding:8px 10px 12px;background:#fff}
+.prog .who{font-size:11px;color:var(--muted);margin:0 4px 6px}
+.prog .who b{color:var(--ink)}
+.steps{display:flex;gap:3px}
+.steps button{flex:1;border:0;background:none;padding:0;text-align:center;font-size:9.5px;color:var(--muted)}
+.steps i{display:block;height:4px;border-radius:2px;background:var(--line);margin-bottom:4px}
+.steps .done i{background:var(--ink)} .steps .now i{background:var(--ink);opacity:.45}
+.steps .now{color:var(--ink);font-weight:600}
+/* common */
+h1{font-size:22px;line-height:1.2;margin:4px 0 6px}
+h2{font-size:17px;margin:18px 0 8px}
+.kick{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+.muted{color:var(--muted)} .small{font-size:12.5px}
+.btn{display:block;width:100%;border:0;border-radius:12px;padding:14px;background:var(--ink);color:#fff;font-weight:600;font-size:15px;margin-top:10px;text-align:center;text-decoration:none}
+.btn.sec{background:var(--soft);color:var(--ink)}
+.row2{display:flex;gap:8px}.row2 .btn{flex:1}
+.card{border:1px solid var(--line);border-radius:14px;padding:14px;margin:10px 0;background:#fff}
+.verdict{border-radius:12px;padding:12px 14px;font-weight:600;margin:12px 0}
+.verdict small{display:block;font-weight:400;font-size:13px;margin-top:2px}
+.v-ok{background:var(--ok-bg);color:var(--ok)} .v-warn{background:var(--warn-bg);color:var(--warn)} .v-bad{background:var(--bad-bg);color:var(--bad)}
+.kv{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:9px 0;border-top:1px solid var(--line)}
+.kv:first-child{border-top:0}
+.kv .k{color:var(--muted);font-size:13.5px}
+.kv .v{font-weight:600;text-align:right}
+.kv.total{border-top:2px solid var(--ink);margin-top:4px}
+.kv.total .k{color:var(--ink);font-weight:600}
+.term{display:block;font-size:11px;color:var(--muted);font-style:italic}
+/* data labels */
+.lab{display:inline-flex;align-items:center;gap:3px;border:0;background:none;padding:0 0 0 4px;font-size:11px;font-weight:600;vertical-align:1px;white-space:nowrap}
+.lab .ic{font-size:12px}
+.lab.off{color:var(--off)} .lab.mk{color:var(--mk)} .lab.est{color:var(--est)} .lab.unk{color:var(--unk)}
+.legend{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:11.5px;padding:8px 10px;background:var(--soft);border-radius:10px;margin:8px 0}
+/* risk list */
+.risk{display:flex;gap:10px;padding:10px 0;border-top:1px solid var(--line)}
+.risk:first-child{border-top:0}
+.dot{width:10px;height:10px;border-radius:50%;margin-top:6px;flex:none}
+.dot.ok{background:#1f9d4c}.dot.warn{background:#e0a100}.dot.bad{background:#d33}.dot.unk{background:#fff;border:2px solid #aaa}
+.risk b{display:block}
+.risk .d{font-size:12.5px;color:var(--muted)}
+.ask{display:inline-block;margin-top:6px;font-size:12.5px;font-weight:600;border:1px solid var(--ink);border-radius:16px;padding:3px 10px;background:none}
+/* map */
+.mapwrap{position:absolute;inset:0}
+.mapwrap svg{width:100%;height:100%;display:block;background:#efeee9}
+.search{position:absolute;left:12px;right:12px;top:12px;z-index:2}
+.search input{width:100%;border:0;border-radius:12px;padding:12px 14px;font:inherit;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.chips{display:flex;gap:6px;margin-top:8px;overflow-x:auto}
+.chip{border:1px solid var(--line);background:#fff;border-radius:18px;padding:6px 11px;font-size:12.5px;white-space:nowrap;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.sheet{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:18px 18px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.14);z-index:3;max-height:42%;display:flex;flex-direction:column;transition:max-height .25s}
+.sheet.min{max-height:84px}
+.grab{border:0;background:none;padding:8px 0 2px;width:100%}
+.grab i{display:block;width:40px;height:5px;border-radius:3px;background:#ccc;margin:0 auto}
+.sheet .sh{padding:2px 16px 8px;font-weight:600;font-size:14px}
+.sheet .list{overflow:auto;padding:0 16px 12px}
+.li{display:flex;gap:10px;align-items:center;width:100%;text-align:left;border:0;border-top:1px solid var(--line);background:none;padding:10px 0}
+.li .pin{flex:none;width:12px;height:12px;border-radius:50%}
+.li .t{font-weight:600;font-size:14px}
+.li .s{font-size:12px;color:var(--muted)}
+.li .p{margin-left:auto;font-weight:600;font-size:13.5px;text-align:right}
+.mapnote{position:absolute;right:10px;bottom:92px;z-index:2;font-size:10.5px;color:var(--muted);background:rgba(255,255,255,.85);padding:2px 6px;border-radius:4px}
+/* models */
+.model{display:flex;gap:12px;align-items:stretch;width:100%;text-align:left;border:1.5px solid var(--line);border-radius:14px;padding:10px;background:#fff;margin:10px 0}
+.model.sel{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.model .img{flex:none;width:92px;border-radius:9px;background:var(--soft);display:flex;align-items:center;justify-content:center}
+.model .n{font-weight:700}
+.model .m{font-size:12.5px;color:var(--muted)}
+.model .pr{font-weight:600;font-size:13.5px;margin-top:4px}
+.fit{font-size:11.5px;font-weight:600;color:var(--ok)}
+.seg{display:flex;background:var(--soft);border-radius:10px;padding:3px;margin:8px 0}
+.seg button{flex:1;border:0;background:none;border-radius:8px;padding:8px 4px;font-size:13px}
+.seg button.on{background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.12);font-weight:600}
+.flag{font-size:12.5px;padding:10px 12px;border-radius:10px;background:var(--warn-bg);color:#5c3d00;margin:10px 0}
+.flag.info{background:var(--soft);color:var(--ink)}
+.proto{font-size:11.5px;padding:8px 10px;border-radius:8px;border:1px dashed #c9a227;background:#fffbea;color:#6b5300;margin:10px 0}
+/* tracker */
+.tl{position:relative;margin:8px 0 0 6px;padding-left:20px;border-left:2px solid var(--line)}
+.tl .st{position:relative;padding:0 0 16px}
+.tl .st:before{content:"";position:absolute;left:-27px;top:3px;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid #bbb}
+.tl .st.done:before{background:var(--ink);border-color:var(--ink)}
+.tl .st.now:before{background:#fff;border-color:var(--ink);box-shadow:0 0 0 4px rgba(0,0,0,.08)}
+.tl .st b{display:block;font-size:14px}
+.tl .st .d{font-size:12.5px;color:var(--muted)}
+.tl .sub{margin:6px 0 0;padding:8px 10px;background:var(--soft);border-radius:10px;font-size:12.5px}
+.tl .sub div{display:flex;justify-content:space-between;gap:8px;padding:2px 0}
+.who-chip{display:inline-block;font-size:11.5px;font-weight:600;background:var(--soft);border-radius:12px;padding:2px 8px;margin-top:4px}
+/* modal */
+.modal{position:absolute;inset:0;background:rgba(0,0,0,.35);z-index:20;display:flex;align-items:flex-end}
+.modal[hidden]{display:none}
+.modal .box{background:#fff;width:100%;border-radius:18px 18px 0 0;padding:18px 18px 26px}
+.modal .box h3{margin:0 0 6px;font-size:16px}
+.range{width:100%}
+.start-hero{padding:28px 20px 10px}
+.start-hero h1{font-size:28px}
+.bigopt{display:block;width:100%;text-align:left;border:1.5px solid var(--line);border-radius:16px;padding:16px;background:#fff;margin:10px 0}
+.bigopt b{display:block;font-size:16px}
+.bigopt span{font-size:13px;color:var(--muted)}
+.bar{height:10px;border-radius:5px;background:var(--soft);position:relative;margin:8px 0 2px}
+.bar i{position:absolute;top:0;bottom:0;border-radius:5px}
+.gate{position:fixed;inset:0;z-index:99;background:#ebe9e4;display:flex;align-items:center;justify-content:center;padding:20px}
+.gate-box{background:#fff;border-radius:16px;padding:28px 24px;max-width:340px;width:100%;box-shadow:0 10px 40px rgba(0,0,0,.12)}
+.gate-box h1{font-size:20px;margin:8px 0}.gate-box p{color:#6b6b6b;font-size:14px}
+.gate-box input{width:100%;font:inherit;padding:12px;border:1px solid #e3e1dc;border-radius:10px;margin:8px 0}
+.gate-error{color:#a61b1b!important}
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="phone" id="phone">
+    <div class="top" id="top"></div>
+    <div class="screen" id="screen"></div>
+    <div class="prog" id="prog" hidden></div>
+    <div class="modal" id="modal" hidden><div class="box" id="modalBox"></div></div>
+  </div>
+  <aside class="notes" id="notes"></aside>
+</div>
+
+<script>
+/* =====================================================================
+   BYLD homeowner prototype — internal, v0.1 (22 Dec 2026)
+   Worked example: C/ Cabo Tortosa 8, Las Rozas (02 Financial/Las Rozas plots).
+   Real figures come from that study; everything marked "estimate" follows the
+   BYLD single-house Excel model guidelines. ATLAS models and the tracker
+   project are ILLUSTRATIVE placeholders. No network calls; no live data.
+   ===================================================================== */
+
+// ---------- data (sources in each object) ----------
+const PLOT = {
+  address: 'C/ Cabo Tortosa 8', area: 'Club de Golf, Las Rozas de Madrid', postcode: '28290',
+  rc: '1274019VK2817S', plotM2: 4347, askWhole: 1200000, buildableWhole: 1200,
+  halfM2: 2174, askHalf: 600000, buildableHalf: 600,
+};
+const SRC = {
+  catastro: 'Catastro (Sede Electrónica), parcel 1274019VK2817S, via the map.gobyld.com plot card. Read Dec 2026.',
+  listing: 'idealista listing 113214715, asking price, read 15 Dec 2026. Asking prices usually close 5–10% lower.',
+  sellerBuildable: "Seller's figure in the listing (1,200 m², 0.276 m²/m², 3 floors, splittable into 2 plots). Not confirmed until the planning certificate (cédula urbanística) arrives.",
+  half: "Half of the plot after a split (segregation) the listing says is possible. Price is half the asking price, as in BYLD model file 3. The town hall must approve the split.",
+  siu: 'SIU land classification (Ministry of Housing), live check on the plot card: urban land.',
+  bu: 'Catastro buildings service: no building registered on the parcel.',
+  snczi: 'SNCZI flood maps (point check at plot centre): no flood zone.',
+  cm: 'Comunidad de Madrid protected-area zoning (PORN/PRUG): outside protected areas.',
+  slope: 'Copernicus DEM via Open-Meteo, ~4% slope. Coarse terrain model (25–90 m); a site survey confirms.',
+  notary: 'Portal Estadístico del Notariado, last 12 months, postcode 28290, new houses: 11 sales, average €1,059,621, 365 m², €2,902/m². Read 16 Dec 2026. Size is registered built area, usually incl. basement.',
+  notaryAll: 'Portal Estadístico del Notariado, last 12 months, postcode 28290, all houses: 89 sales, average €947,540.',
+  askNew: 'idealista, new or contemporary houses in Club de Golf (6 listings), median asking €4,101/m², read 15 Dec 2026. Shown less 8% for the usual gap between asking and sale.',
+  build: 'BYLD estimate: modular build €1,800/m² (Standard finish), the guideline in the BYLD single-house model. Shown ±5%. To be replaced by the BYLD cost table (open question 8).',
+  fees: 'BYLD estimate: architect, engineers, licence tax (ICIO ~4%) and project management, 12% of build. Single-house model guideline.',
+  site: 'BYLD estimate: €200/m² of house for a flat plot with services at the street (foundation prep, connections, driveway, fencing, basic landscaping; no pool).',
+  tax: 'BYLD estimate: 8% of plot price for transfer tax, notary and registry. Varies by region and seller; a gestor confirms.',
+  licence: 'Las Rozas licences take ~21 months (ASPRIMA 2024 study, slowest in the Madrid region). BYLD studies plan on 18–21 months.',
+  rules: 'Not in any public dataset. Comes from the town zoning ordinance (PGOU Las Rozas) and, for this exact plot, the planning certificate (cédula urbanística).',
+  atlas: 'ILLUSTRATIVE ONLY. The ATLAS catalogue is not defined yet (UX plan, open question 1). Sizes, bedrooms and build months are placeholders so the screen can be reviewed.',
+};
+
+// ATLAS placeholder models (illustrative — not BYLD products yet)
+const MODELS = [
+  { id: 'A180', name: 'ATLAS 180', m2: 180, beds: 3, floors: 1, fp: 180, months: 5, blurb: 'Single storey, courtyard' },
+  { id: 'A250', name: 'ATLAS 250', m2: 250, beds: 4, floors: 2, fp: 140, months: 6, blurb: 'Two storeys, family home' },
+  { id: 'A350', name: 'ATLAS 350', m2: 350, beds: 5, floors: 2, fp: 190, months: 6, blurb: 'Two storeys, guest suite' },
+  { id: 'A450', name: 'ATLAS 450', m2: 450, beds: 5, floors: 2, fp: 210, months: 7, blurb: 'Two storeys + lower level' },
+];
+const FINISH = { essential: { label: 'Essential', k: 0.92 }, standard: { label: 'Standard', k: 1.0 }, premium: { label: 'Premium', k: 1.15 } };
+
+// Other plots for sale within 3 km (Tortosa study, Appendix D; idealista asking). Positions on the sketch map are approximate.
+const OTHERS = [
+  { name: 'C/ Abedul 28', zone: 'El Cantizal', m2: 2523, ask: 750000, km: 0.63, x: 250, y: 205 },
+  { name: 'Molino de la Hoz', zone: 'Molino de la Hoz', m2: 1727, ask: 750000, km: 0.87, x: 128, y: 300 },
+  { name: 'C/ Cetrería 61', zone: 'Molino de la Hoz', m2: 1473, ask: 940000, km: 0.89, x: 105, y: 262 },
+  { name: 'C/ Paradisia', zone: 'Monte Rozas', m2: 1537, ask: 675000, km: 0.93, x: 300, y: 345 },
+  { name: 'Molino de la Hoz', zone: 'Molino de la Hoz', m2: 2496, ask: 699900, km: 1.46, x: 70, y: 340 },
+  { name: 'Av. de Atenas', zone: 'Monte Rozas', m2: 1285, ask: 850000, km: 1.62, x: 330, y: 410 },
+  { name: 'Av. de Marsil s/n', zone: 'Club de Golf', m2: 4238, ask: 1050000, km: 1.81, x: 180, y: 120 },
+  { name: 'Club de Golf', zone: 'Club de Golf', m2: 2230, ask: 975000, km: 2.71, x: 245, y: 95 },
+];
+
+// ---------- state ----------
+const S = { buy: 'half', model: 'A350', finish: 'standard', saved: false, budget: null, sheetMin: false };
+
+// ---------- helpers ----------
+const $ = (s) => document.querySelector(s);
+const eur = (n) => '€' + Math.round(n).toLocaleString('en-GB');
+const eurK = (n) => n >= 1e6 ? '€' + (n / 1e6).toFixed(2).replace(/0$/, '') + 'M' : '€' + Math.round(n / 1000) + 'k';
+const LABELS = {
+  off: { ic: '✔', t: 'Official', h: 'Official record', d: 'From a public register or official map, with a date.' },
+  mk: { ic: '◐', t: 'Asking', h: 'Market asking price', d: 'What sellers are asking, not what buyers paid. Asking prices usually close 5–10% lower.' },
+  est: { ic: '≈', t: 'Estimate', h: 'BYLD estimate', d: 'Our model or our reading, shown as a range. It firms up as documents arrive.' },
+  unk: { ic: '○', t: 'Not known yet', h: 'Not known yet', d: 'No reliable source yet. We say who can find out and how.' },
+};
+let srcSeq = 0; const SRCMAP = {};
+function lab(type, src) {
+  const id = 's' + (++srcSeq); SRCMAP[id] = { type, src };
+  const L = LABELS[type];
+  return `<button class="lab ${type}" data-src="${id}" aria-label="${L.h}: where this comes from"><span class="ic">${L.ic}</span>${L.t}</button>`;
+}
+function model() { return MODELS.find((m) => m.id === S.model); }
+
+// ---------- the numbers (BYLD single-house model logic, homeowner version: no loan, no margin) ----------
+function calc() {
+  const m = model();
+  const plot = S.buy === 'half' ? PLOT.askHalf : PLOT.askWhole;
+  const tax = plot * 0.08;
+  const rate = 1800 * FINISH[S.finish].k;
+  const build = m.m2 * rate;
+  const fees = build * 0.12;
+  const site = m.m2 * 200;
+  const mid = plot + tax + build + fees + site;
+  const lo = mid - build * 0.05 * 1.12; // ±5% on build flows through fees
+  const hi = mid + build * 0.05 * 1.12;
+  const valLo = m.m2 * 2902;
+  const valHi = m.m2 * 4101 * 0.92;
+  const fair = Math.max(0, (valHi - (build + fees + site)) / 1.08);
+  return { m, plot, tax, rate, build, fees, site, mid, lo, hi, valLo, valHi, fair };
+}
+
+// ---------- routing ----------
+const STAGES = ['Find', 'Understand', 'Numbers', 'Design', 'Permits', 'Build', 'Handover'];
+const ROUTES = {
+  start: { title: '', stage: -1, render: rStart, notes: nStart },
+  map: { title: 'Find a plot', stage: 0, render: rMap, notes: nMap },
+  plot: { title: 'Plot summary', stage: 1, render: rPlot, notes: nPlot, back: 'map' },
+  rules: { title: 'What can I build here?', stage: 1, render: rRules, notes: nRules, back: 'plot' },
+  cost: { title: 'What will it cost?', stage: 2, render: rCost, notes: nCost, back: 'rules' },
+  design: { title: 'Choose your house', stage: 3, render: rDesign, notes: nDesign, back: 'cost' },
+  next: { title: 'Next steps', stage: 3, render: rNext, notes: nNext, back: 'design' },
+  track: { title: 'Your project', stage: 4, render: rTrack, notes: nTrack, back: 'next', tracker: true },
+};
+const WHO = { 0: 'You', 1: 'BYLD (checks) · Town hall (certificate)', 2: 'BYLD (estimate) · You (budget)', 3: 'You choose · BYLD architect adapts', 4: 'BYLD architect · Las Rozas town hall' };
+
+function go(r) { location.hash = r; }
+function route() {
+  const key = (location.hash || '#plot').slice(1);
+  const R = ROUTES[key] || ROUTES.start;
+  srcSeq = 0; for (const k in SRCMAP) delete SRCMAP[k];
+  // top bar
+  const top = $('#top');
+  if (key === 'start' || key === 'map') {
+    top.innerHTML = `<span class="brand">BYLD</span><span class="ttl"></span><button class="help" data-act="help">Talk to a person</button>`;
+  } else {
+    top.innerHTML = `<button class="back" aria-label="Back" data-go="${R.back}">‹</button><span class="ttl">${R.title}</span><button class="help" data-act="help">Help</button>`;
+  }
+  $('#screen').innerHTML = R.render();
+  $('#screen').scrollTop = 0;
+  // progress strip (once the plot is in play)
+  const prog = $('#prog');
+  if (R.stage >= 1) {
+    prog.hidden = false;
+    const cur = R.tracker ? 4 : R.stage;
+    prog.innerHTML = `<div class="who">${R.tracker ? 'Example project' : 'C/ Cabo Tortosa 8'} · Who's on it: <b>${WHO[cur]}</b></div>
+      <div class="steps">${STAGES.map((s, i) => `<button class="${i < cur ? 'done' : i === cur ? 'now' : ''}" data-go="${['map','plot','cost','design','track','track','track'][i]}"><i></i>${s}</button>`).join('')}</div>`;
+  } else prog.hidden = true;
+  $('#notes').innerHTML = R.notes();
+  bindScreen(key);
+}
+window.addEventListener('hashchange', route);
+
+// ---------- global clicks ----------
+document.addEventListener('click', (e) => {
+  const g = e.target.closest('[data-go]'); if (g) { go(g.dataset.go); return; }
+  const l = e.target.closest('[data-src]'); if (l) { showSrc(l.dataset.src); return; }
+  const a = e.target.closest('[data-act]'); if (a) { act(a.dataset.act, a); return; }
+  if (e.target.id === 'modal') closeModal();
+});
+function modal(html) { $('#modalBox').innerHTML = html + '<button class="btn sec" data-act="close">Close</button>'; $('#modal').hidden = false; }
+function closeModal() { $('#modal').hidden = true; }
+function showSrc(id) {
+  const s = SRCMAP[id]; if (!s) return; const L = LABELS[s.type];
+  modal(`<div class="kick">Where this comes from</div><h3><span class="lab ${s.type}" style="padding:0;font-size:15px"><span class="ic">${L.ic}</span></span> ${L.h}</h3>
+    <p class="small muted">${L.d}</p><p>${s.src}</p>`);
+}
+function act(name, el) {
+  if (name === 'close') return closeModal();
+  if (name === 'help') return modal(`<h3>Talk to a person</h3><p>In the live product: WhatsApp, call-back or a short form, answered by the BYLD team in English or Spanish.</p><p class="small muted">Prototype: not connected.</p>`);
+  if (name === 'save') { S.saved = !S.saved; el.textContent = S.saved ? '♥ Saved' : '♡ Save'; if (S.saved) modal(`<h3>Saved to My plots</h3><p>We'd ask you to create an account here (email or Google), and not before. Your saved plot keeps its checks and your budget.</p><p class="small muted">Prototype: no account is created.</p>`); return; }
+  if (name === 'share') return modal(`<h3>Share this plot</h3><p>A link like <code>map.gobyld.com/#rc=1274019VK2817S</code> opens this card for anyone. Your budget and choices are not shared.</p>`);
+  if (name === 'cedula') return modal(`<h3>Get the official rules for this plot</h3><p>BYLD requests the planning certificate (<i>cédula urbanística</i>) from Las Rozas town hall for you.</p>
+    <div class="kv"><span class="k">Typical time</span><span class="v">4–8 weeks ${lab('est', 'BYLD estimate; varies by town hall. To be confirmed per town.')}</span></div>
+    <div class="kv"><span class="k">Town hall fee</span><span class="v">To confirm ${lab('unk', 'Fee set by the municipal tax ordinance; to be added per town.')}</span></div>
+    <p class="small">When it arrives, every "estimate" about the rules turns into "official" and your numbers update.</p><p class="small muted">Prototype: no request is sent.</p>`);
+  if (name === 'book') return modal(`<h3>Book a free call</h3><p>30 minutes with a BYLD architect to go through this plot, the house and the budget.</p><p class="small muted">Prototype: not connected. In the live product this books into the BYLD calendar and creates the lead.</p>`);
+  if (name === 'study') return modal(`<h3>Order a plot study</h3><p>A full report like the one BYLD prepared for this plot: rules, appraisal, sale prices, local supply and notarised sales, risks and next steps.</p><div class="kv"><span class="k">Price</span><span class="v">To decide ${lab('unk', 'Open question 5 in the UX plan.')}</span></div>`);
+  if (name === 'reserve') return modal(`<h3>Reserve your project</h3><p>A refundable deposit holds a BYLD design and build slot while the licence is prepared.</p><div class="kv"><span class="k">Terms</span><span class="v">To decide ${lab('unk', 'Commercial terms not defined yet (UX plan, open question 5).')}</span></div>`);
+  if (name === 'sheet') { S.sheetMin = !S.sheetMin; $('.sheet').classList.toggle('min', S.sheetMin); return; }
+  if (name === 'budget') { S.budget = S.budget === el.dataset.v ? null : el.dataset.v; route(); return; }
+  if (name === 'other') { const o = OTHERS[+el.dataset.i]; return modal(`<div class="kick">Plot for sale · ${o.zone}</div><h3>${o.name}</h3>
+      <div class="kv"><span class="k">Plot</span><span class="v">${o.m2.toLocaleString('en-GB')} m² ${lab('mk', 'idealista listing, read 16 Dec 2026 (Tortosa study, Appendix D).')}</span></div>
+      <div class="kv"><span class="k">Asking</span><span class="v">${eur(o.ask)} ${lab('mk', 'idealista listing, read 16 Dec 2026.')}</span></div>
+      <div class="kv"><span class="k">Distance</span><span class="v">${o.km} km from Cabo Tortosa 8</span></div>
+      <p class="proto">Prototype: only C/ Cabo Tortosa 8 is worked through. In the live product, tapping here runs the same checks.</p>`); }
+}
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+
+// ---------- screens ----------
+function rStart() {
+  return `<div class="start-hero"><div class="kick">BYLD homes</div><h1>Build your timber home, from plot to keys.</h1>
+    <p class="muted">We check the plot, give you a price you can trust, design and build your house, and hand you the keys.</p></div>
+    <div class="pad" style="padding-top:0">
+      <button class="bigopt" data-go="map"><b>Find a plot →</b><span>Browse plots for sale and see what you could build.</span></button>
+      <button class="bigopt" data-go="plot"><b>I already have a plot →</b><span>Type the address or cadastral reference. <i>(Prototype: opens the Cabo Tortosa example.)</i></span></button>
+      <button class="bigopt" data-go="cost"><b>What would my house cost? →</b><span>A quick budget by town, no plot needed.</span></button>
+      <p class="proto">Internal prototype v0.1. Worked example: C/ Cabo Tortosa 8, Las Rozas. Not connected to the live map; no data leaves this file.</p>
+    </div>`;
+}
+
+function rMap() {
+  const inBudget = (ask) => !S.budget || (S.budget === 'u800' ? ask < 800000 : S.budget === '8to1m' ? ask >= 800000 && ask <= 1000000 : ask > 1000000);
+  const others = OTHERS.map((o, i) => ({ ...o, i })).filter((o) => inBudget(o.ask));
+  const showT = inBudget(PLOT.askWhole) || inBudget(PLOT.askHalf);
+  const count = others.length + (showT ? 1 : 0);
+  return `<div class="mapwrap">
+    <svg viewBox="0 0 400 560" preserveAspectRatio="xMidYMid slice" aria-label="Sketch map of north-west Las Rozas">
+      <rect width="400" height="560" fill="#efeee9"/>
+      <path d="M140 60 C 230 40, 300 90, 290 170 C 280 230, 200 240, 160 210 C 110 170, 90 100, 140 60Z" fill="#dcebd3"/>
+      <text x="225" y="160" font-size="11" fill="#6f8f63">Club de Golf</text>
+      <path d="M0 250 C 120 240, 260 280, 400 250" stroke="#fff" stroke-width="9" fill="none"/>
+      <path d="M0 250 C 120 240, 260 280, 400 250" stroke="#f0c36a" stroke-width="5" fill="none"/>
+      <text x="320" y="240" font-size="10" fill="#9a7a2a">A-6 →</text>
+      <path d="M210 0 L 215 560" stroke="#fff" stroke-width="5"/>
+      <path d="M60 430 C 150 400, 260 430, 400 390" stroke="#fff" stroke-width="5" fill="none"/>
+      <path d="M40 120 L 380 330" stroke="#fff" stroke-width="3"/>
+      <text x="255" y="190" font-size="10" fill="#888">El Cantizal</text>
+      <text x="50" y="290" font-size="10" fill="#888">Molino de la Hoz</text>
+      <text x="285" y="370" font-size="10" fill="#888">Monte Rozas</text>
+      ${others.map((o) => `<g data-act="other" data-i="${o.i}" style="cursor:pointer"><circle cx="${o.x}" cy="${o.y}" r="13" fill="transparent"/><circle cx="${o.x}" cy="${o.y}" r="7" fill="#fff" stroke="#555" stroke-width="2"/></g>`).join('')}
+      ${showT ? `<g data-go="plot" style="cursor:pointer"><circle cx="214" cy="232" r="18" fill="rgba(10,10,10,.12)"/><circle cx="214" cy="232" r="10" fill="#0a0a0a"/><path d="M209 232 l4 4 l7 -8" stroke="#fff" stroke-width="2.2" fill="none"/>
+        <rect x="228" y="214" width="96" height="22" rx="6" fill="#0a0a0a"/><text x="236" y="229" font-size="11" fill="#fff" font-weight="600">Cabo Tortosa 8</text></g>` : ''}
+    </svg>
+    <div class="search"><input placeholder="Town, address or cadastral ref" aria-label="Search" value="Las Rozas">
+      <div class="chips">
+        <button class="chip ${S.budget === 'u800' ? 'on' : ''}" data-act="budget" data-v="u800">Under €800k</button>
+        <button class="chip ${S.budget === '8to1m' ? 'on' : ''}" data-act="budget" data-v="8to1m">€800k–1M</button>
+        <button class="chip ${S.budget === 'o1m' ? 'on' : ''}" data-act="budget" data-v="o1m">Over €1M</button>
+        <button class="chip">Size ▾</button><button class="chip">Checked by BYLD</button>
+      </div></div>
+    <div class="mapnote">Sketch map · positions approximate</div>
+    <div class="sheet ${S.sheetMin ? 'min' : ''}">
+      <button class="grab" data-act="sheet" aria-label="Expand or collapse list"><i></i></button>
+      <div class="sh">${count} plots for sale nearby <span class="muted small" style="font-weight:400">· asking prices ${lab('mk', 'idealista listings, 15–16 Dec 2026 (Tortosa study, Appendix D).')}</span></div>
+      <div class="list">
+        ${showT ? `<button class="li" data-go="plot"><span class="pin" style="background:#0a0a0a"></span><span><span class="t">C/ Cabo Tortosa 8</span><br><span class="s">Club de Golf · 4,347 m² · <b style="color:var(--ok)">● Good to build on</b></span></span><span class="p">${eurK(PLOT.askWhole)}<br><span class="s" style="font-weight:400">or ${eurK(PLOT.askHalf)} for half</span></span></button>` : ''}
+        ${others.map((o) => `<button class="li" data-act="other" data-i="${o.i}"><span class="pin" style="border:2px solid #555"></span><span><span class="t">${o.name}</span><br><span class="s">${o.zone} · ${o.m2.toLocaleString('en-GB')} m² · checks not run</span></span><span class="p">${eurK(o.ask)}</span></button>`).join('')}
+        ${count === 0 ? '<p class="muted small">No plots in this budget here. Try another filter.</p>' : ''}
+      </div></div>
+  </div>`;
+}
+
+function rPlot() {
+  const c = calc();
+  return `<div class="pad">
+    <div class="kick">Plot for sale · Club de Golf, Las Rozas</div>
+    <h1>C/ Cabo Tortosa 8</h1>
+    <div class="muted small">${PLOT.plotM2.toLocaleString('en-GB')} m² plot ${lab('off', SRC.catastro)} · ref ${PLOT.rc}</div>
+    <div class="verdict v-ok">● Good to build on<small>Building land, empty, flat, no flood or protected-area issues. 2 things to confirm with the town hall.</small></div>
+    <div class="card">
+      <div class="kv"><span class="k">You could build up to</span><span class="v">≈ 1,200 m² of house ${lab('est', SRC.sellerBuildable)}</span></div>
+      <div class="kv"><span class="k">Asking price</span><span class="v">${eur(PLOT.askWhole)} ${lab('mk', SRC.listing)}</span></div>
+      <div class="kv"><span class="k">New houses nearby sold for</span><span class="v">€2,902/m² ${lab('off', SRC.notary)}</span></div>
+      <div class="kv"><span class="k">Your total, half plot + ${c.m.name}</span><span class="v">≈ ${eurK(c.lo)}–${eurK(c.hi)} ${lab('est', 'BYLD estimate: plot + taxes + house + fees + site works. Breakdown on the "What will it cost?" screen.')}</span></div>
+    </div>
+    <div class="flag">The seller says the plot can be split into 2 plots of ~2,000 m². Many buyers would buy one half. The town hall must confirm the split.</div>
+    <button class="btn" data-go="rules">What can I build here? →</button>
+    <div class="row2"><button class="btn sec" data-act="save">${S.saved ? '♥ Saved' : '♡ Save'}</button><button class="btn sec" data-act="share">Share</button></div>
+    <div class="legend"><span><b class="lab off" style="padding:0">✔</b> Official record</span><span><b class="lab mk" style="padding:0">◐</b> Asking price</span><span><b class="lab est" style="padding:0">≈</b> BYLD estimate</span><span><b class="lab unk" style="padding:0">○</b> Not known yet</span><span class="muted">Tap any label to see the source.</span></div>
+  </div>`;
+}
+
+function plotSvg() {
+  const m = model();
+  const side = Math.sqrt(S.buy === 'half' ? PLOT.halfM2 : PLOT.plotM2); // square sketch, metres
+  const W = 300, sc = (W - 40) / side; // px per m
+  const x0 = 20, y0 = 20, P = side * sc;
+  const front = 5 * sc, sideSb = 3 * sc;
+  const w = Math.sqrt(m.fp * 1.5), d = m.fp / w; // house footprint metres
+  const hw = w * sc, hd = d * sc;
+  const hx = x0 + (P - hw) / 2, hy = y0 + P - front - hd - 6 * sc;
+  return `<svg viewBox="0 0 ${W} ${P + 46}" width="100%" style="display:block;max-width:280px;margin:4px auto 0" aria-label="Plot sketch with setbacks and house footprint">
+    <rect x="${x0}" y="${y0}" width="${P}" height="${P}" fill="#f6f5f2" stroke="#0a0a0a" stroke-width="2"/>
+    <rect x="${x0 + sideSb}" y="${y0 + sideSb}" width="${P - 2 * sideSb}" height="${P - sideSb - front}" fill="#fff" stroke="#9a6400" stroke-dasharray="5 4"/>
+    <rect x="${hx}" y="${hy}" width="${hw}" height="${hd}" fill="#0a0a0a" opacity=".85" rx="2"/>
+    <text x="${hx + hw / 2}" y="${hy + hd / 2 + 4}" font-size="11" fill="#fff" text-anchor="middle">${m.name}</text>
+    <text x="${x0 + P / 2}" y="${y0 + P + 18}" font-size="11" fill="#6b6b6b" text-anchor="middle">Street (C/ Cabo Tortosa)</text>
+    <text x="${x0}" y="${y0 - 6}" font-size="10" fill="#6b6b6b">≈ ${Math.round(side)} m × ${Math.round(side)} m (sketch)</text>
+    <text x="${x0 + P}" y="${y0 - 6}" font-size="12" fill="#0a0a0a" text-anchor="end">N ↑</text>
+  </svg>
+  <div class="small" style="color:var(--est);text-align:center">- - - where the house can go (example distances: 5 m street, 3 m neighbours)</div>
+  <div class="small muted" style="text-align:center">The live product draws the Catastro outline; the rules come from the cédula.</div>`;
+}
+
+function rRules() {
+  const half = S.buy === 'half';
+  return `<div class="pad">
+    <div class="seg" role="tablist"><button class="${half ? 'on' : ''}" data-act="buy-half">Half the plot (~${PLOT.halfM2.toLocaleString('en-GB')} m²)</button><button class="${!half ? 'on' : ''}" data-act="buy-whole">Whole plot (${PLOT.plotM2.toLocaleString('en-GB')} m²)</button></div>
+    ${plotSvg()}
+    <h2>The rules</h2>
+    <div class="card" style="padding:4px 14px">
+      <div class="kv"><span class="k">Land type<span class="term">Suelo urbano</span></span><span class="v">Building land in town ${lab('off', SRC.siu)}</span></div>
+      <div class="kv"><span class="k">How much you can build<span class="term">Edificabilidad</span></span><span class="v">≈ ${half ? '600' : '1,200'} m² ${lab('est', half ? SRC.half + ' Buildable is half the seller\'s 1,200 m².' : SRC.sellerBuildable)}</span></div>
+      <div class="kv"><span class="k">Floors<span class="term">Nº de plantas</span></span><span class="v">Up to 3 ${lab('est', "Seller's figure in the listing. The cédula confirms floors and maximum height.")}</span></div>
+      <div class="kv"><span class="k">How much of the plot you can cover<span class="term">Ocupación</span></span><span class="v">Not known yet ${lab('unk', SRC.rules)}</span></div>
+      <div class="kv"><span class="k">Distance from the edges<span class="term">Retranqueos</span></span><span class="v">Not known yet ${lab('unk', SRC.rules)}</span></div>
+      <div class="kv"><span class="k">Can the plot be split?<span class="term">Parcela mínima, segregación</span></span><span class="v">Seller says yes ${lab('est', 'Listing says splittable into 2 plots of ~2,000 m². The minimum plot size in the ordinance decides; a third house would change the numbers.')}</span></div>
+    </div>
+    <button class="btn" data-act="cedula">Get the official rules for this plot</button>
+    <h2>Risks we checked</h2>
+    <div class="card" style="padding:4px 14px">
+      <div class="risk"><span class="dot ok"></span><div><b>Empty plot ${lab('off', SRC.bu)}</b><span class="d">No building to knock down.</span></div></div>
+      <div class="risk"><span class="dot ok"></span><div><b>No flood zone ${lab('off', SRC.snczi)}</b><span class="d">Outside the 100- and 500-year flood maps.</span></div></div>
+      <div class="risk"><span class="dot ok"></span><div><b>Not in a protected area ${lab('off', SRC.cm)}</b><span class="d">No park or nature rules on this plot.</span></div></div>
+      <div class="risk"><span class="dot ok"></span><div><b>Nearly flat, ~4% ${lab('est', SRC.slope)}</b><span class="d">Good for factory-built modules and crane access.</span></div></div>
+      <div class="risk"><span class="dot warn"></span><div><b>Licence takes long here ${lab('est', SRC.licence)}</b><span class="d">Las Rozas: plan on 18–21 months. A planning-revision freeze was due to end ~9 Dec 2026; we confirm it doesn't cover this street.</span><button class="ask" data-act="cedula">BYLD can check this</button></div></div>
+      <div class="risk"><span class="dot unk"></span><div><b>Water, power and sewer at the street ${lab('unk', 'Assumed from the gated estate setting; utility companies confirm connection points.')}</b><span class="d">Very likely in a built-up estate. Confirmed at the site visit.</span></div></div>
+    </div>
+    <button class="btn" data-go="cost">What will it cost? →</button>
+  </div>`;
+}
+
+function rCost() {
+  const c = calc();
+  const scaleMax = Math.max(c.hi, c.valHi) * 1.05;
+  const pct = (v) => (v / scaleMax * 100).toFixed(1) + '%';
+  const gap = c.fair < c.plot;
+  return `<div class="pad">
+    <div class="seg"><button class="${S.buy === 'half' ? 'on' : ''}" data-act="buy-half">Half plot ${eurK(PLOT.askHalf)}</button><button class="${S.buy === 'whole' ? 'on' : ''}" data-act="buy-whole">Whole plot ${eurK(PLOT.askWhole)}</button></div>
+    <div class="card">
+      <div class="kv"><span class="k">Your house</span><span class="v"><select id="selModel" aria-label="House">${MODELS.map((m) => `<option value="${m.id}" ${m.id === S.model ? 'selected' : ''}>${m.name} · ${m.m2} m²</option>`).join('')}</select></span></div>
+      <div class="kv"><span class="k">Finish</span><span class="v"><select id="selFinish" aria-label="Finish">${Object.entries(FINISH).map(([k, f]) => `<option value="${k}" ${k === S.finish ? 'selected' : ''}>${f.label}</option>`).join('')}</select></span></div>
+    </div>
+    <div class="card">
+      <div class="kv"><span class="k">Plot (asking)</span><span class="v">${eur(c.plot)} ${lab('mk', S.buy === 'half' ? SRC.half + ' ' + SRC.listing : SRC.listing)}</span></div>
+      <div class="kv"><span class="k">Purchase tax, notary, registry</span><span class="v">${eur(c.tax)} ${lab('est', SRC.tax)}</span></div>
+      <div class="kv"><span class="k">BYLD house, ${c.m.m2} m² · ${FINISH[S.finish].label}</span><span class="v">${eurK(c.build * 0.95)}–${eurK(c.build * 1.05)} ${lab('est', SRC.build + (S.finish !== 'standard' ? ` ${FINISH[S.finish].label} finish shown at ${Math.round(FINISH[S.finish].k * 100)}% of Standard (illustrative).` : ''))}</span></div>
+      <div class="kv"><span class="k">Architect, licence tax, management</span><span class="v">${eur(c.fees)} ${lab('est', SRC.fees)}</span></div>
+      <div class="kv"><span class="k">Site works and connections</span><span class="v">${eur(c.site)} ${lab('est', SRC.site)}</span></div>
+      <div class="kv total"><span class="k">Total</span><span class="v">${eurK(c.lo)}–${eurK(c.hi)}</span></div>
+      <div class="small muted" style="margin-top:6px">Price level: <b>① Instant estimate</b> → ② Indicative quote (after the cédula and site visit) → ③ Fixed price (contract)</div>
+    </div>
+    <h2>What it would be worth when done</h2>
+    <div class="card">
+      <div class="kv"><span class="k">At what new houses here sold for</span><span class="v">${eurK(c.valLo)} ${lab('off', SRC.notary)}</span></div>
+      <div class="kv"><span class="k">At new-build asking prices</span><span class="v">${eurK(c.valHi)} ${lab('mk', SRC.askNew)}</span></div>
+      <div class="bar" aria-hidden="true"><i style="left:0;width:${pct(c.hi)};background:#0a0a0a;opacity:.18"></i><i style="left:${pct(c.lo)};width:${pct(c.hi - c.lo)};background:#0a0a0a"></i></div>
+      <div class="bar" aria-hidden="true"><i style="left:${pct(c.valLo)};width:${pct(c.valHi - c.valLo)};background:#2d5b9a"></i></div>
+      <div class="small muted">Black: your total cost · Blue: value range when finished</div>
+    </div>
+    <div class="flag ${gap ? '' : 'info'}"><b>Fair price for this plot: about ${eurK(c.fair)}</b> ${lab('est', 'The most you could pay so your total stays within the top of the value range: (value at asking prices − house − fees − site works) ÷ 1.08 for purchase tax. Homeowner view, no developer margin.')}<br>
+      ${gap ? `The asking price (${eurK(c.plot)}) is above that. With a ${c.m.m2} m² house, the finished home would likely be worth less than it costs. Bigger houses make better use of this plot's price; or offer around ${eurK(c.fair)}.` : `The asking price (${eurK(c.plot)}) is within that. The numbers work for this house.`}</div>
+    <h2>When could you move in?</h2>
+    <div class="card"><div class="kv"><span class="k">Licence</span><span class="v">18–21 months ${lab('est', SRC.licence)}</span></div>
+      <div class="kv"><span class="k">Build</span><span class="v">≈ ${c.m.months} months ${lab('est', SRC.atlas)}</span></div>
+      <div class="kv total"><span class="k">From buying the plot</span><span class="v">≈ ${Math.round((18 + c.m.months) / 12 * 10) / 10}–${Math.round((21 + c.m.months) / 12 * 10) / 10} years</span></div></div>
+    <button class="btn" data-go="design">Choose your house →</button>
+    <p class="small muted">Not included: furniture, pool, landscaping beyond basics, and mortgage costs. Self-build mortgages: open question 7.</p>
+  </div>`;
+}
+
+function rDesign() {
+  return `<div class="pad">
+    <p class="proto"><b>Placeholder houses.</b> The ATLAS catalogue isn't defined yet. These four show how the screen works; names, sizes and build times are illustrative.</p>
+    <div class="muted small">Houses that fit ${S.buy === 'half' ? 'half the plot (≈ 600 m² allowed)' : 'the whole plot (≈ 1,200 m² allowed)'}, up to 3 floors ${lab('est', 'Fit is checked against the seller\'s buildable and floors until the cédula confirms them.')}</div>
+    ${MODELS.map((m) => {
+      const sel = m.id === S.model;
+      const saved = S.model; S.model = m.id; const c = calc(); S.model = saved;
+      return `<button class="model ${sel ? 'sel' : ''}" data-act="pick" data-id="${m.id}">
+        <span class="img"><svg width="70" height="56" viewBox="0 0 70 56"><path d="M8 ${m.floors > 1 ? 18 : 28} L35 ${m.floors > 1 ? 4 : 14} L62 ${m.floors > 1 ? 18 : 28} V50 H8Z" fill="none" stroke="#0a0a0a" stroke-width="2"/>${m.floors > 1 ? '<line x1="8" y1="34" x2="62" y2="34" stroke="#0a0a0a"/>' : ''}<rect x="30" y="38" width="10" height="12" fill="#0a0a0a"/></svg></span>
+        <span style="flex:1"><span class="n">${m.name}</span> <span class="fit">✓ fits</span><br>
+          <span class="m">${m.m2} m² · ${m.beds} bedrooms · ${m.floors} floor${m.floors > 1 ? 's' : ''} · ${m.blurb}</span><br>
+          <span class="pr">House ${eurK(c.build * 0.95)}–${eurK(c.build * 1.05)} · build ≈ ${m.months} months</span></span>
+      </button>`;
+    }).join('')}
+    <h2>On your plot</h2>
+    ${plotSvg()}
+    <div class="seg"><button class="${S.finish === 'essential' ? 'on' : ''}" data-act="finish" data-v="essential">Essential</button><button class="${S.finish === 'standard' ? 'on' : ''}" data-act="finish" data-v="standard">Standard</button><button class="${S.finish === 'premium' ? 'on' : ''}" data-act="finish" data-v="premium">Premium</button></div>
+    <div class="card"><div class="kv total" style="border-top:0;margin:0"><span class="k">Your total</span><span class="v">${eurK(calc().lo)}–${eurK(calc().hi)} ${lab('est', 'Same breakdown as "What will it cost?", updated for this house and finish.')}</span></div></div>
+    <button class="btn" data-go="next">Next steps →</button>
+    <button class="btn sec" data-go="cost">See the full breakdown</button>
+  </div>`;
+}
+
+function rNext() {
+  const c = calc();
+  return `<div class="pad">
+    <div class="card">
+      <div class="kick">Your project</div>
+      <div style="font-weight:700;font-size:16px;margin:2px 0">${c.m.name} at C/ Cabo Tortosa 8</div>
+      <div class="kv"><span class="k">Plot</span><span class="v">${S.buy === 'half' ? 'Half, ~2,174 m²' : 'Whole, 4,347 m²'}</span></div>
+      <div class="kv"><span class="k">House</span><span class="v">${c.m.m2} m² · ${c.m.beds} bed · ${FINISH[S.finish].label}</span></div>
+      <div class="kv"><span class="k">Total</span><span class="v">${eurK(c.lo)}–${eurK(c.hi)} ${lab('est', 'Instant estimate (price level ①).')}</span></div>
+      <div class="kv"><span class="k">Move in</span><span class="v">≈ ${Math.round((18 + c.m.months) / 12 * 10) / 10}–${Math.round((21 + c.m.months) / 12 * 10) / 10} years from buying</span></div>
+    </div>
+    <h2>What happens next</h2>
+    <div class="tl">
+      <div class="st now"><b>1 · Free call with a BYLD architect</b><span class="d">This week · <span class="who-chip">You + BYLD</span></span></div>
+      <div class="st"><b>2 · BYLD requests the planning certificate</b><span class="d">≈ 4–8 weeks · <span class="who-chip">BYLD · Las Rozas town hall</span></span></div>
+      <div class="st"><b>3 · Site visit and indicative quote</b><span class="d">≈ 2 weeks after · <span class="who-chip">BYLD</span> · price level ②</span></div>
+      <div class="st"><b>4 · You decide: offer on the plot, sign design</b><span class="d"><span class="who-chip">You</span> · BYLD advises on the offer</span></div>
+    </div>
+    <button class="btn" data-act="book">Book a free call</button>
+    <button class="btn sec" data-act="study">Order a full plot study</button>
+    <button class="btn sec" data-act="reserve">Reserve a build slot</button>
+    <p class="small muted" style="margin-top:14px">Nothing is binding until you sign. Timings are BYLD estimates.</p>
+    <button class="btn sec" data-go="track" style="margin-top:18px">Preview: the project tracker →</button>
+  </div>`;
+}
+
+function rTrack() {
+  return `<div class="pad">
+    <p class="proto"><b>Example project.</b> Dates, payments and sub-steps are illustrative, to show how the tracker reads. Payment terms are not defined yet.</p>
+    <div class="kick">ATLAS 350 at C/ Cabo Tortosa 8</div>
+    <h1 style="font-size:19px">Now: Permits · month 4 of ≈ 18–21</h1>
+    <div class="verdict v-warn" style="font-weight:400"><b>Waiting on Las Rozas town hall</b><br>They are reviewing the project. Next: their comments or the licence. We chase every 2 weeks.</div>
+    <div class="tl">
+      <div class="st done"><b>Planning certificate received</b><span class="d">2 Feb 2027 · buildable 600 m² confirmed ${lab('off', 'Example: once the cédula arrives, rules are marked official.')}</span></div>
+      <div class="st done"><b>Plot bought</b><span class="d">12 Mar 2027 · <span class="who-chip">You + notary</span></span></div>
+      <div class="st done"><b>Design signed</b><span class="d">20 Apr 2027 · ATLAS 350, Standard · <span class="who-chip">You</span></span></div>
+      <div class="st now"><b>Licence</b><span class="d"><span class="who-chip">BYLD architect · Town hall</span></span>
+        <div class="sub"><div><span>✔ Basic project drafted</span><span>15 May</span></div><div><span>✔ Licence applied for</span><span>2 Jun</span></div><div><span>● Town hall review</span><span>in progress</span></div><div><span>○ Changes requested (if any)</span><span>—</span></div><div><span>○ Licence granted · licence tax paid</span><span>≈ early 2029</span></div></div></div>
+      <div class="st"><b>Build</b><span class="d">≈ 6 months · <span class="who-chip">BYLD</span></span>
+        <div class="sub"><div><span>○ Foundations and site prep</span></div><div><span>○ Factory production</span><span>in parallel</span></div><div><span>○ Delivery and assembly</span></div><div><span>○ Finishes and connections</span></div></div></div>
+      <div class="st"><b>Handover</b><span class="d"><span class="who-chip">BYLD · Town hall · Notary</span></span>
+        <div class="sub"><div><span>○ End-of-works certificate</span></div><div><span>○ First-occupation licence</span></div><div><span>○ New-build deed and registry</span></div><div><span>○ Keys, manuals, 10-year structural warranty</span></div></div></div>
+    </div>
+    <h2>Payments</h2>
+    <div class="card"><div class="kv"><span class="k">Next payment</span><span class="v">At licence granted ${lab('unk', 'Payment milestones not defined yet. Shown to test the layout.')}</span></div></div>
+    <div class="row2"><button class="btn sec">Documents (6)</button><button class="btn sec">Photos</button></div>
+    <button class="btn" data-act="help">Message your BYLD team</button>
+  </div>`;
+}
+
+// ---------- per-screen bindings ----------
+function bindScreen(key) {
+  document.querySelectorAll('[data-act="buy-half"],[data-act="buy-whole"]').forEach((b) => b.onclick = (e) => { e.stopPropagation(); S.buy = b.dataset.act === 'buy-half' ? 'half' : 'whole'; route(); });
+  document.querySelectorAll('[data-act="pick"]').forEach((b) => b.onclick = (e) => { e.stopPropagation(); S.model = b.dataset.id; route(); });
+  document.querySelectorAll('[data-act="finish"]').forEach((b) => b.onclick = (e) => { e.stopPropagation(); S.finish = b.dataset.v; route(); });
+  const sm = $('#selModel'); if (sm) sm.onchange = () => { S.model = sm.value; route(); };
+  const sf = $('#selFinish'); if (sf) sf.onchange = () => { S.finish = sf.value; route(); };
+}
+
+// ---------- reviewer notes (desktop side panel) ----------
+const ex = '<span class="tag ex">exists</span>', nw = '<span class="tag nw">to build</span>';
+function notesWrap(code, title, body) { return `<h3>${code} · reviewer notes</h3><h2>${title}</h2>${body}<p class="muted">Internal prototype v0.1 · 22 Dec 2026 · see the UX plan in <code>08 Product/</code>.</p>`; }
+function nStart() { return notesWrap('H0', 'Start', `<p>Three entry points. The plan's two homeowner journeys: <b>looking for a plot</b> and <b>already have one</b>, plus a no-plot budget check.</p>
+  <ul><li>${nw} Address / cadastral ref search (Catastro lookup is already used by the plot card)</li><li>${nw} Budget-by-town calculator (notary €/m² + BYLD cost table)</li></ul>
+  <p><b>Try:</b> Find a plot → tap the black pin.</p>`); }
+function nMap() { return notesWrap('H1', 'Map', `<p>Sketch map so the file works offline. The live product uses the existing Leaflet map with Catastro parcels.</p>
+  <ul><li>${ex} Parcel click, Catastro outline</li><li>${ex} Study pins and <code>#study=</code> links (but they carry confidential margins: not for public)</li>
+  <li>${nw} Search box, budget filters (working here), list bottom sheet</li><li>${nw} Public plots-for-sale layer without BYLD figures</li><li>${nw} Simple layer menu; today's 17 layers move to "Map layers"</li></ul>
+  <p><b>Data:</b> 8 nearby plots from the Tortosa study (Appendix D), asking prices from idealista. Pin positions approximate.</p>`); }
+function nPlot() { return notesWrap('H2', 'Plot summary', `<p>The current plot card, rewritten for homeowners: plain verdict, three headline numbers, save/share.</p>
+  <ul><li>${ex} The 6 checks and the verdict (plotCard.js)</li><li>${nw} Homeowner wording ("Good to build on" instead of "Green: worth a planning certificate")</li>
+  <li>${nw} Notary €/m² by postcode (data exists in 02 Financial XLSX)</li><li>${nw} Save (accounts), share links for any parcel (<code>#rc=</code>)</li></ul>
+  <p><b>Real here:</b> plot area, ref, asking price, €2,902/m² (notary, 28290 new houses). <b>Estimate:</b> buildable (seller's figure), total.</p>`); }
+function nRules() { return notesWrap('H3', 'What can I build here?', `<p>Rules and risks, each labelled. The segment control switches half / whole plot.</p>
+  <ul><li>${ex} Land class, building, flood, protected, slope (live checks)</li><li>${nw} Plot diagram with setbacks (sketch here; live: Catastro outline)</li>
+  <li>${nw} <b>Rules block</b>: needs the per-town rulebook + cédula flow. The biggest data gap.</li><li>${nw} Licence-time row (ASPRIMA), utilities row</li></ul>
+  <p>Setback distances in the drawing are examples, and say so.</p>`); }
+function nCost() { return notesWrap('H4', 'What will it cost?', `<p>Homeowner version of the BYLD single-house Excel model (file 3 in Las Rozas plots): no loan, no developer margin.</p>
+  <ul><li>Build €1,800/m² (Standard) ±5% · fees 12% · site works €200/m² · purchase tax 8%</li><li>Value low = notary €2,902/m² × size · high = asking €4,101/m² less 8%</li>
+  <li>Fair plot price = (value high − house − fees − site) ÷ 1.08</li><li>Finish levels Essential 92% / Premium 115% are illustrative</li></ul>
+  <p><b>Honest result:</b> with a small house the asking price doesn't stack up, matching the Tortosa study verdict. Try ATLAS 450: the fair price rises to ~€650k.</p>
+  <ul><li>${ex} The calculation (Excel; TS engine for schemes)</li><li>${nw} One calculator in the engine + one BYLD cost table (€1,800 vs €1,650 conflict)</li></ul>`); }
+function nDesign() { return notesWrap('H5', 'Choose your house', `<p><b>All four ATLAS models are placeholders</b>: no residential catalogue exists yet (open question 1).</p>
+  <ul><li>${nw} ATLAS catalogue: 3–5 models with sizes, footprints, prices</li><li>${nw} Fit check against rules (here: buildable + floors only; all fit)</li><li>${nw} Configurator (finish works here; extras later)</li></ul>
+  <p>Picking a house redraws the footprint on the plot and updates every total.</p>`); }
+function nNext() { return notesWrap('H6', 'Next steps', `<p>Commit without pressure: summary, dated next steps with owners, three ways forward. The account is created here, not earlier.</p>
+  <ul><li>${ex} Website contact form</li><li>${nw} Booking, CRM hand-off (byld-lead-engine ranks tenders; it is not a CRM)</li><li>${nw} Prices for plot study and reservation (open question 5)</li></ul>`); }
+function nTrack() { return notesWrap('H7', 'Project tracker', `<p>"Where are we, what's done, what's next, who's on it": the El Boalo scorecard pattern applied to one client project. <b>Example project; dates and payments illustrative.</b></p>
+  <ul><li>${nw} Project record + BYLD staff back office (staff update it at first)</li><li>${nw} Documents, photos, messages, notifications</li><li>${nw} Payment milestones (terms not defined)</li></ul>
+  <p>Open: who at BYLD updates projects and with what tools today (open question 14).</p>`); }
+
+// Same collaborator gate as the map (client-side; obfuscation, not real security).
+const PASSWORD_HASH = '9981790be1bc452fcf8e68c5f855498a0b14f3ef3bd933b48be188626e0c4751';
+const GATE_KEY = 'byld-map-' + PASSWORD_HASH.slice(0, 8);
+async function sha256(str) { const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(str)); return Array.from(new Uint8Array(b)).map((x) => x.toString(16).padStart(2, '0')).join(''); }
+function requireAccess() {
+  return new Promise((resolve) => {
+    let ok = false; try { ok = sessionStorage.getItem(GATE_KEY) === '1'; } catch {}
+    if (ok) return resolve();
+    const el = document.createElement('div'); el.className = 'gate';
+    el.innerHTML = '<form class="gate-box" autocomplete="off"><div class="brand">BYLD</div><h1>C/ Cabo Tortosa 8</h1><p>For BYLD collaborators. Enter the access password.</p><input type="password" name="password" placeholder="Access password" autofocus><button class="btn" type="submit">Unlock</button><p class="gate-error" hidden>That password isn\u2019t right.</p></form>';
+    document.body.appendChild(el);
+    const f = el.querySelector('form'), err = el.querySelector('.gate-error');
+    f.addEventListener('submit', async (e) => { e.preventDefault(); err.hidden = true;
+      if (await sha256(f.password.value) === PASSWORD_HASH) { try { sessionStorage.setItem(GATE_KEY, '1'); } catch {} el.remove(); resolve(); }
+      else { err.hidden = false; f.password.value = ''; f.password.focus(); } });
+  });
+}
+requireAccess().then(route);
+</script>
+</body>
+</html>
