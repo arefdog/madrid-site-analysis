@@ -18,7 +18,8 @@ const PROJECTS = [
       + `Swiss timber on removable screw piles.<br>`
       + `Architizer A+Awards 2026, Popular Choice Winner `
       + `(Pop-Ups &amp; Temporary).<br>`
-      + `Hub Culture Davos Leadership Campus venue, 18–24 Jan 2027.`,
+      + `Hub Culture Davos Leadership Campus venue, 18–24 Jan 2027.<br>`
+      + `<button type="button" class="icon-demo-open" data-icon-demo>Watch the process</button>`,
   },
   {
     name: 'AGENT',

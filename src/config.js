@@ -1,6 +1,12 @@
 // Global app configuration. Tweak map defaults and external data sources here
 // so individual layer modules stay focused on rendering.
 
+// ICON process demo (/icon): when true, the demo opens without the
+// collaborator password, in demo mode only (no layer panel, no plot or
+// supplier detail; exiting to the full map prompts the gate as usual).
+// Flip to false to put /icon behind the password too. One line, by design.
+export const ICON_DEMO_PUBLIC = true;
+
 export const MAP = {
   center: [40.45, -3.7], // Comunidad de Madrid, roughly centred
   zoom: 9,

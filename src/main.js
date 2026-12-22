@@ -1,6 +1,6 @@
 import L from 'leaflet';
 import './styles.css';
-import { MAP } from './config.js';
+import { MAP, ICON_DEMO_PUBLIC } from './config.js';
 import { layers } from './layers/index.js';
 import { buildPanel, setLegendVisible } from './ui/panel.js';
 import { requireAccess } from './gate.js';
@@ -12,16 +12,26 @@ import markerIcon2x from 'leaflet/dist/images/marker-icon-2x.png';
 import markerShadow from 'leaflet/dist/images/marker-shadow.png';
 L.Icon.Default.mergeOptions({ iconUrl: markerIcon, iconRetinaUrl: markerIcon2x, shadowUrl: markerShadow });
 
-// Gate the app behind the collaborator password before building the map.
-requireAccess().then(initApp);
+// /icon route: the ICON development-process demo. With ICON_DEMO_PUBLIC
+// (config.js) it opens without the password, in demo mode only — no layer
+// panel, no plot/supplier detail; exiting goes to the full map, which
+// prompts the gate as usual. Flip the flag to gate /icon too.
+const isIconRoute = /(^|\/)icon\/?$/.test(window.location.pathname);
+if (isIconRoute && ICON_DEMO_PUBLIC) {
+  initApp({ startDemo: true });
+} else {
+  // Gate the app behind the collaborator password before building the map.
+  requireAccess().then(() => initApp({ startDemo: isIconRoute }));
+}
 
-function initApp() {
+function initApp({ startDemo = false } = {}) {
 const isTouchDevice = () => (('ontouchstart' in window) || (navigator.maxTouchPoints > 0) || (navigator.msMaxTouchPoints > 0));
 const touch = isTouchDevice();
 const map = L.map('map', {
   preferCanvas: true,
-  center: MAP.center,
-  zoom: MAP.zoom,
+  // Demo opens already at Davos (ICON/AGENT both in frame).
+  center: startDemo ? [46.8019, 9.8325] : MAP.center,
+  zoom: startDemo ? 16 : MAP.zoom,
   minZoom: MAP.minZoom,
   maxZoom: MAP.maxZoom,
   // Map rotation. On desktop: Shift-drag to rotate + a draggable compass
@@ -92,8 +102,45 @@ function setLang(next) {
 
 const panelEl = document.getElementById('panel');
 
-// Activate default layers first so the panel reflects their state, then render
-// (otherwise default-on layers show on the map but read as unchecked).
-layers.filter((l) => l.enabled).forEach((l) => toggle(l, true));
-render();
+// ICON process demo (lazy chunk — not in the initial bundle).
+let demo = null;
+async function openDemo(onExit, onSeePlots) {
+  if (demo) return;
+  const { openIconDemo } = await import('./demo/iconDemo.js');
+  demo = openIconDemo(map, {
+    lang,
+    onExit: () => { demo = null; onExit(); },
+    onSeePlots,
+  });
+}
+
+if (startDemo) {
+  // Demo mode only: street base + Davos pins, no panel, no other layers.
+  panelEl.hidden = true;
+  ['base-light', 'overlay-byld-projects'].forEach((id) => {
+    const layer = layers.find((l) => l.id === id);
+    if (layer) instanceOf(layer).addTo(map);
+  });
+  // Exiting (or the Madrid CTA) goes to the full map, which gates as usual.
+  openDemo(() => { window.location.href = '../'; },
+           () => { window.location.href = '../'; });
+} else {
+  // Activate default layers first so the panel reflects their state, then render
+  // (otherwise default-on layers show on the map but read as unchecked).
+  layers.filter((l) => l.enabled).forEach((l) => toggle(l, true));
+  render();
+
+  // Entry from the ICON pin popup ("Watch the process").
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('[data-icon-demo]')) return;
+    map.closePopup();
+    const projects = layers.find((l) => l.id === 'overlay-byld-projects');
+    if (projects && !activeIds.has(projects.id)) toggle(projects, true);
+    panelEl.hidden = true;
+    openDemo(
+      () => { panelEl.hidden = false; render(); },
+      () => { panelEl.hidden = false; render(); map.flyTo(MAP.center, MAP.zoom); },
+    );
+  });
+}
 }
